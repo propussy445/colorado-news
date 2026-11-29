@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T14:16:25.792545+00:00",
+  "updated": "2026-11-29T14:19:15.239490+00:00",
   "days": 7,
   "sources_ok": [
     "The Colorado Sun (10)",
@@ -12,67 +12,52 @@
   ],
   "stories": [
     {
-      "title": "Colorado Avalanche - Minnesota Wild - Nov 27, 2026",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wOGRpWGpJN2NqQmJLZXJ2OUhXa2dialJPM1NpN3Z4Y0JWZTZpYzlWN3hNS1I0ZWljVDlmdnRzdDZYdHBYcC1BOFFiYWdsSlp4azc3Y2ptVjE3blQ3V3pKRVB0QWhFc3FwOGROeDdDVFE?oc=5",
-      "source": "NHL.com",
-      "published": "2026-11-28T11:02:09+00:00",
+      "title": "Colorado crews recover body of missing hiker days after solo summit on 14er",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdlhQc0YtMVBibFZ1SUJLUEpyZHF2ckZ6dXZ5azN2ZXdyRkVxX3NMOTVCX0NsQmlPZ19MRUlCdnUtWklsX2FTV2o1WFNjczBnYVRuTTUxRjYxdVpnTVlFaXI2aWprRExRUGt3YmJiSVlMOUlualRmaVZtLWcyWHhIMnJCOHFVaDdJY2IxOW1vZG5rY3RhRDRhdjFsdE11NnlNcXZ1N21zS09nWHVNQmJxdA?oc=5",
+      "source": "CBS News",
+      "published": "2026-11-25T17:29:30+00:00",
       "summary": "",
       "image": null,
       "image_source": null,
       "outlets": [
-        "Colorado Hockey Now",
-        "NHL.com"
+        "Backpacker Magazine",
+        "CBS News",
+        "The Denver Post"
       ],
       "coverage": [
         {
-          "source": "Colorado Hockey Now",
-          "title": "Martin Necas Out For Avalanche Against Minnesota Wild",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdDhobG5qOHVKaDFMUjRwc0FLZ05UMUt1LTlLQk9qanFDLVB6SXFhNjQweFRXcVJnV2VaS2tHVUpfMGNsYVFIanJlY2llb292R0VTRzNRV2RhazBJQ2trM1NWT3hVLXRYX1N2TXpKRTk2eU4tS2tZQ3NvWXJfZm8tTTN3bnh5dlM3OGhTVw?oc=5"
-        }
-      ],
-      "score": 7.96
-    },
-    {
-      "title": "ESPN predicts Colorado vs. UCF winner for Week 13 season finale",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMzl3cl9WTVNWNEN0Rlg1UkFfWHItaTljSU5ZV29VZ09YVHZGaGJBTUlScldpUHBVcktvdlktd0lSQ3VZcEdsWklNZm01a3MzdzVTQmg0eThRNFNSUnRVQVN6RU1yeG1CRUozT3JBUWwxdUxiQ1BCeGZtcHNNVzdpU1M3U3Z4VjR2QWtfdEpUcnMtRm9qUGFPblo4bw?oc=5",
-      "source": "Yahoo Sports",
-      "published": "2026-11-28T02:53:00+00:00",
-      "summary": "",
-      "image": null,
-      "image_source": null,
-      "outlets": [
-        "Buffaloes Wire",
-        "Yahoo Sports"
-      ],
-      "coverage": [
+          "source": "Backpacker Magazine",
+          "title": "Hiker Found Dead on Colorado 14er Days After Disappearing During Solo Summit",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNazE4TmpGc2p5dUVGN1pXcHpmUGh1LWR6a0Y5RnUwWGFiWXMxZktRUmUzdHVqSGtyMU5MN1NteTY0V3pJYmFtcE9EaTJvV2RtQnF1RVFWaGhWdHZXSVZDbFlFVTZkVkt1a1NFVC1zRlpzcTZPX3ZVZ0w2eTl3RTJnZnlOT1ZJZw?oc=5"
+        },
         {
-          "source": "Buffaloes Wire",
-          "title": "Colorado vs. UCF score predictions for Week 13 season finale",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNFNXTGtTVG54UWpDQzRrT3pRenBsYzNmczIxOW4yaEthT1MtSGt4NUYwQmdFMEtHeXlCd3BlemJRc29QZ3hqWVpKdU5sZnE2R0stNjYxWk5Sb2o2VlZ2bndFTVdJYU9NMlkxeGp1UVI4VVFSX1k4V2lZaUF1VWQ3N1ZnNm5JN3ZKTWtjV0RwRmZsdjZvLUVBZ3RjTmVYNVFsVEh4NDlBSFBvX2lzSXBTSlI1ODlTdVNKeWcwcVJ4WFBhbzE5YWNzY0tIUkpaSlpYWUJfdHN5VGRUYk82ZmJn?oc=5"
+          "source": "The Denver Post",
+          "title": "Missing hiker found dead after fall on Colorado 14er",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR2dJbmo2OW45N19BRU1XS2wwUU5VUE9IUkJJcEx3U1M3SFNUQjl3djRkUVYxWl9kaUZxRWpkWFZmTjlUUGF4WnBaZEotMVNuaVRjNUxrZDhvUFptb3M2NHZKeHdCcGRxVktCRk5NMG5Sb25aOWROLWUxdEVERmxFbQ?oc=5"
         }
       ],
-      "score": 7.86
+      "score": 9.84
     },
     {
-      "title": "Timing, totals, impacts: Snow, high winds Saturday in Colorado mountains",
-      "link": "https://kdvr.com/weather/timing-totals-impacts-snow-high-winds-saturday-in-colorado-mountains/",
+      "title": "I-70 closed in both directions due to multiple crashes, adverse road conditions",
+      "link": "https://kdvr.com/news/local/i-70-closed-in-both-directions-due-to-multiple-crashes-adverse-road-conditions/",
       "source": "FOX31 Denver",
-      "published": "2026-11-27T19:31:51+00:00",
-      "summary": "In Colorado's mountains, snow and high winds are in the forecast for Saturday, with travel impacts this weekend.",
-      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/11/Colorado-snow-forecast-for-Saturday-Updated-2026-11-27-1-e1795807237776.png?w=756",
+      "published": "2026-11-29T00:42:07+00:00",
+      "summary": "Interstate 70 was closed in both directions between Georgetown and the Eisenhower Tunnel due to multiple crashes and adverse road conditions.",
+      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/11/image-2-e1795912647928.png?w=850",
       "image_source": "FOX31 Denver",
       "outlets": [
         "FOX31 Denver",
-        "KDVR"
+        "The Denver Post"
       ],
       "coverage": [
         {
-          "source": "KDVR",
-          "title": "Timing, totals, impacts: Snow, high winds Saturday in Colorado mountains",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMUpTRUJYUEp2a09UMnBBbXk3RWo0dWRsVDVxaE9kSktYSzQ1Y2F3N0xRWDhHTHVfREFwZ3htMUhXQXkxcG42WTF2QlllSGNSZXJyQ1dfSm1lRk93cTNhZ3pQUjRDVWs2YmNvQ09wUlo5ZUM0QXF3Y3paWVRLdG9SMEx3Nkx4Z050cGVDbFdFRUQySk9JOHFWNTFB0gGfAUFVX3lxTE1ZZFY4SlFOMTIwV2VnUEFWdzY1OVhhc0V3V0VvSTBNNTFhMnAxMGNmU2dwV0xXNmp6SDhFZ2FzeDVVLU1mMXhwMFBKQVMwM2ZBZ0VEaHdaY1dpdWxZTWJlcGU2cGhnd3dnX0lRTjV2WTBwLTFLaU51Q0ZOZkJXQ2k1NlBiUnVTWFdlVFlSNkZsZjV2NFM0WHF6aU1Kdl9iaw?oc=5"
+          "source": "The Denver Post",
+          "title": "I-70 closed in Colorado mountains after crashes, road conditions",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTHZXVXZSYS1sT2huYVpLdzhHU25CQkplcm1HYlF2LV9SUklmekI2TFVMaVU5UXQtVktZb0RLWlowVThuYWtqWElwbHBLNmdIOGZlamUyd2lEMmVjSzJxSmJSZ0lyYm1kaEs4TEU4T1hTd3hPY0duVEFlU28wbjhuZWxzcw?oc=5"
         }
       ],
-      "score": 7.77
+      "score": 7.83
     },
     {
       "title": "Things to do in Denver this weekend, Nov. 27-29",
@@ -93,36 +78,50 @@
           "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPM1JmM3lwWjBNSUh1R3dtRXA1cWY0WWxRXzJXNkkwclhGZl8xTFNEcDFZeUNKY1R1RXl3NHFibnBTNFRRcnlIdHJUWWVuZ3MxcVNwcllaTGhQUDNFMGJBM3FEWjJKcHkxTlBaZTdNS1NVd1pTZ1RuNkVSSDJBdUNvU2FKX2hEV3ZsRFdaV1d1WHQwU0xEamttamJKQm1jQVVJcGFTWlNZUEc0QlV5bEIwWGgwaGtwUGpnTGhPekdsZ0lJVXpEMDhtcDFBZ1B2elExdExSVnNhdGZnNzN5YmhkemxBM3NYYndJenh0N01udzQ?oc=5"
         }
       ],
-      "score": 7.66
+      "score": 7.36
     },
     {
-      "title": "Want a real Colorado Christmas tree? Here’s where and how to cut your own.",
-      "link": "https://coloradosun.com/2026/11/26/christmas-tree-permits-colorado/",
-      "source": "The Colorado Sun",
-      "published": "2026-11-26T11:02:00+00:00",
-      "summary": "Permits are available for national forests and Bureau of Land Management land across the state",
-      "image": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/11/San-Isabel_Patricia-Hentosh_23665-scaled.jpg?fit=1024%2C708&ssl=1",
-      "image_source": "The Colorado Sun",
+      "title": "myColorado app shut down to protect data after cybersecurity incident",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWTJ4TUtuX1MwQlBBV1F4MWhUcXZSSjRKN1d5VXFNOUloM0xKQ2NCWFRUVmFxTk9maFNuMG9IN2Naam9FVjRrOEJCZlFJZHU5dlJ2blNxVHgzSHRRczZmS2YxOWZzWk5zeFVMdnRrX2NrVGdvQ1hFMUhtN19BMFVtS2xjLUkxYUN2N3gybzNhaGFDSWdaRHNGRmlTMUhabjRo?oc=5",
+      "source": "CBS News",
+      "published": "2026-11-24T18:57:39+00:00",
+      "summary": "",
+      "image": null,
+      "image_source": null,
       "outlets": [
-        "Colorado Public Radio",
+        "CBS News",
         "The Colorado Sun"
       ],
       "coverage": [
         {
-          "source": "Colorado Public Radio",
-          "title": "A Colorado tradition: How to cut your own Christmas tree on public land",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vZzd5alhXQXU1bHZZM1VpUkp0ejZVX2RKRXV4NWZGWHlDamtDYTloY2U4MXE3TWo2X1pCcEEyNmoxT05USmdvYWJLZThYN2pyeDZaLTVDeEtVX2JkRVc0UmdIV2txTFdCUktXd3paejVCc3h1OFR5TGllckw4SE0?oc=5"
+          "source": "The Colorado Sun",
+          "title": "myColorado app remains down ahead of Thanksgiving travel after cybersecurity incident",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTGlMa3ZRZFhBMlQ2b29JX0RpWTk4QzV4T3dVYmMxdXQwcnJpZVNJbEFqU29xUUNqX3lkd3JQdnZTeWQ4enFGUXd1Y2daaUIyVk1ZeUJ5TTR5NWVpd0hZQXZTaHpmOHpOcTRCVWN5WEJ1aVJhek5GUVE2ZWJraF96clFuWmVyN29YOFNQSFdSZm83a09L?oc=5"
         }
       ],
-      "score": 7.66
+      "score": 6.56
     },
     {
-      "title": "Elecciones generales en España 2026: resultados en directo y mapa de la votación en las provincias",
-      "link": "https://krdo.com/news/2026/11/28/elecciones-generales-en-espana-2026-resultados-en-directo-y-mapa-de-la-votacion-en-las-provincias/",
+      "title": "Winter storm brings heavy snow to Colorado mountains, snow showers possible across Denver metro",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcGRKRHJHME5TNVVkTDFOazU4V1hYSVBfckJ2emk4MjEtRElnYTJ4OFUwdzBNQ0t5TEgwVTlFR0g1OU9NbnNSRGVLTFk2T043QXNCV2ljMWxLSFRjMmJQaTZDUGdTTDY4ZTkwWGNxZDk4cHR4QlZ6TDBLRDE4VnFobVRHRFJUOHJ3OXV4MVZxRlJJT0hNcHNtMlBseHl0c3RIaV80QVpYYU9rUFJWdUEza0VfNTVqMmlrdGpDa1BrUG5tc0RSNkxGUDVJU0xDQQ?oc=5",
+      "source": "CBS News",
+      "published": "2026-11-29T13:50:12+00:00",
+      "summary": "",
+      "image": null,
+      "image_source": null,
+      "outlets": [
+        "CBS News"
+      ],
+      "coverage": [],
+      "score": 4.99
+    },
+    {
+      "title": "Colorado Springs small business robbed on Small Business Saturday, police say",
+      "link": "https://krdo.com/news/2026/11/29/colorado-springs-small-business-robbed-on-small-business-saturday-police-say/",
       "source": "KRDO",
-      "published": "2026-11-28T13:37:00+00:00",
-      "summary": "Por Jhasua Razo, CNN Español Los españoles acuden a las urnas este 29 de noviembre para elegir a los integrantes del Congreso de los Diputados y del Senado, en unas elecciones generales que definirán la composición de las Cortes Generales…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "published": "2026-11-29T13:36:04+00:00",
+      "summary": "COLORADO SPRINGS, Colo. (KRDO) - The Saturday after Thanksgiving is meant to be a day for shoppers to rally behind small businesses, but one Colorado Springs shop experienced anything but support. According to the Colorado Springs Police…",
+      "image": "https://krdo.com/wp-content/uploads/2026/11/Untitled-Design-16-1.png",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
@@ -131,26 +130,12 @@
       "score": 4.99
     },
     {
-      "title": "Afghanistan school blast kills 10 students, injures more than 110",
-      "link": "https://krdo.com/news/national-world/cnn-world/2026/11/28/afghanistan-school-blast-kills-7-students-injures-up-to-99/",
+      "title": "A cold Sunday into a calm start to the week",
+      "link": "https://krdo.com/video/weather-video-2/2026/11/29/a-cold-sunday-into-a-calm-start-to-the-week/",
       "source": "KRDO",
-      "published": "2026-11-28T13:36:07+00:00",
-      "summary": "By Sophie Tanno, CNN (CNN) — At least 10 people have been killed and more than 110 injured after an explosion near a school in Afghanistan’s northeastern Kunar province, a Taliban spokesman says. Preliminary investigations show that the…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.99
-    },
-    {
-      "title": "A 10 años de la tragedia de Chapecoense: los sobrevivientes, de ganar Popstar a eludir la muerte por segunda vez",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/11/28/a-10-anos-de-la-tragedia-de-chapecoense-los-sobrevivientes-de-ganar-popstar-a-eludir-la-muerte-por-segunda-vez/",
-      "source": "KRDO",
-      "published": "2026-11-28T13:00:15+00:00",
-      "summary": "Por Federico Leiva, CNN en Español Hace exactamente una década, la vida de la Asociación Chapecoense de Fútbol cambió para siempre. El vuelo de LaMia 2933 que transportaba al equipo para jugar el partido de ida de la final de la Copa…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "published": "2026-11-29T12:45:08+00:00",
+      "summary": "Today: Coldest temperatures of the week bring a really chilly Sunday morning. The winds calm down but waking up will be in the mid-20s for Colorado Springs with morning temperatures in the teens for high country areas. Highs stay cold and…",
+      "image": "https://krdo.b-cdn.net/2025/11/11.10.jpg",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
@@ -159,12 +144,12 @@
       "score": 4.98
     },
     {
-      "title": "A blustering Saturday with a little snow chance",
-      "link": "https://krdo.com/video/weather-video-2/2026/11/28/a-blustering-saturday-with-a-little-snow-chance/",
+      "title": "Israel’s Netanyahu and rival Eisenkot hold talks to try and break election deadlock",
+      "link": "https://krdo.com/news/national-world/cnn-world/2026/11/29/running-out-of-options-israels-netanyahu-offers-power-sharing-deal-to-main-rival-eisenkot/",
       "source": "KRDO",
-      "published": "2026-11-28T12:57:05+00:00",
-      "summary": "Today: We have a very active Saturday with extremely high winds all across southern Colorado. 50 mph gusts are likely in Colorado Springs. Temperatures are mild in the mid 50s but the winds are aggressive especially after 12 pm. A High…",
-      "image": "https://krdo.b-cdn.net/2025/12/12.10.png",
+      "published": "2026-11-29T12:27:43+00:00",
+      "summary": "By Tal Shalev, Oren Liebermann, CNN Jerusalem (CNN) — Israel’s caretaker Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot held talks Sunday to try to break the deadlock created by last month’s election. The talks, at…",
+      "image": "https://krdo.com/wp-content/uploads/2026/11/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXgwbmM5b3MwMDAwM2I2dHpxOGNlcWNp-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteDBuNTN5eDAxMDkyOHFuYXZ2bmdxZHA-scaled.jpg",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
@@ -173,11 +158,11 @@
       "score": 4.98
     },
     {
-      "title": "Esto esperan los votantes que apoyaron a los demócratas del próximo Congreso, según los datos",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/11/28/esto-esperan-los-votantes-que-apoyaron-a-los-democratas-del-proximo-congreso-segun-los-datos/",
+      "title": "¿Acabará la IA con la estrella del stop-motion? Este director dice que depende de ti",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/11/29/acabara-la-ia-con-la-estrella-del-stop-motion-este-director-dice-que-depende-de-ti/",
       "source": "KRDO",
-      "published": "2026-11-28T12:53:24+00:00",
-      "summary": "Por Ariel Edwards-Levy, CNN La magnitud de la victoria demócrata en las elecciones intermedias les otorgará un margen históricamente amplio en el próximo Congreso. Esto también significa que la nueva mayoría tendrá que responder ante un…",
+      "published": "2026-11-29T12:25:55+00:00",
+      "summary": "Por Jason Kravarik, CNN Pregúntale a un chatbot de IA cuál es la favorita al premio Óscar a la mejor película de animación y la respuesta será “Wildwood”. Es un poco irónico, ya que la película se opone tajantemente a la IA y emplea 233…",
       "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
       "image_source": "KRDO",
       "outlets": [
@@ -187,115 +172,11 @@
       "score": 4.98
     },
     {
-      "title": "Médicos Sin Fronteras denuncia la muerte de dos trabajadores de la organización en un ataque israelí en Gaza",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/11/28/medicos-sin-fronteras-denuncia-la-muerte-de-dos-trabajadores-de-la-organizacion-en-un-ataque-israeli-en-gaza/",
+      "title": "“Una discusión imposible de ganar”: ¿qué se siente cuando te acusan de haber escrito tu cuento con IA?",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/11/29/una-discusion-imposible-de-ganar-que-se-siente-cuando-te-acusan-de-haber-escrito-tu-cuento-con-ia/",
       "source": "KRDO",
-      "published": "2026-11-28T12:45:43+00:00",
-      "summary": "Por Ibrahim Dahman, Eyad Kourdi y Mitchell McCluskey, CNN Dos trabajadores de Médicos Sin Fronteras (MSF) murieron el viernes en un ataque israelí contra una clínica en Gaza, según informó la organización el sábado, lo que provocó…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.98
-    },
-    {
-      "title": "Saturday Showdown with the Sharks",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMNjhPQmpiNzBZNmx3MkN4Ny1RVFU2Q0puS3dtaHlha2hvWnN4MGUtOWNSRjFXRFdxN3F0eUN1VzFwQnc2UERBaHdEN3lmRUxueU95ZmJab3NYNTZBNllRS3ptYUdPbkE?oc=5",
-      "source": "NHL.com",
-      "published": "2026-11-28T12:45:26+00:00",
-      "summary": "",
-      "image": null,
-      "image_source": null,
-      "outlets": [
-        "NHL.com"
-      ],
-      "coverage": [],
-      "score": 4.98
-    },
-    {
-      "title": "MSF ‘outraged’ as two workers killed in Israeli strike on Gaza",
-      "link": "https://krdo.com/news/national-world/cnn-world/2026/11/28/msf-outraged-as-two-workers-killed-in-israeli-strike-on-gaza/",
-      "source": "KRDO",
-      "published": "2026-11-28T12:33:58+00:00",
-      "summary": "By Ibrahim Dahman, Eyad Kourdi, Mitchell McCluskey, CNN (CNN) — Two Médecins Sans Frontières (MSF) workers were killed on Friday in an Israeli strike on a Gaza clinic, the organization said Saturday, sparking outrage amid an escalating…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.98
-    },
-    {
-      "title": "Costa Rica niega entrada a relatora especial de la ONU sobre los territorios palestinos por “vínculos con actos terroristas”",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/11/28/costa-rica-niega-entrada-a-relatora-especial-de-la-onu-sobre-los-territorios-palestinos-por-vinculos-con-actos-terroristas/",
-      "source": "KRDO",
-      "published": "2026-11-28T12:32:56+00:00",
-      "summary": "Por Alessandra Freitas, CNN Costa Rica negó la entrada a una relatora especial de la Organización de las Naciones Unidas (ONU), encargada de los derechos humanos de los palestinos, alegando motivos de seguridad nacional tras ser objeto de…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.98
-    },
-    {
-      "title": "American Airlines jets clip wings at Washington DC area airport",
-      "link": "https://krdo.com/news/national-world/cnn-national/2026/11/28/american-airlines-jet-clips-another-planes-wing-at-washington-dc-area-airport/",
-      "source": "KRDO",
-      "published": "2026-11-28T12:20:04+00:00",
-      "summary": "By Dalia Faheid, Aaron Cooper, CNN (CNN) — Two American Airlines Boeing 737s clipped wings while taxiing for departure at Ronald Reagan Washington National Airport Friday evening, according to the Federal Aviation Administration. American…",
-      "image": "https://krdo.com/wp-content/uploads/2026/11/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXd6cDdnMXkwMDAxM2I2dGxpZjBtaWtl-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2Ntd3psYmR3NDAwOTMyOHFkOGI4YzVjYm0.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.98
-    },
-    {
-      "title": "High Wind Warning issued November 28 at 5:13AM MST until November 28 at 8:00PM MST by NWS Pueblo CO",
-      "link": "https://krdo.com/weather/alerts-weather/2026/11/28/high-wind-warning-issued-november-28-at-513am-mst-until-november-28-at-800pm-mst-by-nws-pueblo-co/",
-      "source": "KRDO",
-      "published": "2026-11-28T12:13:00+00:00",
-      "summary": "High Wind Warning: Colorado Springs Vicinity/Southern El Paso County/Rampart Range Below 7400 Ft, Pueblo Vicinity/Pueblo County Below 6300 Feet, Crowley County and 7 more areas until Nov 28 at 1:49 PM",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [
-        {
-          "source": "KRDO",
-          "title": "High Wind Warning issued November 27 at 10:39PM MST until November 28 at 8:00PM MST by NWS Pueblo CO",
-          "link": "https://krdo.com/weather/alerts-weather/2026/11/27/high-wind-warning-issued-november-27-at-1039pm-mst-until-november-28-at-800pm-mst-by-nws-pueblo-co/"
-        }
-      ],
-      "score": 4.97
-    },
-    {
-      "title": "What’s behind Trump’s post about Iraq?",
-      "link": "https://krdo.com/news/national-world/cnn-world/2026/11/28/whats-behind-trumps-post-about-iraq/",
-      "source": "KRDO",
-      "published": "2026-11-28T12:03:24+00:00",
-      "summary": "By Nadeen Ebrahim, CNN (CNN) — US President Donald Trump on Friday backed Iraq’s efforts to assert control over its oil resources and arms, a move that cements Washington’s alignment with Baghdad as it juggles a showdown with the Kurdish…",
-      "image": "https://krdo.com/wp-content/uploads/2026/11/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXd6MmhlaDYwMDA1M2I2dGp1d2p0em85-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2Ntd3oxOWRyMTAwNzEyOG93aDRzczM4Z2w.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.97
-    },
-    {
-      "title": "Palmeiras y Estudiantes, en busca de toda la gloria en una final de la Libertadores cargada de historia",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/11/28/palmeiras-y-estudiantes-en-busca-de-toda-la-gloria-en-una-final-de-la-libertadores-cargada-de-historia/",
-      "source": "KRDO",
-      "published": "2026-11-28T12:00:20+00:00",
-      "summary": "Por Hugo Manu Correa, CNN Son dos dragones del fútbol continental. Las estrellas que lucen en su historial dan cuenta de ello. Las cuatro Copas Libertadores que ha ganado Estudiantes de La Plata, y las tres que ostenta en su porfolio…",
+      "published": "2026-11-29T12:09:32+00:00",
+      "summary": "T.M. Brown El escritor zimbabwense Simbarashe Kundizeza ganó el 6 de octubre el Premio Caine de Escritura Africana por su cuento “The Blue Fighter”, la historia de un padre de un suburbio de Harare con una obsesión por los peces exóticos…",
       "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
       "image_source": "KRDO",
       "outlets": [
@@ -305,68 +186,12 @@
       "score": 4.97
     },
     {
-      "title": "They came to New York City to perform in the parade. Mother Nature gave them new marching orders instead",
-      "link": "https://krdo.com/news/national-world/cnn-national/2026/11/28/they-came-to-new-york-city-to-perform-in-the-parade-mother-nature-gave-them-new-marching-orders-instead/",
-      "source": "KRDO",
-      "published": "2026-11-28T11:27:56+00:00",
-      "summary": "By Alisha Ebrahimji, Alaa Elassar, CNN (CNN) — They had rehearsed music, memorized formations and traveled hundreds of miles away from home over the holiday to perform at Macy’s Thanksgiving Day Parade in New York City. But Mother Nature…",
-      "image": "https://krdo.com/wp-content/uploads/2026/11/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXd6Zjl5MmkwMDAwM2I2dW95amp5azlv-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2Ntd3o2dDMxdjAwaXMyN293NGo3cjF3OXk-scaled.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.96
-    },
-    {
-      "title": "Colorado U.S. House Election Live Results 2026",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9HLVhOYUhxMDBrY2F6eUNZNkF3bDItVUNXUjRzZzhva3RBYmdhZmd4TU5McmtONnNjS3hnZ3BIU045MWN6SThBNnd4Vmttd3c5WUlaVzFacFg0V3FmcEJEQUIxaFp3WVFYRHc3MnlzbHhCMlVTVVhjeA?oc=5",
-      "source": "AP News",
-      "published": "2026-11-28T11:25:36+00:00",
-      "summary": "",
-      "image": null,
-      "image_source": null,
-      "outlets": [
-        "AP News"
-      ],
-      "coverage": [],
-      "score": 4.96
-    },
-    {
-      "title": "Colorado has 10 certified Dark Sky Communities. What does that mean for holiday lights?",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOHFLcUM2ZkViM1k4cU9ud04yNDFEX0dkS0x1ZHV1aVpSV0N4bkVMUnpfUm16WGhpNjJaRkxaQjNmR25HXzQ1Yjd2SlRBWlFNam4xUGQzb01zdkM3UEN2R3BmV05yUGVYYTF6dFNFeTRMOFBnWjBGT3VtdHBWVzRucGpaSQ?oc=5",
-      "source": "Colorado Public Radio",
-      "published": "2026-11-28T11:02:27+00:00",
-      "summary": "",
-      "image": null,
-      "image_source": null,
-      "outlets": [
-        "Colorado Public Radio"
-      ],
-      "coverage": [],
-      "score": 4.96
-    },
-    {
-      "title": "Colorado congressional members make a last push in lame duck session",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLWJod2JodEpDWkdSa2FCcUpoVE9XRFpIWFNpcHJOY2dJNDdRLUNPVlp0NkpfSjBtNWk4ckhLQWt5TzR0OUwtWUllS1NCNVl5MGlVdFpqazM0c2NpRVNFVjV3S1FwUFZINjdXTlc5OGNiclM5cS0wWWc3Q3dweE9aaWZFQ09jeml0Y1lINnhKek9melU?oc=5",
-      "source": "Colorado Public Radio",
-      "published": "2026-11-28T11:01:23+00:00",
-      "summary": "",
-      "image": null,
-      "image_source": null,
-      "outlets": [
-        "Colorado Public Radio"
-      ],
-      "coverage": [],
-      "score": 4.96
-    },
-    {
-      "title": "US Supreme Court to weigh bans on AR-15s, similar guns in big Second Amendment case",
-      "link": "https://coloradonewsline.com/2026/11/28/repub/supreme-court-gun-bans-second-amendment/",
+      "title": "Veterans’ abortion restrictions likely to stay in place for months as lawsuit timeline stretches",
+      "link": "https://coloradonewsline.com/2026/11/29/repub/veterans-abortion-restrictions-lawsuit/",
       "source": "Colorado Newsline",
-      "published": "2026-11-28T11:00:26+00:00",
-      "summary": "After a man used a semiautomatic rifle to kill five children and wound dozens of others at a California elementary school in 1989, officials in sprawling Cook County, Illinois, banned what they called assault weapons — certain firearms…",
-      "image": "https://coloradonewsline.com/wp-content/uploads/2026/11/scotus2_040926_murray-1_0-1024x768.jpg",
+      "published": "2026-11-29T11:00:18+00:00",
+      "summary": "Despite a lawsuit and opposition from newly empowered congressional Democrats, the U.S. Department of Veterans Affairs’ tight abortion restrictions are likely to remain in place for at least six months, if not longer. The VA policy, in…",
+      "image": "https://coloradonewsline.com/wp-content/uploads/2026/11/VA-sign-1024x683-1.jpg",
       "image_source": "Colorado Newsline",
       "outlets": [
         "Colorado Newsline"
@@ -375,39 +200,39 @@
       "score": 4.96
     },
     {
-      "title": "Childcare is ‘like a second mortgage’: 28-year-old still worries about affordability despite good financial news",
-      "link": "https://krdo.com/money/cnn-business-consumer/2026/11/28/childcare-is-like-a-second-mortgage-28-year-old-still-worries-about-affordability-despite-good-financial-news/",
+      "title": "’Tis the season to read: 10 authors give their picks for the annual SunLit holiday book guide",
+      "link": "https://coloradosun.com/2026/11/29/sunlit-2026-holiday-book-guide/",
+      "source": "The Colorado Sun",
+      "published": "2026-11-29T10:43:00+00:00",
+      "summary": "This year’s selections span the globe a variety of genres to help find a treasure for someone on your holiday gift — or for yourself",
+      "image": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/11/Holiday-book-guide-2026-featured.png?fit=1024%2C703&ssl=1",
+      "image_source": "The Colorado Sun",
+      "outlets": [
+        "The Colorado Sun"
+      ],
+      "coverage": [],
+      "score": 4.95
+    },
+    {
+      "title": "Spain’s Sánchez stood up against Trump. His own voters may be about to bring him down",
+      "link": "https://krdo.com/news/national-world/cnn-world/2026/11/29/spains-sanchez-stood-up-against-trump-his-own-voters-may-be-about-to-bring-him-down/",
       "source": "KRDO",
-      "published": "2026-11-28T11:00:16+00:00",
-      "summary": "By Jeanne Sahadi, CNN (CNN) — Abbey Graf has been having a good few months. Several weeks after learning from certified financial planner Stacy Francis that her current assets and steady savings habits have put her in a very strong…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "published": "2026-11-29T10:39:55+00:00",
+      "summary": "By Vasco Cotovio, CNN Madrid (CNN) — For much of the past few years, Spanish Prime Minister Pedro Sánchez has enjoyed the kind of international reputation that few politicians do. A staunch supporter of Ukraine and vocal advocate for…",
+      "image": "https://krdo.com/wp-content/uploads/2026/11/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXd5dWFpc3owMDBxM2I2dG9pb3Y3ZXRw-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2Ntd3czNXhhNjAwMXgyOG95MnV1dTFycXk.jpg",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
       ],
       "coverage": [],
-      "score": 4.96
+      "score": 4.95
     },
     {
-      "title": "How should you manage your nest egg close to retirement? An expert weighs in",
-      "link": "https://krdo.com/money/cnn-business-consumer/2026/11/28/how-should-you-manage-your-nest-egg-close-to-retirement-an-expert-weighs-in/",
+      "title": "US money has disrupted European soccer. But will the investment party last or fizzle out?",
+      "link": "https://krdo.com/sports/cnn-sports/2026/11/29/us-money-has-disrupted-european-soccer-but-will-the-investment-party-last-or-fizzle-out/",
       "source": "KRDO",
-      "published": "2026-11-28T11:00:16+00:00",
-      "summary": "By Jeanne Sahadi, CNN (CNN) — Many people approaching retirement wonder how to juggle the trifecta of money management: Protect what they’ve saved for decades while still investing for some growth and drawing down the income they need to…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.96
-    },
-    {
-      "title": "What voters who backed Democrats want from the next Congress, according to the data",
-      "link": "https://krdo.com/politics/cnn-us-politics/2026/11/28/what-voters-who-backed-democrats-want-from-the-next-congress-according-to-the-data/",
-      "source": "KRDO",
-      "published": "2026-11-28T10:00:15+00:00",
-      "summary": "By Ariel Edwards-Levy, CNN (CNN) — The scale of Democrats’ midterm victory will give them a historically wide margin in the next Congress. It also means that the new majority will have to answer to a spectrum of voters as broad as that…",
+      "published": "2026-11-29T10:30:15+00:00",
+      "summary": "By Fraser Godden, CNN (CNN) — Few markets have attracted more attention than English soccer in recent years, with US investors the most enthusiastic suitors in a scene that has also played out to varying degrees across Europe. Of the 92…",
       "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
       "image_source": "KRDO",
       "outlets": [
@@ -417,25 +242,109 @@
       "score": 4.95
     },
     {
-      "title": "Las pruebas preliminares no muestran plomo en los cuerpos de agua cercanos a la detonación en Iowa, según la EPA",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/11/28/las-pruebas-preliminares-no-muestran-plomo-en-los-cuerpos-de-agua-cercanos-a-la-detonacion-en-iowa-segun-la-epa/",
+      "title": "Cómo Corea del Norte creó el mejor ejército de hackers del mundo",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/11/29/como-corea-del-norte-creo-el-mejor-ejercito-de-hackers-del-mundo/",
       "source": "KRDO",
-      "published": "2026-11-28T09:47:35+00:00",
-      "summary": "Por Taylor Romine y Karina Tsui, CNN Tres días después de la detonación de materiales volátiles en una fábrica de municiones de Iowa, una primera serie de pruebas preliminares realizadas en los alrededores del lugar no muestran niveles…",
+      "published": "2026-11-29T10:27:16+00:00",
+      "summary": "Por Jessie Yeung, CNN Es uno de los países más pobres y herméticos de la Tierra, donde la mayoría de la población no tiene acceso al mundo exterior. Incluso los pocos miembros de la élite que disponen de teléfonos o computadoras están…",
       "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
       ],
       "coverage": [],
+      "score": 4.95
+    },
+    {
+      "title": "Littwin: Mike Johnston is up for reelection. Can he learn from the defeats of DeGette and Bennet?",
+      "link": "https://coloradosun.com/2026/11/29/mike-johnston-denver-mayor-opinion-littwin/",
+      "source": "The Colorado Sun",
+      "published": "2026-11-29T10:05:00+00:00",
+      "summary": "Progressives Lisa Calderon and Shontel Lewis could face moderately liberal Johnston. How far left has the city turned?",
+      "image": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2022/07/Littwin-Opinion-Featured-Image.png?fit=1024%2C536&ssl=1",
+      "image_source": "The Colorado Sun",
+      "outlets": [
+        "The Colorado Sun"
+      ],
+      "coverage": [],
+      "score": 4.95
+    },
+    {
+      "title": "Nicolais: Neither Nebraska nor CU football has mattered much since they stopped playing each other after Thanksgiving",
+      "link": "https://coloradosun.com/2026/11/29/cu-nebraska-football-opinion-nicolais/",
+      "source": "The Colorado Sun",
+      "published": "2026-11-29T10:03:00+00:00",
+      "summary": "For nearly two decades the two teams fought for dominance and national titles, now just being bowl eligible is a tall order",
+      "image": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2022/08/Nicolais-Opinion-Featured-Image.png?fit=1024%2C536&ssl=1",
+      "image_source": "The Colorado Sun",
+      "outlets": [
+        "The Colorado Sun"
+      ],
+      "coverage": [],
+      "score": 4.95
+    },
+    {
+      "title": "Will AI kill the stop-motion star? This director says it’s up to you",
+      "link": "https://krdo.com/money/cnn-business-consumer/2026/11/29/will-ai-kill-the-stop-motion-star-this-director-says-its-up-to-you/",
+      "source": "KRDO",
+      "published": "2026-11-29T10:00:15+00:00",
+      "summary": "By Jason Kravarik, CNN (CNN) — Ask an AI chatbot what the Oscar frontrunner is for best animated feature and the answer is “Wildwood.” That’s a bit ironic, since the film is defiantly anti-AI, using 233 puppets with 142,030 interchangeable…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.95
+    },
+    {
+      "title": "Vietnam-scarred protagonist of “27 Knots” explains how “I’m the sum of my experiences”",
+      "link": "https://coloradosun.com/2026/11/29/sunlit-27-knots-martin-j-smith/",
+      "source": "The Colorado Sun",
+      "published": "2026-11-29T09:15:00+00:00",
+      "summary": "\"27 Knots\": In a confessional letter to his wife, former Navy sniper Vance Leford begins to explain how his combat experience impacted his life.",
+      "image": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/11/27-Knots-logo.png?fit=1024%2C683&ssl=1",
+      "image_source": "The Colorado Sun",
+      "outlets": [
+        "The Colorado Sun"
+      ],
+      "coverage": [],
       "score": 4.94
     },
     {
-      "title": "Estas ranas de 2,5 cm están en peligro de desaparecer. Los conservacionistas se esfuerzan por salvarlas",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/11/28/estas-ranas-de-25-cm-estan-en-peligro-de-desaparecer-los-conservacionistas-se-esfuerzan-por-salvarlas/",
+      "title": "Martin J. Smith’s Vietnam vet brother opened up. A novel was born.",
+      "link": "https://coloradosun.com/2026/11/29/sunlit-martin-j-smith-27-knots/",
+      "source": "The Colorado Sun",
+      "published": "2026-11-29T09:10:00+00:00",
+      "summary": "Martin J. Smith's conversation with his older brother at the VA hospital sparked the what-if that inspired the author's post-Vietnam war thriller, \"27 Knots.\"",
+      "image": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/11/Martin-Smith-logo.png?fit=1024%2C683&ssl=1",
+      "image_source": "The Colorado Sun",
+      "outlets": [
+        "The Colorado Sun"
+      ],
+      "coverage": [],
+      "score": 4.94
+    },
+    {
+      "title": "Out West Books mixes thriller, sci-fi and holiday horror",
+      "link": "https://coloradosun.com/2026/11/29/out-west-books-november-recommendations-2026/",
+      "source": "The Colorado Sun",
+      "published": "2026-11-29T09:05:00+00:00",
+      "summary": "Out West Books in Grand Junction recommends Carter Wilson's latest thriller, a different alien invasion and an angel's bungled assignment.",
+      "image": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2023/01/Out-West-Books-picks.png?fit=1024%2C683&ssl=1",
+      "image_source": "The Colorado Sun",
+      "outlets": [
+        "The Colorado Sun"
+      ],
+      "coverage": [],
+      "score": 4.93
+    },
+    {
+      "title": "‘An impossible argument to win’: What it’s like to be told AI wrote your story",
+      "link": "https://krdo.com/news/national-world/cnn-world/2026/11/29/an-impossible-argument-to-win-what-its-like-to-be-told-ai-wrote-your-story/",
       "source": "KRDO",
-      "published": "2026-11-28T08:56:27+00:00",
-      "summary": "Por Jack Bantock, CNN Nombrar una nueva especie es una tarea crucial pero relativamente sencilla. Si bien existen pautas escritas y no escritas (por ejemplo, se considera de mal gusto nombrar un descubrimiento con el propio nombre), los…",
+      "published": "2026-11-29T09:00:15+00:00",
+      "summary": "By T.M. Brown, CNN (CNN) — The Zimbabwean author Simbarashe Kundizeza won the Caine Prize for African Writing on October 6 for his short story “The Blue Fighter,” a tale about a father in suburban Harare who has a financially ruinous…",
       "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
       "image_source": "KRDO",
       "outlets": [
@@ -445,10 +354,52 @@
       "score": 4.93
     },
     {
-      "title": "Nanooks Knock Off No. 18/18 Colorado College 2-1",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYmh2dDZkLVhMMzNXVjNFSVNNbWhUSGZPRnFHMWlfc0JEQzlhT0hVVVdEZVBaa2ZxSXpvQ0k0ZExDQmFjRi1LYXRFUy1RSmRrWG02YlFJY0lIVEJTWFl3Z1Q0M1BRaEk1SVhzZmc1bFhUSHBfd0V4amRfOFZLeTlQSnVWeXZPRHJWeHRRcE1ObjU4Z1VzVEZQZ0NB?oc=5",
+      "title": "El cuidado infantil es “como una segunda hipoteca”: una persona teme si puede pagarlo pese a las buenas noticias financieras",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/11/29/el-cuidado-infantil-es-como-una-segunda-hipoteca-una-persona-teme-si-puede-pagarlo-pese-a-las-buenas-noticias-financieras/",
+      "source": "KRDO",
+      "published": "2026-11-29T07:26:22+00:00",
+      "summary": "Por Jeanne Sahadi, CNN Abbey Graf ha estado pasando unos buenos meses. Varias semanas después de enterarse, por medio de la planificadora financiera certificada Stacy Francis, de que sus activos actuales y sus constantes hábitos de ahorro…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.91
+    },
+    {
+      "title": "Deion Sanders made his case to stay at Colorado. Now the decision isn’t his",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaXkzSXdxbDRPRWtKUENvNzd0b0I4NGlQTVBlUUpZTXVIZ0lwM2FxdW1Vd0lEb1RJd3BOMDM2XzJlTnlBS3V6clA0OS16V3BLTmhBRmtHNjR6M21Qc1Z3aEdEQndKRHNEcFdLN2RqTDkwVDZvdGFFcmQ5UW5QbEZPejF1bVB5QmFkQ1VnNUlzWXQ2LWQ5M3dfeHVpZUhhMzdQal81cE8xZ0pOV1l2enlodEpFM2RMT0VQdVYzZ19sXzUzRlhv?oc=5",
+      "source": "USA Today",
+      "published": "2026-11-29T07:26:00+00:00",
+      "summary": "",
+      "image": null,
+      "image_source": null,
+      "outlets": [
+        "USA Today"
+      ],
+      "coverage": [],
+      "score": 4.91
+    },
+    {
+      "title": "Deion Sanders wants to return to Colorado after 5-7 season: ‘I know the problems’",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRE5BU0F5Z2FsX2pxaUZ5WkM5VWk4cnJHLXNTYjVmbkwyS3R0RjVnTXFnM2VVeVNwdkF2Qk05S1pBZ0pzblg1cXpXMThrakRWUHFFMzRlS0dVWk5IWDRrSFE5UVBxbVYzdXVqdThJeWRNU2tjZzRGRXpVMGg1TXhBN2FSRzYyeWZSXy1zOG1jS3BrUQ?oc=5",
+      "source": "The New York Times",
+      "published": "2026-11-29T06:28:39+00:00",
+      "summary": "",
+      "image": null,
+      "image_source": null,
+      "outlets": [
+        "The New York Times"
+      ],
+      "coverage": [],
+      "score": 4.9
+    },
+    {
+      "title": "Nanooks Fall to No. 18/18 Colorado College in Series Finale",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYWE4MWlTTzQ2VmlLT0pXNjh5YmFWR1o2dXBfbDlnbFJ5a2VGQmZieGVnS1lRZFdYbHViNldnY0tvN3pHUHlaRFpKdURJcjFBNE5xbHRhT01GSnAxT3NNVTdWTXNpS1B3TGQ3a1c0Qlhqbm0zVzgzLVYwUS1fb1NzZU9rS25Qa2JveWVDTjU0VmVLX1A0WFdXZ3d4dF96LU4yVi11UTE1X3phSG0zOEF4WHpsSzZnWTRoRlpoUVhB?oc=5",
       "source": "University of Alaska Fairbanks Athletics",
-      "published": "2026-11-28T08:05:36+00:00",
+      "published": "2026-11-29T06:02:46+00:00",
       "summary": "",
       "image": null,
       "image_source": null,
@@ -456,57 +407,29 @@
         "University of Alaska Fairbanks Athletics"
       ],
       "coverage": [],
-      "score": 4.92
+      "score": 4.9
     },
     {
-      "title": "Costa Rica bars UN special rapporteur on Palestinian territories from entering country over ‘links to terrorist acts’",
-      "link": "https://krdo.com/news/national-world/cnn-world/2026/11/28/costa-rica-bars-un-special-rapporteur-on-palestinian-territories-from-entering-country-over-links-to-terrorist-acts/",
+      "title": "Car on fire causes big delays on I-25 in El Paso County",
+      "link": "https://krdo.com/news/2026/11/28/car-on-fire-causes-big-delays-on-i-25-in-el-paso-county/",
       "source": "KRDO",
-      "published": "2026-11-28T07:14:56+00:00",
-      "summary": "By Alessandra Freitas, CNN (CNN) — Costa Rica has denied entry to a United Nations special rapporteur focused on the human rights of Palestinians, citing national security concerns after she was subject to an “international alert over…",
-      "image": "https://krdo.com/wp-content/uploads/2026/11/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXd6Y3ZieXEwMDAwM2I2dGJwY3R1azE1-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2Ntd3pid2tmZDAwOHYyN3FpM2ZncDI5NnY-scaled.jpg",
+      "published": "2026-11-29T05:58:21+00:00",
+      "summary": "EL PASO COUNTY, Colo. (KRDO) - A car fully on fire caused major delays for drivers heading north on I-25 Saturday evening. It was happening between the Mesa Ridge Parkway exit and the South Academy Boulevard exit in the southern part of…",
+      "image": "https://krdo.com/wp-content/uploads/2026/11/car-on-fire.jpg",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
       ],
       "coverage": [],
-      "score": 4.91
+      "score": 4.9
     },
     {
-      "title": "Dejé que Siri escuchara mis conversaciones durante semanas. ¿Qué hizo bien y qué hizo mal?",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/11/28/deje-que-siri-escuchara-mis-conversaciones-durante-semanas-que-hizo-bien-y-que-hizo-mal/",
+      "title": "Palmer Ridge advances to 3A championship with dominant win over Mead",
+      "link": "https://krdo.com/news/sports-news/2026/11/28/palmer-ridge-advances-to-3a-championship-with-dominant-win-over-mead/",
       "source": "KRDO",
-      "published": "2026-11-28T07:14:28+00:00",
-      "summary": "Por Lisa Eadicicco, CNN El fin de semana pasado encontré algo sorprendente al abrir la aplicación de Siri en mi iPhone: un resumen de una conversación privada con mi esposo. El resumen en sí no fue lo sorprendente; había activado una nueva…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.91
-    },
-    {
-      "title": "Preliminary tests show no lead in water bodies near Iowa detonation, EPA says",
-      "link": "https://krdo.com/news/national-world/cnn-national/2026/11/28/preliminary-tests-show-no-lead-in-water-bodies-near-iowa-detonation-epa-says/",
-      "source": "KRDO",
-      "published": "2026-11-28T07:08:10+00:00",
-      "summary": "By Taylor Romine, Karina Tsui, CNN (CNN) — Three days after volatile materials were detonated at an Iowa ammunition plant, a first set of preliminary tests from around the site show no elevated lead levels in public water supplies, the…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.91
-    },
-    {
-      "title": "McClave wins the 8 man state championship",
-      "link": "https://krdo.com/news/2026/11/27/mcclave-high-school/",
-      "source": "KRDO",
-      "published": "2026-11-28T05:49:39+00:00",
-      "summary": "McClave won the eight man state championship game against West Grand 52-40 on Friday Night.",
-      "image": "https://krdo.com/wp-content/uploads/2026/11/Screenshot-2026-11-27-224604.png",
+      "published": "2026-11-29T05:49:12+00:00",
+      "summary": "MONUMENT, Colo. (KRDO)--From start to finish, Palmer Ridge football is once again in the state championship game. After falling to Dakota Ridge in 4A, this year, they'll play Timnath in the 3A state championship game.",
+      "image": "https://krdo.com/wp-content/uploads/2026/11/palmer-ridge-fb.jpg",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
@@ -515,12 +438,12 @@
       "score": 4.89
     },
     {
-      "title": "Monarch Mountain opening a week earlier than last year, skiers optimistic this year will be better",
-      "link": "https://krdo.com/news/2026/11/27/monarch-mountain-opening-a-week-earlier-than-last-year-skiers-optimistic-this-year-will-be-better/",
+      "title": "¿Cómo debes administrar tus ahorros cuando te acercas a la jubilación? Un experto nos da su opinión",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/11/28/como-debes-administrar-tus-ahorros-cuando-te-acercas-a-la-jubilacion-un-experto-nos-da-su-opinion/",
       "source": "KRDO",
-      "published": "2026-11-28T05:43:30+00:00",
-      "summary": "COLORADO SPRINGS, Colo. (KRDO) - Thanksgiving is now in the rearview mirror, and Colorado Springs is still waiting for snow. Yes, yes, I know there have been flurries, but nothing measurable. A similar snow drought happened last year in…",
-      "image": "https://krdo.com/wp-content/uploads/2026/11/Ski-szn.jpg",
+      "published": "2026-11-29T05:48:14+00:00",
+      "summary": "Por Jeanne Sahadi, CNN Muchas personas que se acercan a la jubilación se preguntan cómo equilibrar los tres pilares de la administración del dinero: proteger lo que han ahorrado durante décadas, seguir invirtiendo para obtener algo de…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
@@ -529,25 +452,25 @@
       "score": 4.89
     },
     {
-      "title": "No. 18 Colorado College inept on offense, upset by Alaska",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQakEyVzBDd295OXZwMl9meW9fS3AzSVEtRGJoZEtEY2Q2SWI2VkxFWGt1ZmMxWG9IS2tma0h6cm4yWHJtZGR3bVlSR3ZGRmdLYmptRFJWWGtfMV9DZDJLaDRPYXo3MXFrRGdld0MtRDFYZlRoVVp5eDJuQmkzYXJ0ZjBHREsxT09vZ0NwWUtlU2dLZmVTR09ITUhFaFlrQQ?oc=5",
-      "source": "Denver Gazette",
-      "published": "2026-11-28T05:35:10+00:00",
+      "title": "Former Colorado State football players pen letter of concern about Jim Mora’s program - The Athletic",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSWNRV0huWnJiX09nWGpuRWktdE9hMGpfOGtuRXNDVHVZaFFLMGRFN2pWbmxFV0k3bTZCTHN2OVVpcy1qNmdQVG9qaC14XzdDbjZvcDRUWnBlREdLXzRWZ2pOdVlNUDhyUmtCN0FERThOS2FxU21kNjJrNE1TanJQMm5OT2pUSWdMbzAxMjRoUlEtQUM0LW80?oc=5",
+      "source": "The New York Times",
+      "published": "2026-11-29T05:07:00+00:00",
       "summary": "",
       "image": null,
       "image_source": null,
       "outlets": [
-        "Denver Gazette"
+        "The New York Times"
       ],
       "coverage": [],
-      "score": 4.89
+      "score": 4.88
     },
     {
-      "title": "After the flood, Nepal feared a visitor drought. Turns out the pull of the mountains is stronger than the fear of their fury",
-      "link": "https://krdo.com/entertainment/cnn-style/2026/11/27/after-the-flood-nepal-feared-a-visitor-drought-turns-out-the-pull-of-the-mountains-is-stronger-than-the-fear-of-their-fury/",
+      "title": "How North Korea built the world’s best army of hackers",
+      "link": "https://krdo.com/news/national-world/cnn-world/2026/11/28/how-north-korea-built-the-worlds-best-army-of-hackers/",
       "source": "KRDO",
-      "published": "2026-11-28T05:00:15+00:00",
-      "summary": "By Todd Symons, CNN Khumbu Valley, Nepal (CNN) — It’s hard to convince people you’re not crazy when you tell them you’re traveling to a country that’s just suffered a cataclysmic disaster. The whole world saw the shocking images of the…",
+      "published": "2026-11-29T05:00:15+00:00",
+      "summary": "By Jessie Yeung, CNN It’s one of the poorest and most secretive countries on Earth, where most people have no access to the outside world. Even the elite few with phones or computers are limited to a censored intranet, and watching foreign…",
       "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
       "image_source": "KRDO",
       "outlets": [
@@ -557,66 +480,130 @@
       "score": 4.88
     },
     {
-      "title": "Buffs Rally Past Clemson To Reach Back-to-Back Sweet 16s",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVDhZdUJRblpoSkxET1pIWDRXQ2c2UU8wcGRXOWNYa1lIWVR2alRPWXUtcll4dllVaGg2Q2kwQzdKZkN4LUN6cXFnM2o4aHNHcnFwWkRCWjY3YXI0Z0RpaWF5MDNSb3A3c0pOZlpDN0kzcFVpUkdkdWw4TjNTSmxsRjBrRDRMelRBNnBaRG1jWEJVN1ZPOV9KOGE4ajVsUlln?oc=5",
-      "source": "University of Colorado Athletics",
-      "published": "2026-11-28T04:42:26+00:00",
-      "summary": "",
-      "image": null,
-      "image_source": null,
+      "title": "CSU Pueblo endures windy conditions for a 22-17 playoff win over Central Washington",
+      "link": "https://krdo.com/news/sports-news/2026/11/28/csu-pueblo-endures-windy-conditions-for-a-22-17-playoff-win-over-central-washington/",
+      "source": "KRDO",
+      "published": "2026-11-29T04:51:11+00:00",
+      "summary": "PUEBLO, Colo. (KRDO)--A second half delay due to a wind storm couldn't stop the Pack from winning another playoff game at home as they improve to 13-0. They advance to the Division II quarterfinals where they will play Harding for one last…",
+      "image": "https://krdo.com/wp-content/uploads/2026/11/CSUP-BEATS-CWU.jpg",
+      "image_source": "KRDO",
       "outlets": [
-        "University of Colorado Athletics"
+        "KRDO"
       ],
       "coverage": [],
       "score": 4.88
     },
     {
-      "title": "Avalanche rally from down three late in third, defeat Wild in shootout",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSEdyeTdQU1N2ZE5xajRiMXMxZGRsWE1oMmlOTUJiMkhzeDVtX2pFZGdmTW0zbjMzbnI2NHl2LVVkUGU3TTEzejFEQXdSTXVnZ0tWUXM1MDJWT3J4YXZVSjBmOTVjRXk1M3EzTUhhZkYxZkxtc2tZbUt5bjdCTzZGanFRQkVJWlFCb2ltN2ZNaw?oc=5",
-      "source": "NHL.com",
-      "published": "2026-11-28T03:51:26+00:00",
-      "summary": "",
-      "image": null,
-      "image_source": null,
+      "title": "Numerous aftershocks felt after preliminary 5.0 earthquake strikes off the coast near Los Angeles",
+      "link": "https://krdo.com/news/national-world/cnn-national/2026/11/28/strong-earthquake-strikes-off-the-coast-near-los-angeles/",
+      "source": "KRDO",
+      "published": "2026-11-29T04:44:27+00:00",
+      "summary": "By Eduardo Cuevas, Sara Sidner, Rebekah Riess, Isa Mudannayake, Taylor Galgano, CNN (CNN) — Residents across the Los Angeles area were rattled by a preliminary magnitude 5.0 earthquake Saturday morning that precipitated dozens of…",
+      "image": "https://krdo.com/wp-content/uploads/2026/11/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXgwcDAwemEwMDhyMjdxYjJ1bDFha3Jz-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteDBwMDB6YTAwOHMyN3FiM2oxcGI4MXM-scaled.jpg",
+      "image_source": "KRDO",
       "outlets": [
-        "NHL.com"
+        "KRDO"
       ],
-      "coverage": [
-        {
-          "source": "NHL.com",
-          "title": "Avalanche Scores Three Extra-Attacker Goals, Erases 3-0 Third-Period Deficit to Defeat Wild 4-3 in Shootout",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnajRnc3hldFJPbFpUbDJGODU4ZjRPVjNfRG83c25PMWhSUTZrbFl4ZjdzNUNudHIyY3gwb0o4VzZIeUQ3TDg1Rk5GXzZXc2hyMWEtaW5ZNnc0NmxJc2syY2ZZSDY?oc=5"
-        }
-      ],
-      "score": 4.87
+      "coverage": [],
+      "score": 4.88
     },
     {
-      "title": "Eagles Tripped Up by San Diego, 3-1",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVUFFMnNSOTM2aWRHTE5FMWlRb0RvWWVsLUJlV2M2bmM0NFpoMExBN2xkZ2dXX1lUVHFLTkdJcW1KNHc4ekwwRnFKeW51dC1EZnFGSHJNak41QzlUTXNfWWtHXzk3ZkZxblQ5ZEFialRSdzlLRG11QlFBUVRWTmdYNmp6Zw?oc=5",
-      "source": "Colorado Eagles",
-      "published": "2026-11-28T03:47:40+00:00",
+      "title": "Postponed Macy’s 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns",
+      "link": "https://sentinelcolorado.com/nation-world/nation/postponed-macys-100th-thanksgiving-day-parade-gets-a-do-over-with-100-balloons-and-1000-clowns/",
+      "source": "Sentinel Colorado",
+      "published": "2026-11-29T04:34:21+00:00",
+      "summary": "Macy's 100th Thanksgiving Day Parade returned on Saturday following a rare postponement due to a major storm.",
+      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/11/AP26332524245752.jpg?fit=1024%2C682&ssl=1",
+      "image_source": "Sentinel Colorado",
+      "outlets": [
+        "Sentinel Colorado"
+      ],
+      "coverage": [],
+      "score": 4.88
+    },
+    {
+      "title": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
+      "link": "https://sentinelcolorado.com/nation-world/nation/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment/",
+      "source": "Sentinel Colorado",
+      "published": "2026-11-29T04:33:04+00:00",
+      "summary": "\"This isn't just about laws. This is about people, and this is about ensuring that people are protected\"",
+      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/11/AP26329038935509.jpg?fit=1024%2C682&ssl=1",
+      "image_source": "Sentinel Colorado",
+      "outlets": [
+        "Sentinel Colorado"
+      ],
+      "coverage": [],
+      "score": 4.88
+    },
+    {
+      "title": "United Fidelity Bank seized in biggest US bank failure since 2024",
+      "link": "https://sentinelcolorado.com/nation-world/nation/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024/",
+      "source": "Sentinel Colorado",
+      "published": "2026-11-29T04:28:03+00:00",
+      "summary": "First Citizens Bank will take over all deposits and assets, reopening 22 branches by this coming Monday.",
+      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/11/AP26332593571635.jpg?fit=1024%2C682&ssl=1",
+      "image_source": "Sentinel Colorado",
+      "outlets": [
+        "Sentinel Colorado"
+      ],
+      "coverage": [],
+      "score": 4.88
+    },
+    {
+      "title": "Somali American Uber driver attacked near Minneapolis has died",
+      "link": "https://sentinelcolorado.com/nation-world/nation/somali-american-uber-driver-attacked-near-minneapolis-has-died/",
+      "source": "Sentinel Colorado",
+      "published": "2026-11-29T04:25:02+00:00",
+      "summary": "Authorities stated they currently lack sufficient evidence to prove the attack was motivated by bias.",
+      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/11/AP26322007271577-1.jpg?fit=1024%2C682&ssl=1",
+      "image_source": "Sentinel Colorado",
+      "outlets": [
+        "Sentinel Colorado"
+      ],
+      "coverage": [],
+      "score": 4.88
+    },
+    {
+      "title": "Voters delivered a rebuke. But Trump is sticking to his agenda",
+      "link": "https://sentinelcolorado.com/nation-world/nation/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda/",
+      "source": "Sentinel Colorado",
+      "published": "2026-11-29T04:21:38+00:00",
+      "summary": "President Trump doubled down on controversial tariffs and allies following a significant midterm election loss.",
+      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/11/AP26328739022863.jpg?fit=1024%2C682&ssl=1",
+      "image_source": "Sentinel Colorado",
+      "outlets": [
+        "Sentinel Colorado"
+      ],
+      "coverage": [],
+      "score": 4.88
+    },
+    {
+      "title": "With a win over UCF to finish 5-7, Deion Sanders awaits his fate at Colorado",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQM0FUeVFCT1JlY085NXptRm9NVmQwdFNqRmhqeGN2Q1dFQ3VNU0NmbUNJWnk2ZjFrSGxxd3dsOXJER3l2d3VMeFBjcVo0MDJOdDZHNFA5eV9TbnBxZS13eUxuaDN3S3JRNmw1WkMzaWZKaEFaNHIzaFdnWk8tbGF3RnNHT1JjWFBSVEp1ekEtT085YkhRdVRpSkk2NElHTW9BZnR1bkJvMWh5YWUxdXBUemdTZzh1VmVvV3poOXo1MTJuMjlWQUoxaU0wM3FVdFNjalZn?oc=5",
+      "source": "NBC Sports",
+      "published": "2026-11-29T04:08:19+00:00",
       "summary": "",
       "image": null,
       "image_source": null,
       "outlets": [
-        "Colorado Eagles"
+        "NBC Sports"
       ],
       "coverage": [],
       "score": 4.87
     },
     {
-      "title": "Colorado publishes 30-year vision for forest health, outlining plans to create a ‘culture shift’ and increase wildfire mitigation",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeU4ybE9JVXF0TXR0SS1UMEE4SjZ5OGZjS2syYzhyZ0g3YTBNTzFvMVgzZDR6UE5rRFBjRWhwV1BUamJzZnJOR2xQejVSWGpKNmEydDBNWHhRUXk1X0QtT05oSHdfQ2pybG5xdVA2TXgwNi1DZDRUYlFRMXVnbXEwa0Z2eUh4TDdGN0g5WFg4NkcwOTg?oc=5",
-      "source": "VailDaily.com",
-      "published": "2026-11-28T03:27:18+00:00",
+      "title": "Rams Flex Early, Fall in the End",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQWZRNzktcFhVbzAxUHFmcGhEdHdST3NmalRSaG1VaU9EeWxQNVg0NlU0QXVSMWZWQ0FTN1Q5Z0VHUWhzY1kxRVdBdWJQbGdYM3JZZmJkWjVSUV9rekJYbkQwbmNSWGIzZElwdlN0MXBUWDJWWDFIODROdjFRS2hZc0hR?oc=5",
+      "source": "Colorado State Athletics",
+      "published": "2026-11-29T03:56:28+00:00",
       "summary": "",
       "image": null,
       "image_source": null,
       "outlets": [
-        "VailDaily.com"
+        "Colorado State Athletics"
       ],
       "coverage": [],
-      "score": 4.86
+      "score": 4.87
     }
   ]
 }
