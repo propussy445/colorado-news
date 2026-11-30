@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T14:19:15.239490+00:00",
+  "updated": "2026-11-30T14:39:20.676285+00:00",
   "days": 7,
   "sources_ok": [
     "The Colorado Sun (10)",
@@ -12,52 +12,25 @@
   ],
   "stories": [
     {
-      "title": "Colorado crews recover body of missing hiker days after solo summit on 14er",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdlhQc0YtMVBibFZ1SUJLUEpyZHF2ckZ6dXZ5azN2ZXdyRkVxX3NMOTVCX0NsQmlPZ19MRUlCdnUtWklsX2FTV2o1WFNjczBnYVRuTTUxRjYxdVpnTVlFaXI2aWprRExRUGt3YmJiSVlMOUlualRmaVZtLWcyWHhIMnJCOHFVaDdJY2IxOW1vZG5rY3RhRDRhdjFsdE11NnlNcXZ1N21zS09nWHVNQmJxdA?oc=5",
-      "source": "CBS News",
-      "published": "2026-11-25T17:29:30+00:00",
-      "summary": "",
-      "image": null,
-      "image_source": null,
+      "title": "Conservative and far-right parties win Spain’s national election, defeating Sánchez",
+      "link": "https://sentinelcolorado.com/noapple/conservative-and-far-right-parties-win-spains-national-election-defeating-sanchez/",
+      "source": "Sentinel Colorado",
+      "published": "2026-11-30T03:14:40+00:00",
+      "summary": "Mission complete! — Santiago Abascal",
+      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/11/AP26333819499483.jpg?fit=1024%2C682&ssl=1",
+      "image_source": "Sentinel Colorado",
       "outlets": [
-        "Backpacker Magazine",
-        "CBS News",
-        "The Denver Post"
+        "KRDO",
+        "Sentinel Colorado"
       ],
       "coverage": [
         {
-          "source": "Backpacker Magazine",
-          "title": "Hiker Found Dead on Colorado 14er Days After Disappearing During Solo Summit",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNazE4TmpGc2p5dUVGN1pXcHpmUGh1LWR6a0Y5RnUwWGFiWXMxZktRUmUzdHVqSGtyMU5MN1NteTY0V3pJYmFtcE9EaTJvV2RtQnF1RVFWaGhWdHZXSVZDbFlFVTZkVkt1a1NFVC1zRlpzcTZPX3ZVZ0w2eTl3RTJnZnlOT1ZJZw?oc=5"
-        },
-        {
-          "source": "The Denver Post",
-          "title": "Missing hiker found dead after fall on Colorado 14er",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR2dJbmo2OW45N19BRU1XS2wwUU5VUE9IUkJJcEx3U1M3SFNUQjl3djRkUVYxWl9kaUZxRWpkWFZmTjlUUGF4WnBaZEotMVNuaVRjNUxrZDhvUFptb3M2NHZKeHdCcGRxVktCRk5NMG5Sb25aOWROLWUxdEVERmxFbQ?oc=5"
+          "source": "KRDO",
+          "title": "Conservatives win Spain’s election but need far right to govern, ending eight years of PM Sánchez",
+          "link": "https://krdo.com/news/national-world/cnn-world/2026/11/29/conservatives-win-spains-election-but-need-far-right-to-govern-ending-eight-years-of-pm-sanchez/"
         }
       ],
-      "score": 9.84
-    },
-    {
-      "title": "I-70 closed in both directions due to multiple crashes, adverse road conditions",
-      "link": "https://kdvr.com/news/local/i-70-closed-in-both-directions-due-to-multiple-crashes-adverse-road-conditions/",
-      "source": "FOX31 Denver",
-      "published": "2026-11-29T00:42:07+00:00",
-      "summary": "Interstate 70 was closed in both directions between Georgetown and the Eisenhower Tunnel due to multiple crashes and adverse road conditions.",
-      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/11/image-2-e1795912647928.png?w=850",
-      "image_source": "FOX31 Denver",
-      "outlets": [
-        "FOX31 Denver",
-        "The Denver Post"
-      ],
-      "coverage": [
-        {
-          "source": "The Denver Post",
-          "title": "I-70 closed in Colorado mountains after crashes, road conditions",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTHZXVXZSYS1sT2huYVpLdzhHU25CQkplcm1HYlF2LV9SUklmekI2TFVMaVU5UXQtVktZb0RLWlowVThuYWtqWElwbHBLNmdIOGZlamUyd2lEMmVjSzJxSmJSZ0lyYm1kaEs4TEU4T1hTd3hPY0duVEFlU28wbjhuZWxzcw?oc=5"
-        }
-      ],
-      "score": 7.83
+      "score": 7.86
     },
     {
       "title": "Things to do in Denver this weekend, Nov. 27-29",
@@ -78,7 +51,28 @@
           "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPM1JmM3lwWjBNSUh1R3dtRXA1cWY0WWxRXzJXNkkwclhGZl8xTFNEcDFZeUNKY1R1RXl3NHFibnBTNFRRcnlIdHJUWWVuZ3MxcVNwcllaTGhQUDNFMGJBM3FEWjJKcHkxTlBaZTdNS1NVd1pTZ1RuNkVSSDJBdUNvU2FKX2hEV3ZsRFdaV1d1WHQwU0xEamttamJKQm1jQVVJcGFTWlNZUEc0QlV5bEIwWGgwaGtwUGpnTGhPekdsZ0lJVXpEMDhtcDFBZ1B2elExdExSVnNhdGZnNzN5YmhkemxBM3NYYndJenh0N01udzQ?oc=5"
         }
       ],
-      "score": 7.36
+      "score": 7.06
+    },
+    {
+      "title": "Hiker Found Dead on Colorado 14er Days After Disappearing During Solo Summit",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNazE4TmpGc2p5dUVGN1pXcHpmUGh1LWR6a0Y5RnUwWGFiWXMxZktRUmUzdHVqSGtyMU5MN1NteTY0V3pJYmFtcE9EaTJvV2RtQnF1RVFWaGhWdHZXSVZDbFlFVTZkVkt1a1NFVC1zRlpzcTZPX3ZVZ0w2eTl3RTJnZnlOT1ZJZw?oc=5",
+      "source": "Backpacker Magazine",
+      "published": "2026-11-25T06:04:50+00:00",
+      "summary": "",
+      "image": null,
+      "image_source": null,
+      "outlets": [
+        "Backpacker Magazine",
+        "The Denver Post"
+      ],
+      "coverage": [
+        {
+          "source": "The Denver Post",
+          "title": "Missing hiker found dead after fall on Colorado 14er",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR2dJbmo2OW45N19BRU1XS2wwUU5VUE9IUkJJcEx3U1M3SFNUQjl3djRkUVYxWl9kaUZxRWpkWFZmTjlUUGF4WnBaZEotMVNuaVRjNUxrZDhvUFptb3M2NHZKeHdCcGRxVktCRk5NMG5Sb25aOWROLWUxdEVERmxFbQ?oc=5"
+        }
+      ],
+      "score": 6.39
     },
     {
       "title": "myColorado app shut down to protect data after cybersecurity incident",
@@ -99,84 +93,272 @@
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTGlMa3ZRZFhBMlQ2b29JX0RpWTk4QzV4T3dVYmMxdXQwcnJpZVNJbEFqU29xUUNqX3lkd3JQdnZTeWQ4enFGUXd1Y2daaUIyVk1ZeUJ5TTR5NWVpd0hZQXZTaHpmOHpOcTRCVWN5WEJ1aVJhek5GUVE2ZWJraF96clFuWmVyN29YOFNQSFdSZm83a09L?oc=5"
         }
       ],
-      "score": 6.56
+      "score": 6.25
     },
     {
-      "title": "Winter storm brings heavy snow to Colorado mountains, snow showers possible across Denver metro",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcGRKRHJHME5TNVVkTDFOazU4V1hYSVBfckJ2emk4MjEtRElnYTJ4OFUwdzBNQ0t5TEgwVTlFR0g1OU9NbnNSRGVLTFk2T043QXNCV2ljMWxLSFRjMmJQaTZDUGdTTDY4ZTkwWGNxZDk4cHR4QlZ6TDBLRDE4VnFobVRHRFJUOHJ3OXV4MVZxRlJJT0hNcHNtMlBseHl0c3RIaV80QVpYYU9rUFJWdUEza0VfNTVqMmlrdGpDa1BrUG5tc0RSNkxGUDVJU0xDQQ?oc=5",
-      "source": "CBS News",
-      "published": "2026-11-29T13:50:12+00:00",
+      "title": "Movie Review: Mason Reeves shines in Beth de Araújo’s ‘Josephine’ with Channing Tatum",
+      "link": "https://sentinelcolorado.com/uncategorized/movie-review-mason-reeves-shines-in-beth-de-araujos-josephine-with-channing-tatum/",
+      "source": "Sentinel Colorado",
+      "published": "2026-11-30T14:28:55+00:00",
+      "summary": "Beth de Araújo's award-winning drama film Josephine, starring newcomer Mason Reeves alongside Channing Tatum and Gemma Chan, is scheduled to be released in theaters this Friday.",
+      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/11/AP26320719285039.jpg?fit=1024%2C682&ssl=1",
+      "image_source": "Sentinel Colorado",
+      "outlets": [
+        "Sentinel Colorado"
+      ],
+      "coverage": [],
+      "score": 5.0
+    },
+    {
+      "title": "Movie Review: Coming-of-age witch tale ‘Hexed’ offers impish Hailee Steinfeld, evil Jodie Foster",
+      "link": "https://sentinelcolorado.com/uncategorized/movie-review-coming-of-age-witch-tale-hexed-offers-impish-hailee-steinfeld-evil-jodie-foster/",
+      "source": "Sentinel Colorado",
+      "published": "2026-11-30T14:28:54+00:00",
+      "summary": "The new Disney animated film Hexed features Jodie Foster as a jealous queen in a predictable yet visually lovely tale about a teenage witch discovering her powers alongside her mother.",
+      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/11/AP26327244013736.jpg?fit=1024%2C553&ssl=1",
+      "image_source": "Sentinel Colorado",
+      "outlets": [
+        "Sentinel Colorado"
+      ],
+      "coverage": [],
+      "score": 5.0
+    },
+    {
+      "title": "Inside Greenland’s push for fine dining, from polar night logistics to ‘kaffemik’ traditions",
+      "link": "https://sentinelcolorado.com/uncategorized/inside-greenlands-push-for-fine-dining-from-polar-night-logistics-to-kaffemik-traditions/",
+      "source": "Sentinel Colorado",
+      "published": "2026-11-30T14:27:52+00:00",
+      "summary": "A new generation of chefs in Greenland is transforming traditional Inuit ingredients into modern fine-dining experiences through restaurants like Ulo, Sarfalik, and Tamassa.",
+      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/11/AP26322531759559.jpg?fit=1024%2C682&ssl=1",
+      "image_source": "Sentinel Colorado",
+      "outlets": [
+        "Sentinel Colorado"
+      ],
+      "coverage": [],
+      "score": 5.0
+    },
+    {
+      "title": "Movie Review: Ariana Grande gives a moribund franchise a pair of shock paddles in ‘Focker In-Law’",
+      "link": "https://sentinelcolorado.com/uncategorized/movie-review-ariana-grande-gives-a-moribund-franchise-a-pair-of-shock-paddles-in-focker-in-law/",
+      "source": "Sentinel Colorado",
+      "published": "2026-11-30T14:27:22+00:00",
+      "summary": "Ariana Grande breathes new life into the Focker cinematic universe as a corporate coach and former FBI hostage negotiator in the new film 'Focker In-Law,' which is scheduled to hit theaters this Wednesday.",
+      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/11/AP26322688580573.jpg?fit=1024%2C682&ssl=1",
+      "image_source": "Sentinel Colorado",
+      "outlets": [
+        "Sentinel Colorado"
+      ],
+      "coverage": [],
+      "score": 5.0
+    },
+    {
+      "title": "Nicolas Sarkozy given 5-year sentence after conviction for criminal conspiracy upheld by Paris court",
+      "link": "https://krdo.com/news/national-world/cnn-world/2026/11/30/nicolas-sarkozys-conviction-for-criminal-conspiracy-over-alleged-libya-funding-scheme-upheld-by-paris-court/",
+      "source": "KRDO",
+      "published": "2026-11-30T14:12:27+00:00",
+      "summary": "By Lauren Kent, Lucie Lepellec, CNN (CNN) — Former French President Nicolas Sarkozy was handed a five-year prison term on Monday after he failed in his bid to overturn his conviction for criminal conspiracy in an alleged scheme to finance…",
+      "image": "https://krdo.com/wp-content/uploads/2026/11/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXd5eGRtZGMwMDAyM2I2dDMyMDNma3hp-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2Ntd3hsZXQ1NTAwOGwyN3FkZnYzcjZyaHg.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.99
+    },
+    {
+      "title": "Strong 7.4-magnitude earthquake near Alaska prompts brief tsunami warning",
+      "link": "https://krdo.com/news/national-world/cnn-national/2026/11/30/strong-7-4-magnitude-earthquake-near-alaska-prompts-brief-tsunami-advisory/",
+      "source": "KRDO",
+      "published": "2026-11-30T14:04:24+00:00",
+      "summary": "By Alex Stambaugh, Laura Sharman, CNN (CNN) — A powerful 7.4-magnitude earthquake struck near Alaska’s remote Aleutian Islands on Sunday night, according to the US Geological Survey, triggering a tsunami warning for parts of the island…",
+      "image": "https://krdo.com/wp-content/uploads/2026/11/AKearthquakeratislands.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.99
+    },
+    {
+      "title": "Toon in Monday",
+      "link": "https://sentinelcolorado.com/opinion/toon-in-monday-586/",
+      "source": "Sentinel Colorado",
+      "published": "2026-11-30T14:00:17+00:00",
       "summary": "",
-      "image": null,
-      "image_source": null,
+      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/11/ignoring-commandments-for-shareholder-value.png?fit=600%2C428&ssl=1",
+      "image_source": "Sentinel Colorado",
       "outlets": [
-        "CBS News"
+        "Sentinel Colorado"
       ],
       "coverage": [],
       "score": 4.99
     },
     {
-      "title": "Colorado Springs small business robbed on Small Business Saturday, police say",
-      "link": "https://krdo.com/news/2026/11/29/colorado-springs-small-business-robbed-on-small-business-saturday-police-say/",
-      "source": "KRDO",
-      "published": "2026-11-29T13:36:04+00:00",
-      "summary": "COLORADO SPRINGS, Colo. (KRDO) - The Saturday after Thanksgiving is meant to be a day for shoppers to rally behind small businesses, but one Colorado Springs shop experienced anything but support. According to the Colorado Springs Police…",
-      "image": "https://krdo.com/wp-content/uploads/2026/11/Untitled-Design-16-1.png",
-      "image_source": "KRDO",
+      "title": "REEL NEWS IN A RUSH: Top headlines in Friday’s NewsMinute video",
+      "link": "https://sentinelcolorado.com/nation-world/nation/reel-news-in-a-rush-top-headlines-in-fridays-newsminute-video-15/",
+      "source": "Sentinel Colorado",
+      "published": "2026-11-30T13:55:48+00:00",
+      "summary": "",
+      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-6.53.00-AM.png?fit=742%2C424&ssl=1",
+      "image_source": "Sentinel Colorado",
       "outlets": [
-        "KRDO"
+        "Sentinel Colorado"
       ],
       "coverage": [],
       "score": 4.99
     },
     {
-      "title": "A cold Sunday into a calm start to the week",
-      "link": "https://krdo.com/video/weather-video-2/2026/11/29/a-cold-sunday-into-a-calm-start-to-the-week/",
+      "title": "6.8-magnitude earthquake strikes southern Mexico",
+      "link": "https://krdo.com/news/2026/11/30/6-8-magnitude-earthquake-strikes-southern-mexico/",
       "source": "KRDO",
-      "published": "2026-11-29T12:45:08+00:00",
-      "summary": "Today: Coldest temperatures of the week bring a really chilly Sunday morning. The winds calm down but waking up will be in the mid-20s for Colorado Springs with morning temperatures in the teens for high country areas. Highs stay cold and…",
-      "image": "https://krdo.b-cdn.net/2025/11/11.10.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.98
-    },
-    {
-      "title": "Israel’s Netanyahu and rival Eisenkot hold talks to try and break election deadlock",
-      "link": "https://krdo.com/news/national-world/cnn-world/2026/11/29/running-out-of-options-israels-netanyahu-offers-power-sharing-deal-to-main-rival-eisenkot/",
-      "source": "KRDO",
-      "published": "2026-11-29T12:27:43+00:00",
-      "summary": "By Tal Shalev, Oren Liebermann, CNN Jerusalem (CNN) — Israel’s caretaker Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot held talks Sunday to try to break the deadlock created by last month’s election. The talks, at…",
-      "image": "https://krdo.com/wp-content/uploads/2026/11/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXgwbmM5b3MwMDAwM2I2dHpxOGNlcWNp-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteDBuNTN5eDAxMDkyOHFuYXZ2bmdxZHA-scaled.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.98
-    },
-    {
-      "title": "¿Acabará la IA con la estrella del stop-motion? Este director dice que depende de ti",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/11/29/acabara-la-ia-con-la-estrella-del-stop-motion-este-director-dice-que-depende-de-ti/",
-      "source": "KRDO",
-      "published": "2026-11-29T12:25:55+00:00",
-      "summary": "Por Jason Kravarik, CNN Pregúntale a un chatbot de IA cuál es la favorita al premio Óscar a la mejor película de animación y la respuesta será “Wildwood”. Es un poco irónico, ya que la película se opone tajantemente a la IA y emplea 233…",
+      "published": "2026-11-30T13:55:01+00:00",
+      "summary": "By Gonzalo Zegarra, CNN (CNN) — A 6.8-magnitude earthquake shook southern Mexico on Monday morning, according to the National Seismological Service. The institute reported that the epicenter was around 18 miles (30 kilometers) southwest of…",
       "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
       ],
       "coverage": [],
+      "score": 4.99
+    },
+    {
+      "title": "Un sismo de magnitud 6,8 sacude el sur de México",
+      "link": "https://krdo.com/news/2026/11/30/un-sismo-de-magnitud-68-sacude-el-sur-de-mexico/",
+      "source": "KRDO",
+      "published": "2026-11-30T13:50:22+00:00",
+      "summary": "Por CNN en Español Un sismo de magnitud 6,8 remeció el sur de México la mañana de este lunes, según informó el Servicio Sismológico Nacional. El instituto indicó que el epicentro se ubicó a 30 kilómetros al suroeste de Tonalá, estado de…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.99
+    },
+    {
+      "title": "La salida de Netanyahu podría darle a Israel la oportunidad de lograr lo que la guerra por sí sola no pudo",
+      "link": "https://krdo.com/news/2026/11/30/la-salida-de-netanyahu-podria-darle-a-israel-la-oportunidad-de-lograr-lo-que-la-guerra-por-si-sola-no-pudo/",
+      "source": "KRDO",
+      "published": "2026-11-30T13:48:04+00:00",
+      "summary": "Análisis por Brett H. McGurk, CNN El mandato de Benjamin Netanyahu como primer ministro de Israel podría estar llegando a su fin. Su principal rival, Gadi Eisenkot, exjefe del Estado Mayor de las Fuerzas de Defensa de Israel, se acerca…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.99
+    },
+    {
+      "title": "Un fuerte sismo de magnitud 7,4 cerca de Alaska activa un breve aviso de tsunami",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/11/30/un-fuerte-sismo-de-magnitud-74-cerca-de-alaska-activa-un-breve-aviso-de-tsunami/",
+      "source": "KRDO",
+      "published": "2026-11-30T13:42:42+00:00",
+      "summary": "Por Alex Stambaugh y Laura Sharman, CNN Un potente sismo de magnitud 7,4 sacudió el mar de Bering el domingo por la noche, según el Servicio Geológico de Estados Unidos (USGS, por sus siglas en inglés), lo que generó un breve aviso de…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.99
+    },
+    {
+      "title": "Netanyahu tried to sell an Iran attack as early as this week to rival Eisenkot, sources say",
+      "link": "https://krdo.com/news/national-world/cnn-world/2026/11/30/netanyahu-tried-to-sell-an-iran-attack-as-early-as-this-week-to-rival-eisenkot-sources-say/",
+      "source": "KRDO",
+      "published": "2026-11-30T13:29:44+00:00",
+      "summary": "By Tal Shalev, CNN Jerusalem (CNN) — Israeli Prime Minister Benjamin Netanyahu sought backing for an attack on Iran as early as this week from his rival, Gadi Eisenkot, who has been tasked with forming Israel’s next government, according…",
+      "image": "https://krdo.com/wp-content/uploads/2026/11/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXgzYWJ3Y3kwMDAwM2I2dGlmbTJ5Mzhv-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteDM5ZzllazAwZnEyOG93ZTA1NTdlMnY.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.99
+    },
+    {
+      "title": "As many as 38,000 children taken from Ukraine to Russia and occupied Crimea during war, report finds",
+      "link": "https://krdo.com/politics/cnn-us-politics/2026/11/30/as-many-as-38000-children-taken-from-ukraine-to-russia-during-war-report-finds/",
+      "source": "KRDO",
+      "published": "2026-11-30T13:06:32+00:00",
+      "summary": "By Jennifer Hansler, CNN (CNN) — As many as 38,601 children were taken from Ukraine to Russia and occupied Crimea following Russia’s invasion in 2022, according to a new report. The Yale Humanitarian Research Lab, which has tracked the…",
+      "image": "https://krdo.com/wp-content/uploads/2026/11/ukraine-kids-cnn.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
       "score": 4.98
     },
     {
-      "title": "“Una discusión imposible de ganar”: ¿qué se siente cuando te acusan de haber escrito tu cuento con IA?",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/11/29/una-discusion-imposible-de-ganar-que-se-siente-cuando-te-acusan-de-haber-escrito-tu-cuento-con-ia/",
+      "title": "Aspen Acres fire inspires college students to host free emergency preparedness event and giveaway",
+      "link": "https://krdo.com/news/2026/11/30/aspen-acres-fire-inspires-college-students-to-host-free-emergency-preparedness-event-and-giveaway/",
       "source": "KRDO",
-      "published": "2026-11-29T12:09:32+00:00",
-      "summary": "T.M. Brown El escritor zimbabwense Simbarashe Kundizeza ganó el 6 de octubre el Premio Caine de Escritura Africana por su cuento “The Blue Fighter”, la historia de un padre de un suburbio de Harare con una obsesión por los peces exóticos…",
+      "published": "2026-11-30T12:59:53+00:00",
+      "summary": "PUEBLO, Colo. (KRDO) - A group of 13 students at Colorado State University-Pueblo (CSU Pueblo) have spent months organizing Saturday's event for their leadership class. One of the students proposed the idea to her classmates after the…",
+      "image": "https://krdo.com/wp-content/uploads/2026/11/Untitled-Design-2026-11-30T062828.686.png",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.98
+    },
+    {
+      "title": "Two years of construction projects, utility work finally winding down on Galley Road in east Colorado Springs",
+      "link": "https://krdo.com/news/top-stories/2026/11/30/two-years-of-construction-projects-utility-work-finally-winding-down-on-galley-road-in-east-colorado-springs/",
+      "source": "KRDO",
+      "published": "2026-11-30T12:58:55+00:00",
+      "summary": "Colorado Springs Utilities is entering the final phase of a multi-year infrastructure project to replace a water main along Galley Road, which is expected to conclude within approximately two weeks.",
+      "image": "https://krdo.com/wp-content/uploads/2026/11/Untitled-design-76.png",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.98
+    },
+    {
+      "title": "Colorado reportedly makes Deion Sanders decision as Cincinnati fires coach with identical record",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV1JqVldaU2lfaTZiSHNEa1JsWXFXU2FhV3hPQWdReUsxbGNodUtVczkyYkFKWGJjSjkzNHN0OWItdGk1cXdJdVBlYy03ZEZRTFcwN05Ka3hoNjNXVk9jbGFWWWJReHZkc01JTnJkTTVwZjBYM2FyZ3ZUWWY5MFRzQmJzNGRxaFpuMS1sR25Dak9pVzNJT3R0ek5PTHFjc2ducndPd2gzOHI?oc=5",
+      "source": "Yahoo Sports",
+      "published": "2026-11-30T12:48:30+00:00",
+      "summary": "",
+      "image": null,
+      "image_source": null,
+      "outlets": [
+        "Yahoo Sports"
+      ],
+      "coverage": [
+        {
+          "source": "Yahoo Sports",
+          "title": "Colorado reportedly makes decision on Deion Sanders",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMTlBeVVGRVQyNGhyclBYbFhXQ09xWW1ySFcyOVdQbVlNYzBOdWZ1MlRUX0lkUldnanYwSjhiUHBZNzd5aHREOUlEcGNSbVhFdnkxZ0J5dDdtODVrcHhhU2tWREQtVTg1RktDZjY0OHNVUFlqM1BGazJEOTJrT1FvcW1NeEo5dkZDeXJvdDBDVnowektzbHM0S19aTlN4bUlHVXBILXhWb2FSdw?oc=5"
+        }
+      ],
+      "score": 4.98
+    },
+    {
+      "title": "Sánchez steps down as Socialist Party leader as Spain’s far right set to play kingmaker to conservatives",
+      "link": "https://krdo.com/news/national-world/cnn-world/2026/11/30/conservatives-win-spains-election-but-need-far-right-to-govern-polls-show/",
+      "source": "KRDO",
+      "published": "2026-11-30T12:46:40+00:00",
+      "summary": "By Tim Lister, Vasco Cotovio and Jack Guy, CNN Madrid (CNN) — A far-right party is set to join Spain’s government for the first time since the end of dictator Francisco Franco’s rule more than 50 years ago, after the conservative People’s…",
+      "image": "https://krdo.com/wp-content/uploads/2026/11/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXgyNWc0cXgwMDAwM2I2dGhrdjUwZ2Mw-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2Ntd3hmejl1bTAwNHQyZG5sODdkbzk4Yms-scaled.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.98
+    },
+    {
+      "title": "En Texas y Florida, las elecciones fueron más que un no a Trump: ¿qué límites esperan para la política migratoria?",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/11/30/en-texas-y-florida-las-elecciones-fueron-mas-que-un-no-a-trump-que-limites-esperan-para-la-politica-migratoria/",
+      "source": "KRDO",
+      "published": "2026-11-30T12:23:09+00:00",
+      "summary": "Por Rocío Muñoz-Ledo, CNN en Español En el Valle del Río Grande, una marca de camionetas se volvió “casi famosa”, cuenta a CNN Jorge Flores. Es la que usan los agentes de ICE, y desde que empezaron a verlas, dice, cundió el pánico entre…",
       "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
       "image_source": "KRDO",
       "outlets": [
@@ -186,40 +368,178 @@
       "score": 4.97
     },
     {
-      "title": "Veterans’ abortion restrictions likely to stay in place for months as lawsuit timeline stretches",
-      "link": "https://coloradonewsline.com/2026/11/29/repub/veterans-abortion-restrictions-lawsuit/",
-      "source": "Colorado Newsline",
-      "published": "2026-11-29T11:00:18+00:00",
-      "summary": "Despite a lawsuit and opposition from newly empowered congressional Democrats, the U.S. Department of Veterans Affairs’ tight abortion restrictions are likely to remain in place for at least six months, if not longer. The VA policy, in…",
-      "image": "https://coloradonewsline.com/wp-content/uploads/2026/11/VA-sign-1024x683-1.jpg",
-      "image_source": "Colorado Newsline",
+      "title": "Los Ángeles enfrenta esta semana una inusual amenaza de inundaciones potencialmente mortales",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/11/30/una-potente-tormenta-amenaza-con-causar-lluvias-e-inundaciones-en-el-sur-de-california-esta-semana/",
+      "source": "KRDO",
+      "published": "2026-11-30T12:15:30+00:00",
+      "summary": "Por Tyler Ory y Briana Waxman, CNN Los Ángeles se enfrenta a una grave amenaza de peligrosas inundaciones esta semana, debido a una poderosa tormenta que se desplazará sobre el sur de California desde el martes hasta el miércoles. Según el…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "image_source": "KRDO",
       "outlets": [
-        "Colorado Newsline"
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.97
+    },
+    {
+      "title": "Capturan a presa embarazada que había escapado durante un traslado penitenciario en Nuevo México",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/11/30/capturan-a-presa-embarazada-que-habia-escapado-durante-un-traslado-penitenciario-en-nuevo-mexico/",
+      "source": "KRDO",
+      "published": "2026-11-30T12:10:09+00:00",
+      "summary": "Por Laura Sharman, CNN Una mujer embarazada que estaba presa y escapó la semana pasada tras robar un vehículo de transporte penitenciario fue capturada y puesta nuevamente bajo custodia en Nuevo México el domingo por la noche, informaron…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.97
+    },
+    {
+      "title": "Three people shot and killed Sunday in Cortez, Colorado; suspect found dead",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdEVKVGs3YVpjRHhILWI2MzAwMWpTcGJTcHpTTGc5LUVIRVNCdkdfTWxCdjBNR0tVOFd5SVhRdDdQTXBuYWRHWG1Sbmtvc2dGXzBCMVlWcVBxdWNOMnBEdklzdi0wMFVUU2o1clI1TUFkUnphRmRvVXpjV0pfY2dhaFNmem5LamlQTzBWR185ODlfckxVU1F2dGZWTFBfQTRweDlCaGI0aFJ6RTRTVVFQaA?oc=5",
+      "source": "KOAT",
+      "published": "2026-11-30T11:32:00+00:00",
+      "summary": "",
+      "image": null,
+      "image_source": null,
+      "outlets": [
+        "KOAT"
       ],
       "coverage": [],
       "score": 4.96
     },
     {
-      "title": "’Tis the season to read: 10 authors give their picks for the annual SunLit holiday book guide",
-      "link": "https://coloradosun.com/2026/11/29/sunlit-2026-holiday-book-guide/",
+      "title": "Philippines former leader Duterte goes on trial at ICC for crimes against humanity",
+      "link": "https://krdo.com/news/national-world/cnn-world/2026/11/30/philippines-former-leader-duterte-goes-on-trial-at-icc-for-crimes-against-humanity/",
+      "source": "KRDO",
+      "published": "2026-11-30T11:31:22+00:00",
+      "summary": "By Kathleen Magramo, CNN (CNN) — Former Philippine President Rodrigo Duterte has pleaded not guilty at the International Criminal Court to charges of crimes against humanity for overseeing a brutal “drugs war” while in office that…",
+      "image": "https://krdo.com/wp-content/uploads/2026/11/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXd5b29hODQwMDFhM2I2dDNwbGd2OXU3-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2Ntd3g3ZzFjeDAwMnoyN25vM2M4cmV4bTg.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.96
+    },
+    {
+      "title": "Mientras la Estación Espacial Internacional se acerca a su retiro, la estación china recibe a su primer astronauta extranjero",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/11/30/mientras-la-estacion-espacial-internacional-se-acerca-a-su-retiro-la-estacion-china-recibe-a-su-primer-astronauta-extranjero/",
+      "source": "KRDO",
+      "published": "2026-11-30T11:17:49+00:00",
+      "summary": "Steven Jiang, Sophia Saifi y Simone McCarthy La cápsula china Shenzhou-23 regresó este lunes a la Tierra con el primer astronauta extranjero que viaja en el programa espacial de China. Es la demostración más reciente de la ambición de…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.96
+    },
+    {
+      "title": "Exclusive: Iran’s top security official vows to inflict ‘economic crisis’ if US restarts conflict",
+      "link": "https://krdo.com/news/national-world/cnn-world/2026/11/30/exclusive-irans-top-security-official-vows-to-inflict-economic-crisis-if-us-restarts-conflict-2/",
+      "source": "KRDO",
+      "published": "2026-11-30T11:16:04+00:00",
+      "summary": "By Frederik Pleitgen, Mostafa Salem, Claudia Otto, CNN Tehran, Iran (CNN) — Iran’s top national security official has issued a stark warning to Washington and its global allies, vowing to inflict the “greatest economic crisis of the…",
+      "image": "https://krdo.com/wp-content/uploads/2026/11/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXgyZXY5b2swMDA0M2I2dGRsYXVmOGE3-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteDI5dG9xbjAwd2cyOHAxZDBpdTN0bTk-scaled.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [
+        {
+          "source": "KRDO",
+          "title": "Exclusive: Iran’s top security official vows to inflict ‘economic crisis’ if US restarts conflict",
+          "link": "https://krdo.com/news/2026/11/29/exclusive-irans-top-security-official-vows-to-inflict-economic-crisis-if-us-restarts-conflict/"
+        }
+      ],
+      "score": 4.96
+    },
+    {
+      "title": "Run Rabbit Run puts $100,000 on the line for ultramarathon winners",
+      "link": "https://coloradosun.com/2026/11/30/run-rabbit-run-prize-purse-increased/",
       "source": "The Colorado Sun",
-      "published": "2026-11-29T10:43:00+00:00",
-      "summary": "This year’s selections span the globe a variety of genres to help find a treasure for someone on your holiday gift — or for yourself",
-      "image": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/11/Holiday-book-guide-2026-featured.png?fit=1024%2C703&ssl=1",
+      "published": "2026-11-30T11:15:00+00:00",
+      "summary": "The Steamboat Springs race's record-setting prize is an investment in ultrarunning and bringing top competitors to Colorado.",
+      "image": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2022/10/JULIE-AND-BADGER-GP.jpeg?fit=1024%2C765&ssl=1",
       "image_source": "The Colorado Sun",
       "outlets": [
         "The Colorado Sun"
       ],
       "coverage": [],
-      "score": 4.95
+      "score": 4.96
     },
     {
-      "title": "Spain’s Sánchez stood up against Trump. His own voters may be about to bring him down",
-      "link": "https://krdo.com/news/national-world/cnn-world/2026/11/29/spains-sanchez-stood-up-against-trump-his-own-voters-may-be-about-to-bring-him-down/",
+      "title": "We found 188 local apartment buildings that qualify for a $360M settlement. Is yours one?",
+      "link": "https://denverite.com/2026/11/30/realpage-settlement-denver-apartment-lookup/",
+      "source": "Denverite",
+      "published": "2026-11-30T11:10:00+00:00",
+      "summary": "A federal judge approved a settlement over allegations that landlords used RealPage, a rental-pricing software, to drive up rents.",
+      "image": "https://wp-denverite.s3.amazonaws.com/wp-content/uploads/sites/4/2026/08/260810-HOUSING-APARTMENTS-CONDOS-RESIDENTIAL-REAL-ESTATE-WASHINGTON-PARK-WEST-KEVINJBEATY-01.jpg",
+      "image_source": "Denverite",
+      "outlets": [
+        "Denverite"
+      ],
+      "coverage": [],
+      "score": 4.96
+    },
+    {
+      "title": "Tracking warm temps & gusty winds before midweek storm",
+      "link": "https://krdo.com/weather/2026/11/30/tracking-warm-temps-gusty-winds-before-midweek-storm/",
       "source": "KRDO",
-      "published": "2026-11-29T10:39:55+00:00",
-      "summary": "By Vasco Cotovio, CNN Madrid (CNN) — For much of the past few years, Spanish Prime Minister Pedro Sánchez has enjoyed the kind of international reputation that few politicians do. A staunch supporter of Ukraine and vocal advocate for…",
-      "image": "https://krdo.com/wp-content/uploads/2026/11/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXd5dWFpc3owMDBxM2I2dG9pb3Y3ZXRw-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2Ntd3czNXhhNjAwMXgyOG95MnV1dTFycXk.jpg",
+      "published": "2026-11-30T11:06:17+00:00",
+      "summary": "TODAY: Expect highs in the 60s along and east of I-25. A disturbance to our north will bring light snow to our Northern Mountains and widespread gusty winds (20-40 MPH). TOMORROW: We're tracking more mostly dry conditions, occasionally…",
+      "image": "https://krdo.com/wp-content/uploads/2026/11/11.30.png",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.96
+    },
+    {
+      "title": "What does it take to beat an incumbent mayor in Denver?",
+      "link": "https://denverite.com/2026/11/30/denver-mayor-incumbents-election-odds/",
+      "source": "Denverite",
+      "published": "2026-11-30T11:05:00+00:00",
+      "summary": "A blizzard can help.",
+      "image": "https://wp-denverite.s3.amazonaws.com/wp-content/uploads/sites/4/2017/03/IMG_6674.jpg",
+      "image_source": "Denverite",
+      "outlets": [
+        "Denverite"
+      ],
+      "coverage": [],
+      "score": 4.96
+    },
+    {
+      "title": "Colorado’s Rutinel wants to reverse Trump policies on healthcare and fight corruption",
+      "link": "https://coloradonewsline.com/2026/11/30/colorado-rutinel-healthcare-corruption/",
+      "source": "Colorado Newsline",
+      "published": "2026-11-30T11:00:11+00:00",
+      "summary": "Manny Rutinel will soon represent Colorado’s 8th Congressional District, once considered to be a handful of toss-ups in the country. The Commerce City Democrat won a district decided by less than 1 percentage point in its first two…",
+      "image": "https://coloradonewsline.com/wp-content/uploads/2026/11/Rutinel3-1024x795.jpg",
+      "image_source": "Colorado Newsline",
+      "outlets": [
+        "Colorado Newsline"
+      ],
+      "coverage": [
+        {
+          "source": "Colorado Newsline",
+          "title": "Colorado’s Rutinel wants to reverse Trump policies on healthcare and fight corruption",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLV9hRVFMcTFtU05KV1YxZm83VFNfTXQ5a0MtcWkwWk55U2k1dDdDa3lDSDNUYzVWSE54RDZmTVpyRWZfZ2s0S1NxcmFwNlNPNlpIQmlMR0x3dGtMNlJDZEFpT2xPb3ZEVktaMEhueUVnUEdyZy0wUHIxVmVIdWpZUzhSaFZpZw?oc=5"
+        }
+      ],
+      "score": 4.96
+    },
+    {
+      "title": "Georgia Tech says former coach was fired for ‘toxic team environment.’ Her case heads to the Supreme Court",
+      "link": "https://krdo.com/politics/cnn-us-politics/2026/11/30/georgia-tech-says-former-coach-was-fired-for-toxic-team-environment-her-case-heads-to-the-supreme-court/",
+      "source": "KRDO",
+      "published": "2026-11-30T11:00:16+00:00",
+      "summary": "By John Fritze, CNN (CNN) — A lawyer for former NCAA basketball coach MaChelle Joseph will tell the Supreme Court on Monday that she should be allowed to sue Georgia Tech under a landmark federal law that bars sex discrimination at…",
+      "image": "https://krdo.com/wp-content/uploads/2026/11/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXd3ZjJ3azcwMDAxM2I2dDVieGdpbzZ5-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2Ntd3dka3Q2YzAwM3oyN3FmMHE2ZjFnZ2c.jpg",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
@@ -228,382 +548,80 @@
       "score": 4.95
     },
     {
-      "title": "US money has disrupted European soccer. But will the investment party last or fizzle out?",
-      "link": "https://krdo.com/sports/cnn-sports/2026/11/29/us-money-has-disrupted-european-soccer-but-will-the-investment-party-last-or-fizzle-out/",
-      "source": "KRDO",
-      "published": "2026-11-29T10:30:15+00:00",
-      "summary": "By Fraser Godden, CNN (CNN) — Few markets have attracted more attention than English soccer in recent years, with US investors the most enthusiastic suitors in a scene that has also played out to varying degrees across Europe. Of the 92…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.95
-    },
-    {
-      "title": "Cómo Corea del Norte creó el mejor ejército de hackers del mundo",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/11/29/como-corea-del-norte-creo-el-mejor-ejercito-de-hackers-del-mundo/",
-      "source": "KRDO",
-      "published": "2026-11-29T10:27:16+00:00",
-      "summary": "Por Jessie Yeung, CNN Es uno de los países más pobres y herméticos de la Tierra, donde la mayoría de la población no tiene acceso al mundo exterior. Incluso los pocos miembros de la élite que disponen de teléfonos o computadoras están…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.95
-    },
-    {
-      "title": "Littwin: Mike Johnston is up for reelection. Can he learn from the defeats of DeGette and Bennet?",
-      "link": "https://coloradosun.com/2026/11/29/mike-johnston-denver-mayor-opinion-littwin/",
+      "title": "As Colorado tourism changes, small towns and rural counties look for creative ways to keep up",
+      "link": "https://coloradosun.com/2026/11/30/colorado-communities-adapting-shifting-tourism/",
       "source": "The Colorado Sun",
-      "published": "2026-11-29T10:05:00+00:00",
-      "summary": "Progressives Lisa Calderon and Shontel Lewis could face moderately liberal Johnston. How far left has the city turned?",
-      "image": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2022/07/Littwin-Opinion-Featured-Image.png?fit=1024%2C536&ssl=1",
+      "published": "2026-11-30T11:00:00+00:00",
+      "summary": "The Colorado Tourism Office is offering 100 hours of free guidance to places looking for a little extra help",
+      "image": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2024/08/Clear-Creek-tubing-Golden-AJC-01-scaled.jpg?fit=1024%2C683&ssl=1",
       "image_source": "The Colorado Sun",
       "outlets": [
         "The Colorado Sun"
       ],
-      "coverage": [],
-      "score": 4.95
-    },
-    {
-      "title": "Nicolais: Neither Nebraska nor CU football has mattered much since they stopped playing each other after Thanksgiving",
-      "link": "https://coloradosun.com/2026/11/29/cu-nebraska-football-opinion-nicolais/",
-      "source": "The Colorado Sun",
-      "published": "2026-11-29T10:03:00+00:00",
-      "summary": "For nearly two decades the two teams fought for dominance and national titles, now just being bowl eligible is a tall order",
-      "image": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2022/08/Nicolais-Opinion-Featured-Image.png?fit=1024%2C536&ssl=1",
-      "image_source": "The Colorado Sun",
-      "outlets": [
-        "The Colorado Sun"
+      "coverage": [
+        {
+          "source": "The Colorado Sun",
+          "title": "As Colorado tourism changes, small towns and rural counties look for creative ways to keep up",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ05xak5pN0NqbWJhTjFydGYyR29qMEd3dGpUaGxLQmNrR2NHU0E5ZlA5RWJsb3U1dGtvNlpxRkNhdklldVJrY0ZTd2RQdE9Eb0YxaHZka3p5MHp1Vzctem9TV0ZLaktOMk1JRjNSeGptak5aeW5QbHkycDVzY1RNRGctaEtaQmFZenc?oc=5"
+        }
       ],
-      "coverage": [],
       "score": 4.95
     },
     {
-      "title": "Will AI kill the stop-motion star? This director says it’s up to you",
-      "link": "https://krdo.com/money/cnn-business-consumer/2026/11/29/will-ai-kill-the-stop-motion-star-this-director-says-its-up-to-you/",
-      "source": "KRDO",
-      "published": "2026-11-29T10:00:15+00:00",
-      "summary": "By Jason Kravarik, CNN (CNN) — Ask an AI chatbot what the Oscar frontrunner is for best animated feature and the answer is “Wildwood.” That’s a bit ironic, since the film is defiantly anti-AI, using 233 puppets with 142,030 interchangeable…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
-      "image_source": "KRDO",
+      "title": "When this Filipino restaurant closed, there was only one direction to go: ‘abante’",
+      "link": "https://denverite.com/2026/11/30/filipino-food-pop-up-abante-denver/",
+      "source": "Denverite",
+      "published": "2026-11-30T11:00:00+00:00",
+      "summary": "“We don't have to ask anybody and we can do exactly what we want to do.”",
+      "image": "https://wp-denverite.s3.amazonaws.com/wp-content/uploads/sites/4/2026/10/261025-KASAMA-FESTIVAL-FILIPINO-PHILIPPINES-FOOD-NORTH-CAPITOL-HILL-CULTURE-RESTAURANTS-ABANTE-KEVINJBEATY-44.jpg",
+      "image_source": "Denverite",
       "outlets": [
-        "KRDO"
+        "Denverite"
       ],
       "coverage": [],
       "score": 4.95
     },
     {
-      "title": "Vietnam-scarred protagonist of “27 Knots” explains how “I’m the sum of my experiences”",
-      "link": "https://coloradosun.com/2026/11/29/sunlit-27-knots-martin-j-smith/",
-      "source": "The Colorado Sun",
-      "published": "2026-11-29T09:15:00+00:00",
-      "summary": "\"27 Knots\": In a confessional letter to his wife, former Navy sniper Vance Leford begins to explain how his combat experience impacted his life.",
-      "image": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/11/27-Knots-logo.png?fit=1024%2C683&ssl=1",
-      "image_source": "The Colorado Sun",
-      "outlets": [
-        "The Colorado Sun"
-      ],
-      "coverage": [],
-      "score": 4.94
-    },
-    {
-      "title": "Martin J. Smith’s Vietnam vet brother opened up. A novel was born.",
-      "link": "https://coloradosun.com/2026/11/29/sunlit-martin-j-smith-27-knots/",
-      "source": "The Colorado Sun",
-      "published": "2026-11-29T09:10:00+00:00",
-      "summary": "Martin J. Smith's conversation with his older brother at the VA hospital sparked the what-if that inspired the author's post-Vietnam war thriller, \"27 Knots.\"",
-      "image": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/11/Martin-Smith-logo.png?fit=1024%2C683&ssl=1",
-      "image_source": "The Colorado Sun",
-      "outlets": [
-        "The Colorado Sun"
-      ],
-      "coverage": [],
-      "score": 4.94
-    },
-    {
-      "title": "Out West Books mixes thriller, sci-fi and holiday horror",
-      "link": "https://coloradosun.com/2026/11/29/out-west-books-november-recommendations-2026/",
-      "source": "The Colorado Sun",
-      "published": "2026-11-29T09:05:00+00:00",
-      "summary": "Out West Books in Grand Junction recommends Carter Wilson's latest thriller, a different alien invasion and an angel's bungled assignment.",
-      "image": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2023/01/Out-West-Books-picks.png?fit=1024%2C683&ssl=1",
-      "image_source": "The Colorado Sun",
-      "outlets": [
-        "The Colorado Sun"
-      ],
-      "coverage": [],
-      "score": 4.93
-    },
-    {
-      "title": "‘An impossible argument to win’: What it’s like to be told AI wrote your story",
-      "link": "https://krdo.com/news/national-world/cnn-world/2026/11/29/an-impossible-argument-to-win-what-its-like-to-be-told-ai-wrote-your-story/",
+      "title": "Spain’s election delivers another blow to Europe’s shrinking left. Who’s still standing?",
+      "link": "https://krdo.com/news/national-world/cnn-world/2026/11/30/spains-election-delivers-another-blow-to-europes-shrinking-left-whos-still-standing/",
       "source": "KRDO",
-      "published": "2026-11-29T09:00:15+00:00",
-      "summary": "By T.M. Brown, CNN (CNN) — The Zimbabwean author Simbarashe Kundizeza won the Caine Prize for African Writing on October 6 for his short story “The Blue Fighter,” a tale about a father in suburban Harare who has a financially ruinous…",
+      "published": "2026-11-30T10:35:31+00:00",
+      "summary": "By Sophie Tanno, CNN (CNN) — Spain’s election results have delivered another blow to Europe’s embattled left, with a likely right-wing coalition replacing the Socialist-led government and reducing the already small group of left-wing…",
+      "image": "https://krdo.com/wp-content/uploads/2026/11/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXd4dmJldGEwMDBiM2I2dHR1ZnB5d2Y4-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2Ntd3hmc2pibzAwN3QyOHA0MTlicTJ3Z2s-scaled.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.95
+    },
+    {
+      "title": "Laughter and slow-reading Proust. How one artist tackles life’s toughest moments",
+      "link": "https://krdo.com/entertainment/cnn-style/2026/11/30/laughter-and-slow-reading-proust-how-one-artist-tackles-lifes-toughest-moments/",
+      "source": "KRDO",
+      "published": "2026-11-30T10:30:57+00:00",
+      "summary": "By Leah Dolan, CNN (CNN) — What is joy? C.S. Lewis thought it was a bittersweet ache sent by God. For Marie Kondo it’s a sparse apartment. Maira Kalman, the New York-based artist and author, thinks it something unexpected and surprising,…",
+      "image": "https://krdo.com/wp-content/uploads/2026/11/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXgzMWgzZHMwMDA4M2I2d2F5b2twc3pm-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteDMxZWRtaTAwYWIyN3FsNWd5bzdyOGE.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.95
+    },
+    {
+      "title": "El autor del tiroteo masivo de Fort Hood comparecerá ante un tribunal federal días antes de su ejecución programada",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/11/30/el-autor-del-tiroteo-masivo-de-fort-hood-comparecera-ante-un-tribunal-federal-dias-antes-de-su-ejecucion-programada/",
+      "source": "KRDO",
+      "published": "2026-11-30T10:26:29+00:00",
+      "summary": "Por Andy Rose, CNN Por primera vez en años, el hombre que mató a sangre fría a 13 soldados en Fort Hood saldrá de los muros grises vigilados y del alambre de púas de su prisión militar. Mirará a un juez a los ojos y le pedirá que detenga…",
       "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
       ],
       "coverage": [],
-      "score": 4.93
-    },
-    {
-      "title": "El cuidado infantil es “como una segunda hipoteca”: una persona teme si puede pagarlo pese a las buenas noticias financieras",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/11/29/el-cuidado-infantil-es-como-una-segunda-hipoteca-una-persona-teme-si-puede-pagarlo-pese-a-las-buenas-noticias-financieras/",
-      "source": "KRDO",
-      "published": "2026-11-29T07:26:22+00:00",
-      "summary": "Por Jeanne Sahadi, CNN Abbey Graf ha estado pasando unos buenos meses. Varias semanas después de enterarse, por medio de la planificadora financiera certificada Stacy Francis, de que sus activos actuales y sus constantes hábitos de ahorro…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.91
-    },
-    {
-      "title": "Deion Sanders made his case to stay at Colorado. Now the decision isn’t his",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaXkzSXdxbDRPRWtKUENvNzd0b0I4NGlQTVBlUUpZTXVIZ0lwM2FxdW1Vd0lEb1RJd3BOMDM2XzJlTnlBS3V6clA0OS16V3BLTmhBRmtHNjR6M21Qc1Z3aEdEQndKRHNEcFdLN2RqTDkwVDZvdGFFcmQ5UW5QbEZPejF1bVB5QmFkQ1VnNUlzWXQ2LWQ5M3dfeHVpZUhhMzdQal81cE8xZ0pOV1l2enlodEpFM2RMT0VQdVYzZ19sXzUzRlhv?oc=5",
-      "source": "USA Today",
-      "published": "2026-11-29T07:26:00+00:00",
-      "summary": "",
-      "image": null,
-      "image_source": null,
-      "outlets": [
-        "USA Today"
-      ],
-      "coverage": [],
-      "score": 4.91
-    },
-    {
-      "title": "Deion Sanders wants to return to Colorado after 5-7 season: ‘I know the problems’",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRE5BU0F5Z2FsX2pxaUZ5WkM5VWk4cnJHLXNTYjVmbkwyS3R0RjVnTXFnM2VVeVNwdkF2Qk05S1pBZ0pzblg1cXpXMThrakRWUHFFMzRlS0dVWk5IWDRrSFE5UVBxbVYzdXVqdThJeWRNU2tjZzRGRXpVMGg1TXhBN2FSRzYyeWZSXy1zOG1jS3BrUQ?oc=5",
-      "source": "The New York Times",
-      "published": "2026-11-29T06:28:39+00:00",
-      "summary": "",
-      "image": null,
-      "image_source": null,
-      "outlets": [
-        "The New York Times"
-      ],
-      "coverage": [],
-      "score": 4.9
-    },
-    {
-      "title": "Nanooks Fall to No. 18/18 Colorado College in Series Finale",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYWE4MWlTTzQ2VmlLT0pXNjh5YmFWR1o2dXBfbDlnbFJ5a2VGQmZieGVnS1lRZFdYbHViNldnY0tvN3pHUHlaRFpKdURJcjFBNE5xbHRhT01GSnAxT3NNVTdWTXNpS1B3TGQ3a1c0Qlhqbm0zVzgzLVYwUS1fb1NzZU9rS25Qa2JveWVDTjU0VmVLX1A0WFdXZ3d4dF96LU4yVi11UTE1X3phSG0zOEF4WHpsSzZnWTRoRlpoUVhB?oc=5",
-      "source": "University of Alaska Fairbanks Athletics",
-      "published": "2026-11-29T06:02:46+00:00",
-      "summary": "",
-      "image": null,
-      "image_source": null,
-      "outlets": [
-        "University of Alaska Fairbanks Athletics"
-      ],
-      "coverage": [],
-      "score": 4.9
-    },
-    {
-      "title": "Car on fire causes big delays on I-25 in El Paso County",
-      "link": "https://krdo.com/news/2026/11/28/car-on-fire-causes-big-delays-on-i-25-in-el-paso-county/",
-      "source": "KRDO",
-      "published": "2026-11-29T05:58:21+00:00",
-      "summary": "EL PASO COUNTY, Colo. (KRDO) - A car fully on fire caused major delays for drivers heading north on I-25 Saturday evening. It was happening between the Mesa Ridge Parkway exit and the South Academy Boulevard exit in the southern part of…",
-      "image": "https://krdo.com/wp-content/uploads/2026/11/car-on-fire.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.9
-    },
-    {
-      "title": "Palmer Ridge advances to 3A championship with dominant win over Mead",
-      "link": "https://krdo.com/news/sports-news/2026/11/28/palmer-ridge-advances-to-3a-championship-with-dominant-win-over-mead/",
-      "source": "KRDO",
-      "published": "2026-11-29T05:49:12+00:00",
-      "summary": "MONUMENT, Colo. (KRDO)--From start to finish, Palmer Ridge football is once again in the state championship game. After falling to Dakota Ridge in 4A, this year, they'll play Timnath in the 3A state championship game.",
-      "image": "https://krdo.com/wp-content/uploads/2026/11/palmer-ridge-fb.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.89
-    },
-    {
-      "title": "¿Cómo debes administrar tus ahorros cuando te acercas a la jubilación? Un experto nos da su opinión",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/11/28/como-debes-administrar-tus-ahorros-cuando-te-acercas-a-la-jubilacion-un-experto-nos-da-su-opinion/",
-      "source": "KRDO",
-      "published": "2026-11-29T05:48:14+00:00",
-      "summary": "Por Jeanne Sahadi, CNN Muchas personas que se acercan a la jubilación se preguntan cómo equilibrar los tres pilares de la administración del dinero: proteger lo que han ahorrado durante décadas, seguir invirtiendo para obtener algo de…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.89
-    },
-    {
-      "title": "Former Colorado State football players pen letter of concern about Jim Mora’s program - The Athletic",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSWNRV0huWnJiX09nWGpuRWktdE9hMGpfOGtuRXNDVHVZaFFLMGRFN2pWbmxFV0k3bTZCTHN2OVVpcy1qNmdQVG9qaC14XzdDbjZvcDRUWnBlREdLXzRWZ2pOdVlNUDhyUmtCN0FERThOS2FxU21kNjJrNE1TanJQMm5OT2pUSWdMbzAxMjRoUlEtQUM0LW80?oc=5",
-      "source": "The New York Times",
-      "published": "2026-11-29T05:07:00+00:00",
-      "summary": "",
-      "image": null,
-      "image_source": null,
-      "outlets": [
-        "The New York Times"
-      ],
-      "coverage": [],
-      "score": 4.88
-    },
-    {
-      "title": "How North Korea built the world’s best army of hackers",
-      "link": "https://krdo.com/news/national-world/cnn-world/2026/11/28/how-north-korea-built-the-worlds-best-army-of-hackers/",
-      "source": "KRDO",
-      "published": "2026-11-29T05:00:15+00:00",
-      "summary": "By Jessie Yeung, CNN It’s one of the poorest and most secretive countries on Earth, where most people have no access to the outside world. Even the elite few with phones or computers are limited to a censored intranet, and watching foreign…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.88
-    },
-    {
-      "title": "CSU Pueblo endures windy conditions for a 22-17 playoff win over Central Washington",
-      "link": "https://krdo.com/news/sports-news/2026/11/28/csu-pueblo-endures-windy-conditions-for-a-22-17-playoff-win-over-central-washington/",
-      "source": "KRDO",
-      "published": "2026-11-29T04:51:11+00:00",
-      "summary": "PUEBLO, Colo. (KRDO)--A second half delay due to a wind storm couldn't stop the Pack from winning another playoff game at home as they improve to 13-0. They advance to the Division II quarterfinals where they will play Harding for one last…",
-      "image": "https://krdo.com/wp-content/uploads/2026/11/CSUP-BEATS-CWU.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.88
-    },
-    {
-      "title": "Numerous aftershocks felt after preliminary 5.0 earthquake strikes off the coast near Los Angeles",
-      "link": "https://krdo.com/news/national-world/cnn-national/2026/11/28/strong-earthquake-strikes-off-the-coast-near-los-angeles/",
-      "source": "KRDO",
-      "published": "2026-11-29T04:44:27+00:00",
-      "summary": "By Eduardo Cuevas, Sara Sidner, Rebekah Riess, Isa Mudannayake, Taylor Galgano, CNN (CNN) — Residents across the Los Angeles area were rattled by a preliminary magnitude 5.0 earthquake Saturday morning that precipitated dozens of…",
-      "image": "https://krdo.com/wp-content/uploads/2026/11/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXgwcDAwemEwMDhyMjdxYjJ1bDFha3Jz-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteDBwMDB6YTAwOHMyN3FiM2oxcGI4MXM-scaled.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.88
-    },
-    {
-      "title": "Postponed Macy’s 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns",
-      "link": "https://sentinelcolorado.com/nation-world/nation/postponed-macys-100th-thanksgiving-day-parade-gets-a-do-over-with-100-balloons-and-1000-clowns/",
-      "source": "Sentinel Colorado",
-      "published": "2026-11-29T04:34:21+00:00",
-      "summary": "Macy's 100th Thanksgiving Day Parade returned on Saturday following a rare postponement due to a major storm.",
-      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/11/AP26332524245752.jpg?fit=1024%2C682&ssl=1",
-      "image_source": "Sentinel Colorado",
-      "outlets": [
-        "Sentinel Colorado"
-      ],
-      "coverage": [],
-      "score": 4.88
-    },
-    {
-      "title": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
-      "link": "https://sentinelcolorado.com/nation-world/nation/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment/",
-      "source": "Sentinel Colorado",
-      "published": "2026-11-29T04:33:04+00:00",
-      "summary": "\"This isn't just about laws. This is about people, and this is about ensuring that people are protected\"",
-      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/11/AP26329038935509.jpg?fit=1024%2C682&ssl=1",
-      "image_source": "Sentinel Colorado",
-      "outlets": [
-        "Sentinel Colorado"
-      ],
-      "coverage": [],
-      "score": 4.88
-    },
-    {
-      "title": "United Fidelity Bank seized in biggest US bank failure since 2024",
-      "link": "https://sentinelcolorado.com/nation-world/nation/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024/",
-      "source": "Sentinel Colorado",
-      "published": "2026-11-29T04:28:03+00:00",
-      "summary": "First Citizens Bank will take over all deposits and assets, reopening 22 branches by this coming Monday.",
-      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/11/AP26332593571635.jpg?fit=1024%2C682&ssl=1",
-      "image_source": "Sentinel Colorado",
-      "outlets": [
-        "Sentinel Colorado"
-      ],
-      "coverage": [],
-      "score": 4.88
-    },
-    {
-      "title": "Somali American Uber driver attacked near Minneapolis has died",
-      "link": "https://sentinelcolorado.com/nation-world/nation/somali-american-uber-driver-attacked-near-minneapolis-has-died/",
-      "source": "Sentinel Colorado",
-      "published": "2026-11-29T04:25:02+00:00",
-      "summary": "Authorities stated they currently lack sufficient evidence to prove the attack was motivated by bias.",
-      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/11/AP26322007271577-1.jpg?fit=1024%2C682&ssl=1",
-      "image_source": "Sentinel Colorado",
-      "outlets": [
-        "Sentinel Colorado"
-      ],
-      "coverage": [],
-      "score": 4.88
-    },
-    {
-      "title": "Voters delivered a rebuke. But Trump is sticking to his agenda",
-      "link": "https://sentinelcolorado.com/nation-world/nation/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda/",
-      "source": "Sentinel Colorado",
-      "published": "2026-11-29T04:21:38+00:00",
-      "summary": "President Trump doubled down on controversial tariffs and allies following a significant midterm election loss.",
-      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/11/AP26328739022863.jpg?fit=1024%2C682&ssl=1",
-      "image_source": "Sentinel Colorado",
-      "outlets": [
-        "Sentinel Colorado"
-      ],
-      "coverage": [],
-      "score": 4.88
-    },
-    {
-      "title": "With a win over UCF to finish 5-7, Deion Sanders awaits his fate at Colorado",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQM0FUeVFCT1JlY085NXptRm9NVmQwdFNqRmhqeGN2Q1dFQ3VNU0NmbUNJWnk2ZjFrSGxxd3dsOXJER3l2d3VMeFBjcVo0MDJOdDZHNFA5eV9TbnBxZS13eUxuaDN3S3JRNmw1WkMzaWZKaEFaNHIzaFdnWk8tbGF3RnNHT1JjWFBSVEp1ekEtT085YkhRdVRpSkk2NElHTW9BZnR1bkJvMWh5YWUxdXBUemdTZzh1VmVvV3poOXo1MTJuMjlWQUoxaU0wM3FVdFNjalZn?oc=5",
-      "source": "NBC Sports",
-      "published": "2026-11-29T04:08:19+00:00",
-      "summary": "",
-      "image": null,
-      "image_source": null,
-      "outlets": [
-        "NBC Sports"
-      ],
-      "coverage": [],
-      "score": 4.87
-    },
-    {
-      "title": "Rams Flex Early, Fall in the End",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQWZRNzktcFhVbzAxUHFmcGhEdHdST3NmalRSaG1VaU9EeWxQNVg0NlU0QXVSMWZWQ0FTN1Q5Z0VHUWhzY1kxRVdBdWJQbGdYM3JZZmJkWjVSUV9rekJYbkQwbmNSWGIzZElwdlN0MXBUWDJWWDFIODROdjFRS2hZc0hR?oc=5",
-      "source": "Colorado State Athletics",
-      "published": "2026-11-29T03:56:28+00:00",
-      "summary": "",
-      "image": null,
-      "image_source": null,
-      "outlets": [
-        "Colorado State Athletics"
-      ],
-      "coverage": [],
-      "score": 4.87
+      "score": 4.95
     }
   ]
 }
