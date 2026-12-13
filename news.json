@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T06:37:06.025100+00:00",
+  "updated": "2026-12-13T05:16:22.530594+00:00",
   "days": 7,
   "sources_ok": [
     "The Colorado Sun (10)",
@@ -22,7 +22,6 @@
       "outlets": [
         "CBS News",
         "ESPN",
-        "The Colorado Sun",
         "The New York Times"
       ],
       "coverage": [
@@ -35,35 +34,30 @@
           "source": "ESPN",
           "title": "Colorado State releases documents tied to coach Jim Mora, AD John Weber firings",
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQamE0c2RJVU9TMDFYOHlNTnhRcEJpNlBoeXZ5V3ZoZFdSeEZSTjNieFRGS0hXdVFnNW5Ed0tqbHpvcFpGMWpIM0hsanV6VnIwdHFUSUVNY0U4SWpFQk5odm9GUWFUSl9uay1yX0VTaGtzNWRZUlo1RmdtN2dTenp3UEpSVUpkQkVaMThmcU8wNXNOc3BHQWpmNzdvNld3allwOFBjeHFtb3R2eEp6MXU2OWd0SWpXdw?oc=5"
-        },
-        {
-          "source": "The Colorado Sun",
-          "title": "Fired football coach Jim Mora files a lawsuit against Colorado State, chancellor Tony Frank",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oMUlHZ3ByandTdzB0dkYyUE9xV2tRLUlGbXFpOC1oeW1oREJrSE82UktRUml0Z0hwcThWdG9TN05ZNWJaR0NhY0pBNHd2NFpHX2FlUEFldW5KbW82dXk5eURiZlBDTUFWNS1RNkEwN21vNE5DS3c?oc=5"
         }
       ],
-      "score": 13.04
+      "score": 9.76
     },
     {
-      "title": "Pete Hegseth can’t punish Dem. Sen. Mark Kelly for urging US service members to refuse illegal orders, appeals court rules",
-      "link": "https://krdo.com/politics/cnn-us-politics/2026/12/11/pete-hegseth-cant-punish-dem-sen-mark-kelly-for-urging-us-service-members-to-refuse-illegal-orders-appeals-court-rules/",
-      "source": "KRDO",
-      "published": "2026-12-12T01:48:55+00:00",
-      "summary": "By Dan Berman, CNN (CNN) — A divided federal appeals court on Friday said the Defense Department cannot punish Democratic Sen. Mark Kelly for urging US service members in a video last year to refuse illegal orders. The case has been a…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXhqNXZ6ZmIwMDAzM2I2dGF4NWJyc2l5-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteGo1dTY0bjAwNHEyOW5xYWQzNzY5czQ-scaled.jpg",
-      "image_source": "KRDO",
+      "title": "Nationwide rallies honor Chinese immigrant killed by youths in NYC subway attack",
+      "link": "https://sentinelcolorado.com/nation-world/nation/nationwide-rallies-honor-chinese-immigrant-killed-by-youths-in-nyc-subway-attack/",
+      "source": "Sentinel Colorado",
+      "published": "2026-12-13T03:26:45+00:00",
+      "summary": "It could have been one of us. — Andrew Zheng",
+      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/12/AP26346698583500.jpg?fit=1024%2C683&ssl=1",
+      "image_source": "Sentinel Colorado",
       "outlets": [
-        "Colorado Newsline",
-        "KRDO"
+        "FOX31 Denver",
+        "Sentinel Colorado"
       ],
       "coverage": [
         {
-          "source": "Colorado Newsline",
-          "title": "Pentagon can’t discipline US Sen. Mark Kelly over illegal orders video, appeals court rules",
-          "link": "https://coloradonewsline.com/2026/12/11/repub/pentagon-cant-discipline-mark-kelly/"
+          "source": "FOX31 Denver",
+          "title": "Nationwide rallies honor Jacky Liang, Chinese immigrant killed on NYC subway",
+          "link": "https://kdvr.com/news/nationalworld-news/nationwide-rallies-honor-jacky-liang-chinese-immigrant-killed-on-nyc-subway/"
         }
       ],
-      "score": 7.94
+      "score": 7.98
     },
     {
       "title": "Denver weather: Light snow overnight Friday, much colder this weekend",
@@ -84,7 +78,28 @@
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTHBMbE1Jc2txTzRfRDR1YTkyYVhnU2psdHoxSVVqc25seVdmM0dTdnZTeUN2bGw1aXRyR1B3SnRIaHFNSzZWNjBHY0VPcVUxRWhLdDNZdjRpOXE0NHFmY2psR0U3TC1HN2RIc1F2Sk9fVzdFb25idWdrRkJjdVVlYUlRT3g?oc=5"
         }
       ],
-      "score": 7.89
+      "score": 7.61
+    },
+    {
+      "title": "Pedestrian killed in crash on South Colorado Boulevard in Denver",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbmtFandEQW5JMThHX016MlhHLWw1OFNtZVhaLWk1elZuZmVSZVdqNTVMUVJMMTkwOVhWRmZkOHpzWXk4VVRRcXZCcXZaSlNJYXQ5T1dfOHg5LWlhbFZaYlRuZzF0N3h0VzFxYS02ODYyTXM1NjdyaDROYUFRRUdHMUFBYw?oc=5",
+      "source": "The Denver Post",
+      "published": "2026-12-11T11:00:39+00:00",
+      "summary": "",
+      "image": null,
+      "image_source": null,
+      "outlets": [
+        "CBS News",
+        "The Denver Post"
+      ],
+      "coverage": [
+        {
+          "source": "CBS News",
+          "title": "Denver police investigate deadly crash that killed pedestrian",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdWdzM28xQ0lNOFhKZXU5eFJiU2VSN3JtWC01MEUySVJjSFZScTRZSUxyLVp0d2pCLW5YSFNuMjZ3bTJVYWNyZ3VaazhqRndJQWJZWTJRcF9sY0tJeTVKMEduRmdud3BMQXpGUnhlV09TcjZXUUQxM05aREVmRTNkRURyYmlJd0kyb1hzWERZdDRXWElPYk81cWZjSkw0d0psUG9DeTRLTEdBMnI3TndxMmRZUWg?oc=5"
+        }
+      ],
+      "score": 7.47
     },
     {
       "title": "Things to do in Denver this weekend, Dec. 11-13",
@@ -95,17 +110,38 @@
       "image": null,
       "image_source": null,
       "outlets": [
-        "9News",
+        "9NEWS",
         "Denverite"
       ],
       "coverage": [
         {
-          "source": "9News",
+          "source": "9NEWS",
           "title": "9Things to do in Colorado this weekend: Dec. 11-13",
           "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNTRvUmE1aS12bWNVa1VnbDcxVl9DSWtDMmNNQ1BNRTU3ODZkSzY3YTNPZDNmdWhKX2N5eVB5ZTItTkZJN09aTVVUX3pKUUxKbEREWEdHQWY3SWpVeWV3WHBQeTFZOFRlRnJYU1FXT1ZFS1RzUHV4OXZ6ZV8ydnItTkFGWXpzc2NUbjB4Z2FLaUhmcHhMS0hsM1lLRXNMMXBpY1JTVWhudDRWbVhyQjFvbTRiclhHWmFJSHVJT21tTDNUbzdrcmdwelEtRXgyR0k0N2dmMW9XaGY2Qi1EbVhSWmx5b0EybVFNU0E?oc=5"
         }
       ],
-      "score": 7.75
+      "score": 7.47
+    },
+    {
+      "title": "Judge halts enforcement of transgender sports ban passed by Colorado voters",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcC01NVFRcDhlcEdtNFJvZ245ekhPbUJJYldjS2w1M09YR3NjS1I1X0p3TXoyMzlBYnpMem5vUFJtNFdzQlhnTTg0UUpZOHh2emRYOEM1YVpHV1ZoaGZMTmp1QVFQZkVKa1dNaWRhZHFTaGpxSGFpeUEyUDBLdlNIaDhLalcyd0ZKbjA4WUZLOXRCcTRrekpqa3c0Qkl6ZjZ1WlJyS0FDdW8xWjJ5cFRIVNIBtgFBVV95cUxQenpYV2tBX01wOFhrcGV0V0RaNkxuQjhTOU9sMElDWFpTVHNPRWEyV1RXUFZ4a25JaUdkVFlZdWVJS0pmaHpJUU5RUWlJdmZlR2diR1FEZXliczl2SFR4ci1aR1V3aDRxNTdYLUxraWFxOGN4UXV2YXlVb1VYdko1dnFhWnRzbVVFYTZLUXFVanJrcmJ5WVB3eDhjbW91dkV6NFE5djVkazB6eXVnajc5YTItdzBZZw?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "2026-12-11T04:45:02+00:00",
+      "summary": "",
+      "image": null,
+      "image_source": null,
+      "outlets": [
+        "ABC News - Breaking News, Latest News and Videos",
+        "Colorado Public Radio"
+      ],
+      "coverage": [
+        {
+          "source": "Colorado Public Radio",
+          "title": "Judge temporarily blocks Prop 134, transgender sports law passed by voters",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV29BS0NLTXZzMzhqdkpKc2V6UHJMbFhZYVVpVmJ1MWhRUkx2elhEY3JqM2pBM1k5U2t0Zm9Ec0M5WjJweGVvblV5MU1wdmc0V0NLZFNvOVVkMVFqbHV2dXpXTExyd2NqLUR6WW1zSlJUTDcxb0hGdnozN3BCc1d0NkxwSDBRSTJkd3pN?oc=5"
+        }
+      ],
+      "score": 7.39
     },
     {
       "title": "Judge temporarily blocks Colorado measure to ban trans kids from sports",
@@ -128,15 +164,10 @@
         {
           "source": "The Colorado Sun",
           "title": "Judge temporarily blocks Colorado measure banning transgender kids from gendered sports from taking effect",
-          "link": "https://coloradosun.com/2026/12/10/judge-temporarily-blocks-proposition-134-from-taking-effect/"
-        },
-        {
-          "source": "The Colorado Sun",
-          "title": "Judge temporarily blocks Colorado measure banning transgender kids from gendered sports from taking effect",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT080NnRnVmpzUTdMMm5HbTRQWl9jMV9SRnhOM0FGb0N4MFFiMmJvZ2FnOUw0QW0wa0I1Tm8wZ1I0QV9OQUUzTzZiN3kwMUYtOElwN1FseV8zMUI2dkREOFFBeEZ0LWljd1ZwRFhwSmt3MWpDZm9rY3I5eXpuNF9ONldsbTBfQTFVZE5hbG9IeGJIY2U1T0VRUVFJOA?oc=5"
         }
       ],
-      "score": 7.59
+      "score": 7.31
     },
     {
       "title": "Colorado gray wolf returned by New Mexico wildlife officials for the second time",
@@ -157,7 +188,7 @@
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcjY4WWh1ZGdxTXFvM2NjQVlldW1Xd2JJVDZCU2Fjd0VjdkFJNl9vSFVfekN3RVNHS255clh3Tms2bTNjUXA1N2Nta0pZbDl3cm0zOHZjRE5Cem5kNmJ5bXZqd3hnazQwanV1ckFZTWFCS0luQjBpajkxUl9hLUR0c0ZjeHhvNUZx?oc=5"
         }
       ],
-      "score": 7.3
+      "score": 7.01
     },
     {
       "title": "Denver to Co-Host 2027 Ice Breaker Tournament with Colorado College",
@@ -178,7 +209,7 @@
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVjJPNklneElGdDdlU2x2cVNfVHpSa3E0ZUxXWk9pNVpGdC1YbUpJNWNhS2QzYVNVeV81aTBBaFRDcDZOdGpQb1k4ZjMzSkRWZFpKWkZ0bnB0WGtQVFFoZnJHTWt5dDZzUGRGMkFOS094TjBlLXRaQXhpYXBpMTZYbWw0NWo0ek11dHJaQ3NoNEJ4eWJJOFpkOWNsUzdZd2M?oc=5"
         }
       ],
-      "score": 6.93
+      "score": 6.65
     },
     {
       "title": "Colorado's snow totals for Dec. 6, 2026 holiday storm",
@@ -199,85 +230,57 @@
           "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5aX2FiNXBHdVdJR05qNzFyMFVfRFZPUU9TMjdsUjNZWGRoQmY2SWllYkI5a1M0YjZJS3BUQWF4NXhPaVdJOUlFZ2lwdGN3cUFwaUVOV2dncENQaC1UNWdnS05ycVZPOFQ0a3NsZkFhei1mTVEwSFpvZERR?oc=5"
         }
       ],
-      "score": 6.33
+      "score": 6.05
     },
     {
-      "title": "As cooler air approaches, just how much and where could southern Colorado see snow",
-      "link": "https://krdo.com/news/2026/12/11/as-cooler-air-approaches-just-how-much-and-where-could-southern-colorado-see-snow/",
-      "source": "KRDO",
-      "published": "2026-12-12T06:19:07+00:00",
-      "summary": "COLORADO SPRINGS, Colo. (KRDO) -- As the Strormtracker13 team looks ahead to colder air and a good chance for snow for many in southern Colorado, the big question remains when will the snow arrive and how much could there be. It's expected…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/thumbnails-12_11-5.png",
-      "image_source": "KRDO",
+      "title": "‘Tragically predictable’ attack at Milwaukee mosque caps a year of trauma and triumph for US Muslims",
+      "link": "https://sentinelcolorado.com/nation-world/nation/tragically-predictable-attack-at-milwaukee-mosque-caps-a-year-of-trauma-and-triumph-for-us-muslims/",
+      "source": "Sentinel Colorado",
+      "published": "2026-12-13T04:37:21+00:00",
+      "summary": "Record numbers of Muslim Americans were elected to Congress during last month's historic midterm elections.",
+      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/12/AP26313720067917.jpg?fit=1024%2C682&ssl=1",
+      "image_source": "Sentinel Colorado",
       "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 5.0
-    },
-    {
-      "title": "WATCH: Aircraft footage of chase shows suspect switch cars, run through Grand Junction front yards",
-      "link": "https://krdo.com/news/2026/12/11/watch-aircraft-footage-of-chase-shows-suspect-switch-cars-run-through-grand-junction-front-yards/",
-      "source": "KRDO",
-      "published": "2026-12-12T05:46:08+00:00",
-      "summary": "GRAND JUNCTION, Colo. (KRDO) -- The Colorado State Patrol (CSP) has released new aircraft footage of a November pursuit where the suspect switched cars and then ran through Grand Junction front yards while allegedly throwing away a gun.…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/thumbnails-12_11-4-1.png",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
+        "Sentinel Colorado"
       ],
       "coverage": [],
       "score": 4.99
     },
     {
-      "title": "No Name Basin to open Saturday at Monarch Mountain",
-      "link": "https://krdo.com/news/2026/12/11/no-name-basin-to-open-saturday-at-monarch-mountain/",
-      "source": "KRDO",
-      "published": "2026-12-12T05:18:05+00:00",
-      "summary": "SALIDA, Colo. (KRDO) -- Monarch Mountain says starting at 9 a.m. Saturday, No Name Basin is open for the season. According to officials, on December 12, the 377-acre terrain expansion will be open for the 2026-27 season. It first opened…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/thumbnails-12_11-3.png",
-      "image_source": "KRDO",
+      "title": "Tigers Wrap Up 2026 at UCCS",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbFc0MmVSZ1dxZ0puaEhpV1lZMkprcV9raFBYSEZQNHEtMmd0UmpROU9FMWhlRkE3RmxGazIyT0RnakFjLS1LUGNqLUNXSGxmTEN2X0VzTE5qQ1VkVnJteTZlbnoyWHE2aWN2MEVXbnpSNk9YZnZXMXdmbk11MzVpRDFLeGdqdXRSQTIxZkpCLXZGUQ?oc=5",
+      "source": "Colorado College Athletics",
+      "published": "2026-12-13T04:15:34+00:00",
+      "summary": "",
+      "image": null,
+      "image_source": null,
       "outlets": [
-        "KRDO"
+        "Colorado College Athletics"
       ],
       "coverage": [],
-      "score": 4.98
+      "score": 4.99
     },
     {
-      "title": "Senate votes to avert government shutdown ahead of midnight deadline",
-      "link": "https://krdo.com/politics/cnn-us-politics/2026/12/11/senate-takes-key-step-toward-averting-a-midnight-government-shutdown/",
-      "source": "KRDO",
-      "published": "2026-12-12T05:10:05+00:00",
-      "summary": "By Morgan Rimmer, Ted Barrett, CNN (CNN) — The Senate voted Friday evening to fund the government into March, settling the issue hours ahead of a midnight deadline. The bill, which senators approved 82-14 after it passed the House earlier…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXhqOHQxZWwwMDAzM2I2dGNydWR0MjFm-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteGowd3IzejAwMHkyY3AzaGtnczRxNDI.jpg",
-      "image_source": "KRDO",
+      "title": "Here's why a Colorado senator, 13 others voted 'no' on the government funding bill",
+      "link": "https://kdvr.com/news/heres-why-a-colorado-senator-13-others-voted-no-on-the-government-funding-bill/",
+      "source": "FOX31 Denver",
+      "published": "2026-12-13T04:15:25+00:00",
+      "summary": "\"I think we should have not one more dollar for Iran.\"",
+      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/08/Senate_081326_Huiskes_Illo_CJ-Adobe.png?w=900",
+      "image_source": "FOX31 Denver",
       "outlets": [
-        "KRDO"
+        "FOX31 Denver"
       ],
       "coverage": [],
-      "score": 4.98
+      "score": 4.99
     },
     {
-      "title": "Mayor announces interim chief of Pueblo Police Department",
-      "link": "https://krdo.com/news/2026/12/11/mayor-announces-interim-chief-of-pueblo-police-department/",
-      "source": "KRDO",
-      "published": "2026-12-12T05:06:39+00:00",
-      "summary": "PUEBLO, Colo. (KRDO) -- Pueblo Mayor Heather Graham has announced who will serve as interim chief of the Pueblo Police Department (PPD) after current chief Chris Noeller retires. Deputy Chief Kenny Rider will serve as PPD's interim chief…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/thumbnails-12_11-2.png",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.98
-    },
-    {
-      "title": "Senate passes stopgap bill to keep government open, sends to Trump’s desk for signature",
-      "link": "https://sentinelcolorado.com/nation-world/nation/senate-passes-stopgap-bill-to-keep-government-open-sends-to-trumps-desk-for-signature/",
+      "title": "Vance tells Fortune 100 CEOs that Trump ‘won the argument’ on immigration",
+      "link": "https://sentinelcolorado.com/nation-world/nation/vance-tells-fortune-100-ceos-that-trump-won-the-argument-on-immigration/",
       "source": "Sentinel Colorado",
-      "published": "2026-12-12T05:02:16+00:00",
-      "summary": "President Donald Trump expressed his intention to sign the bill to keep the federal government open.",
-      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/12/AP26345646991511.jpg?fit=1024%2C682&ssl=1",
+      "published": "2026-12-13T03:44:24+00:00",
+      "summary": "\"Fill your jobs with Americans before you even think to look overseas.\" — JD Vance",
+      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/12/AP26346794014934.jpg?fit=1024%2C682&ssl=1",
       "image_source": "Sentinel Colorado",
       "outlets": [
         "Sentinel Colorado"
@@ -286,81 +289,67 @@
       "score": 4.98
     },
     {
-      "title": "Driver cited after semi overturns on Marksheffel Road and Highway 24",
-      "link": "https://krdo.com/news/2026/12/11/csp-investigates-overturned-semi/",
-      "source": "KRDO",
-      "published": "2026-12-12T04:45:54+00:00",
-      "summary": "EL PASO COUNTY, Colo. (KRDO) -- The Colorado State Patrol (CSP) is investigating after a semi overturned on Marksheffel Road and Highway 24 Friday night. According to CSP, on December 11 around 2:55 p.m., troopers responded to an…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/thumbnails-12_11-1.png",
-      "image_source": "KRDO",
+      "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman, saying he saved lives",
+      "link": "https://sentinelcolorado.com/nation-world/nation/milwaukee-mosque-leaders-praise-sacrifice-of-man-killed-by-gunman-saying-he-saved-lives/",
+      "source": "Sentinel Colorado",
+      "published": "2026-12-13T03:08:10+00:00",
+      "summary": "\"He turned toward the shooter and gave him everything he had ... including his life\"",
+      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/12/AP26345791565968-2.jpg?resize=541%2C360&ssl=1",
+      "image_source": "Sentinel Colorado",
       "outlets": [
-        "KRDO"
+        "Sentinel Colorado"
       ],
       "coverage": [],
-      "score": 4.98
+      "score": 4.97
     },
     {
-      "title": "Colorado to maintain state hemp regulations despite new federal restrictions",
-      "link": "https://kdvr.com/news/local/colorado-to-maintain-state-hemp-regulations-despite-new-federal-restrictions/",
+      "title": "Commerce City police use GPS-tracked bait packages to catch porch pirates",
+      "link": "https://kdvr.com/news/local/commerce-city-police-use-gps-tracked-bait-packages-to-catch-porch-pirates/",
       "source": "FOX31 Denver",
-      "published": "2026-12-12T03:35:51+00:00",
-      "summary": "New federal restrictions on hemp products took effect Friday, marking a victory for youth safety advocates while raising concerns among Colorado businesses about financial losses and consumers' continued access to certain products.",
-      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/RUSSELL-6.jpeg?w=900",
+      "published": "2026-12-13T03:03:13+00:00",
+      "summary": "As holiday deliveries arrive on doorsteps, the Commerce City Police Department is taking an undercover approach to combat package theft.",
+      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/package-with-commerce-pd.jpg?w=640",
       "image_source": "FOX31 Denver",
       "outlets": [
         "FOX31 Denver"
       ],
       "coverage": [],
-      "score": 4.96
+      "score": 4.97
     },
     {
-      "title": "Several injured after three separate crashes at Powers Boulevard, road closed near Colorado Springs Airport",
-      "link": "https://krdo.com/news/2026/12/11/crash-impacting-traffic-on-us-24-near-colorado-springs-airport/",
-      "source": "KRDO",
-      "published": "2026-12-12T03:19:30+00:00",
-      "summary": "COLORADO SPRINGS, Colo. (KRDO) -- The Colorado Department of Transportation (CDOT) says the left lane of US 24 is closed in both directions because of a crash. The Colorado Springs Police Department (CSPD) says Powers Boulevard will be…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/thumbnails-12_11.png",
-      "image_source": "KRDO",
+      "title": "Fundraisers continue for 3 Lakewood police agents injured in November shooting",
+      "link": "https://kdvr.com/news/local/fundraisers-continue-for-3-lakewood-police-agents-injured-in-november-shooting/",
+      "source": "FOX31 Denver",
+      "published": "2026-12-13T02:35:20+00:00",
+      "summary": "A Lakewood restaurant donated 10% of its sales on Saturday to the three Lakewood police agents who were shot and injured Nov. 5 in a shooting on an RTD bus near West Colfax Avenue and Wadsworth Boulevard.",
+      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/G-Que-Barbeque.jpg?w=900",
+      "image_source": "FOX31 Denver",
       "outlets": [
-        "KRDO"
+        "FOX31 Denver"
       ],
       "coverage": [],
-      "score": 4.96
+      "score": 4.97
     },
     {
-      "title": "Northglenn vs. Colorado Academy: Colorado High School Girls Basketball, Dec. 11, 2026",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLTR4SUxuT2l6T3BFbUZZRDBRbWVReUMyUEFkVzdWelNYX3l0TGt4ek9tbGY2bGpNZkNYRUJvOVc0TFdtYm5fVzFzNE1XdUV3ZTVRZW5KUF94N0JxTko1M2JZSU52a0hUdmRvSERKdjdTaDRyMWFsNVkxc0pOWDhjS21BMFc0TkEyVFlFUTdQNVJVV1d6WGpB?oc=5",
-      "source": "CHSAA",
-      "published": "2026-12-12T03:15:00+00:00",
+      "title": "Central Arkansas vs. Colorado (Dec 12, 2026) Live Score",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fTVQ3RkpZQWkxZ1BnWGl4YlJaV3lnd1RUZ3pIZjJqM1FXdXRtdzl2U0cxOGFaaWpXN2RlVDEyQUhGUUsyRFpQaVdCV1JKa3pYZWNnQldkbm1CV2Z5S3FKZVdaNEEtdkZuVmNpZTRTdjhEczFP?oc=5",
+      "source": "ESPN",
+      "published": "2026-12-13T02:13:51+00:00",
       "summary": "",
       "image": null,
       "image_source": null,
       "outlets": [
-        "CHSAA"
+        "ESPN"
       ],
       "coverage": [],
       "score": 4.96
     },
     {
-      "title": "El especial del centenario de NBC omite “The Apprentice”, el éxito que convirtió a Trump en una estrella de televisión",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/11/el-especial-del-centenario-de-nbc-omite-the-apprentice-el-exito-que-convirtio-a-trump-en-una-estrella-de-television/",
+      "title": "Jeremiah Smith awarded 2026 Heisman Trophy after record-breaking season for Ohio State",
+      "link": "https://krdo.com/sports/cnn-sports/2026/12/12/jeremiah-smith-awarded-2026-heisman-trophy-after-record-breaking-season-for-ohio-state/",
       "source": "KRDO",
-      "published": "2026-12-12T03:10:20+00:00",
-      "summary": "Por Brian Stelter, CNN NBC celebró su centenario el jueves por la noche con un gran espectáculo televisivo de 3 horas que incluyó reencuentros de elencos, números musicales y emotivos homenajes. Pero uno de los mayores éxitos de la cadena…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.96
-    },
-    {
-      "title": "El Senado vota para evitar un cierre del Gobierno antes del plazo de medianoche",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/11/el-senado-da-un-paso-clave-para-evitar-el-cierre-del-gobierno-a-medianoche/",
-      "source": "KRDO",
-      "published": "2026-12-12T02:55:19+00:00",
-      "summary": "Por Morgan Rimme y Ted Barrett, CNN El Senado votó este viernes por la noche a favor de financiar el Gobierno hasta marzo, con lo que resolvió el asunto horas antes de que venciera el plazo a medianoche. El proyecto de ley, aprobado por…",
+      "published": "2026-12-13T01:27:39+00:00",
+      "summary": "By Jacob Lev, CNN (CNN) — After completing one of the greatest seasons ever by a college wide receiver, Ohio State’s Jeremiah Smith won the 2026 Heisman Trophy on Saturday in New York City. The junior set the Big Ten single-season record…",
       "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
       "image_source": "KRDO",
       "outlets": [
@@ -370,11 +359,25 @@
       "score": 4.95
     },
     {
-      "title": "Hackeo expone datos de los pasaportes de Harry y Meghan, Sam Altman y Bill Gates",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/11/filtracion-de-datos-expone-documentos-de-viaje-de-harry-y-meghan-sam-altman-y-bill-gates/",
+      "title": "82-year-old man seriously injured in South Kipling Parkway crash, near C-470",
+      "link": "https://kdvr.com/news/local/82-year-old-man-seriously-injured-in-south-kipling-parkway-crash-near-c-470/",
+      "source": "FOX31 Denver",
+      "published": "2026-12-13T01:24:58+00:00",
+      "summary": "A man is seriously injured after a car struck his truck at the intersection of South Kipling Parkway and westbound C-470 around noon Saturday, according to a preliminary report by Colorado State Patrol.",
+      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/10/csp.jpeg?w=900",
+      "image_source": "FOX31 Denver",
+      "outlets": [
+        "FOX31 Denver"
+      ],
+      "coverage": [],
+      "score": 4.95
+    },
+    {
+      "title": "Vance declara que la “era del globalismo ha terminado” antes de la cumbre del G20",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/12/vance-declara-que-la-era-del-globalismo-ha-terminado-antes-de-la-cumbre-del-g20/",
       "source": "KRDO",
-      "published": "2026-12-12T02:34:57+00:00",
-      "summary": "Por Lex Harvey, Ara Eugenio y Billy Stockwell, CNN Datos de pasaportes pertenecientes a numerosos políticos, miembros de la realeza, líderes empresariales y otras figuras prominentes —incluidos el príncipe Harry y su esposa Meghan—…",
+      "published": "2026-12-13T01:05:20+00:00",
+      "summary": "Por Aileen Graef, CNN Al dirigirse a un grupo de líderes empresariales antes de la cumbre internacional del G20 este sábado, el vicepresidente J. D. Vance declaró que la “era del globalismo ha terminado” y que el Gobierno de Trump ha…",
       "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
       "image_source": "KRDO",
       "outlets": [
@@ -382,12 +385,138 @@
       ],
       "coverage": [],
       "score": 4.95
+    },
+    {
+      "title": "Community grieving after gunman kills volunteer security guard in ‘targeted attack’ on Milwaukee mosque. Here’s what we know",
+      "link": "https://krdo.com/news/national-world/cnn-national/2026/12/12/1-dead-and-another-injured-in-targeted-attack-on-milwaukee-mosque-heres-what-we-know/",
+      "source": "KRDO",
+      "published": "2026-12-13T00:56:57+00:00",
+      "summary": "By Alaa Elassar, Dalia Faheid, Leigh Waldman, Emma Tucker, Taylor Romine, Tori B. Powell, Elise Hammond, CNN (CNN) — A gunman livestreamed himself shooting people as worshipers finished afternoon prayer at a Milwaukee mosque Friday — the…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXhqcG1lZ3EwMDByM2I2dDZhZWgxZmh5-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteGpuYW02MzAwNnUyOHFmOW5nczU3eGk.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.95
+    },
+    {
+      "title": "Israelis hail ‘miracle’ at Hostages Square rally after Eisenkot unseats Netanyahu",
+      "link": "https://krdo.com/news/national-world/cnn-world/2026/12/12/in-israels-hostages-square-a-place-of-mourning-becomes-a-site-of-celebration-after-new-government-sworn-in/",
+      "source": "KRDO",
+      "published": "2026-12-13T00:33:35+00:00",
+      "summary": "By Tal Shalev, CNN Tel Aviv, Israel (CNN) — Every Saturday night, Hostages Square in Tel Aviv was where Israelis came to grieve, to cry and to protest. Tens of thousands packed the site across the street from the Defense Ministry week…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.94
+    },
+    {
+      "title": "Vance declares ‘era of globalism is over’ ahead of G20 summit",
+      "link": "https://krdo.com/politics/cnn-us-politics/2026/12/12/vance-declares-era-of-globalism-is-over-ahead-of-g20-summit/",
+      "source": "KRDO",
+      "published": "2026-12-13T00:32:42+00:00",
+      "summary": "By Aileen Graef, CNN (CNN) — Speaking to a room of business leaders ahead of the G20 international summit on Saturday, Vice President JD Vance declared that the “era of globalism is over” and that the Trump administration has set the stage…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.94
+    },
+    {
+      "title": "Manifestaciones y vigilias en todo EE.UU. exigen justicia por la muerte de Jacky Liang en el metro de Nueva York",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/12/manifestaciones-y-vigilias-en-todo-ee-uu-exigen-justicia-por-la-muerte-de-jacky-liang-en-el-metro-de-nueva-york/",
+      "source": "KRDO",
+      "published": "2026-12-13T00:31:23+00:00",
+      "summary": "Por Elizabeth Wolfe, Mark Morales y Ray Sanchez, CNN Liang Jie Cai cruzó un océano para construir un futuro para su hijo de 11 años. Este fin de semana, el niño finalmente llegó a Estados Unidos, pero terminó llorando en una camioneta…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.94
+    },
+    {
+      "title": "Man allegedly steals Gatorade from abortion clinic, in 1 of 2 early-morning break-ins",
+      "link": "https://kdvr.com/news/local/man-allegedly-steals-gatorade-from-abortion-clinic-in-1-of-2-early-morning-break-ins/",
+      "source": "FOX31 Denver",
+      "published": "2026-12-13T00:16:44+00:00",
+      "summary": "Hitting two Boulder businesses in less than half an hour, a suspected burglar stole Gatorade and tools from an abortion clinic and a pharmaceutical facility. The Boulder Police Department said there is no evidence Saturday that either…",
+      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/Pfizer-suspect-photo1.png?w=840",
+      "image_source": "FOX31 Denver",
+      "outlets": [
+        "FOX31 Denver"
+      ],
+      "coverage": [],
+      "score": 4.94
+    },
+    {
+      "title": "Louisiana pone a prueba por última vez la estrategia republicana de redistribución de distritos en las elecciones intermedias",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/12/louisiana-pone-a-prueba-por-ultima-vez-la-estrategia-republicana-de-redistribucion-de-distritos-en-las-elecciones-intermedias/",
+      "source": "KRDO",
+      "published": "2026-12-13T00:09:09+00:00",
+      "summary": "Por Fredreka Schouten, CNN Las segundas vueltas de este sábado en Louisiana, un estado de fuerte tendencia republicana, decidirán las dos contiendas pendientes para la Cámara de Representantes tras unas elecciones intermedias en las que…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.94
+    },
+    {
+      "title": "Rallies and vigils across America demand justice in fatal NYC subway beating of Jacky Liang",
+      "link": "https://krdo.com/news/national-world/cnn-national/2026/12/12/rallies-and-vigils-to-be-held-coast-to-coast-to-demand-justice-in-fatal-nyc-subway-beating-of-jacky-liang/",
+      "source": "KRDO",
+      "published": "2026-12-12T23:56:29+00:00",
+      "summary": "By Elizabeth Wolfe, Mark Morales, Ray Sanchez, CNN New York (CNN) — Liang Jie Cai crossed an ocean to build a future for his 11-year-old son. This weekend, the boy finally reached America, only to sit weeping in a van during a vigil…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXhqaXY4NGUwMDAxM2I2dGV5dHhiNXR0-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteGpjaDhxdDAwNHYyOHFmMGFreTJuMDM-scaled.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.93
+    },
+    {
+      "title": "Un muerto y un herido en un “ataque selectivo” contra una mezquita en Milwaukee. Esto es lo que sabemos",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/12/un-muerto-y-un-herido-en-un-ataque-selectivo-contra-una-mezquita-en-milwaukee-resumen-de-lo-que-paso/",
+      "source": "KRDO",
+      "published": "2026-12-12T23:30:28+00:00",
+      "summary": "Por Emma Tucker, Taylor Romine, Tori B. Powell, Elise Hammond, Aditi Sangal, Isa Mudannayake, Leigh Waldman, Dalia Faheid y Alaa Elassar, CNN Un hombre armado transmitió en vivo cómo disparaba a las personas mientras los fieles terminaban…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.93
+    },
+    {
+      "title": "Maryland declares state of emergency as apparent AI-linked attack shuts some states’ unemployment systems",
+      "link": "https://krdo.com/news/national-world/cnn-national/2026/12/12/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
+      "source": "KRDO",
+      "published": "2026-12-12T23:26:32+00:00",
+      "summary": "By Andy Rose, Cindy Von Quednow, Alaa Elassar, Rebekah Riess, CNN (CNN) — Maryland became the first state to declare a state of emergency after a suspected AI-involved attack took several states’ unemployment websites offline, unfolding so…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXhoMGFjd20wMDA0M2I2dG0yNmJhYWhy-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteGd6djRjMDAwMnQyZHAwNTQ5bjRnNGY.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.93
     },
     {
       "title": "Hackers de habla china usaron IA para vulnerar 80 sitios web del Gobierno de EE.UU. en unas pocas horas, según investigadores",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/11/hackers-de-habla-china-usaron-ia-para-vulnerar-80-sitios-web-del-gobierno-de-ee-uu-en-unas-pocas-horas-segun-investigadores/",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/12/hackers-de-habla-china-usaron-ia-para-vulnerar-80-sitios-web-del-gobierno-de-ee-uu-en-unas-pocas-horas-segun-investigadores/",
       "source": "KRDO",
-      "published": "2026-12-12T02:33:54+00:00",
+      "published": "2026-12-12T23:05:03+00:00",
       "summary": "Por Sean Lyngaas, CNN Hackers de habla china utilizaron una herramienta de inteligencia artificial (IA) para vulnerar más de 80 sitios web del gobierno de Estados Unidos en cuestión de horas esta semana, según una nueva investigación. Los…",
       "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
       "image_source": "KRDO",
@@ -395,259 +524,133 @@
         "KRDO"
       ],
       "coverage": [],
-      "score": 4.95
+      "score": 4.92
     },
     {
-      "title": "North Metro Food Bank in need of donations as demand high",
-      "link": "https://kdvr.com/news/local/north-metro-food-bank-in-need-of-donations-as-demand-high/",
+      "title": "Israel nombra a Ron Prosor como su próximo embajador en Estados Unidos",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/12/israel-nombra-a-ron-prosor-como-su-proximo-embajador-en-estados-unidos/",
+      "source": "KRDO",
+      "published": "2026-12-12T22:10:20+00:00",
+      "summary": "Por Tal Shalev, CNN El primer ministro de Israel, Gadi Eisenkot, ha elegido a Ron Prosor como próximo embajador de Israel en Estados Unidos, informó este sábado la oficina del primer ministro. Prosor sustituirá a Yechiel Leiter, quien…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.91
+    },
+    {
+      "title": "Denver weather: Cold Sunday with more mountain snow coming",
+      "link": "https://kdvr.com/weather/weather-forecast/denver-weather-cold-sunday-with-more-mountain-snow-coming/",
       "source": "FOX31 Denver",
-      "published": "2026-12-12T02:13:55+00:00",
-      "summary": "One of the largest food banks in the Northern Denver Metro Area says donations are down and demand is up this holiday season.",
-      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/Food-Bank-North-Metro.jpg?w=900",
+      "published": "2026-12-12T22:02:13+00:00",
+      "summary": "Denver will experience below-normal temperatures and sunny skies through Monday before a warm-up begins next week, while more snow is forecast for the mountains and southern Colorado.",
+      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/FOX-7-Day-Tomorrow-6.png?w=900",
       "image_source": "FOX31 Denver",
       "outlets": [
         "FOX31 Denver"
       ],
       "coverage": [],
-      "score": 4.95
+      "score": 4.91
     },
     {
-      "title": "Lampron Named A Walter Camp All-American - University of Colorado Athletics",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcGN1VW5lTDhIMjZfTW9sQWkzb1NBV0lleWY2NWM4M19EY2tkc0plRUdTUmxkVXdMdXQ4V1JTVkdVNEFYWUhtQ0JzQmFKeTFBR1NKVkpYa3VmQ2s2M0Nkc1ZLRmhUUjN3N2dObTA1WllRN3RGQVFCYUZybkxza2kxVHhPU2htS2dxbTdtT0Fn?oc=5",
-      "source": "University of Colorado Athletics",
-      "published": "2026-12-12T02:01:50+00:00",
+      "title": "Tracking Evening Snow Showers",
+      "link": "https://krdo.com/weather/daily-weather-web/2026/12/12/tracking-evening-snow-showers/",
+      "source": "KRDO",
+      "published": "2026-12-12T21:22:51+00:00",
+      "summary": "Good evening, Southern Colorado. It's was a nice day to be out and about across our region. Even though it was somewhat chilly and breezy out there, the ample sunshine made up for it. High temperatures made it into the low to mid-30s…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/Evan-Snip-2.png",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.9
+    },
+    {
+      "title": "El CJNG representa para México una carga económica de US$ 19.100 millones, según un estudio. ¿Cómo se llegó a esta cifra?",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/12/el-cjng-representa-para-mexico-una-carga-economica-de-us-19-100-millones-segun-un-estudio-como-se-llego-a-esta-cifra/",
+      "source": "KRDO",
+      "published": "2026-12-12T20:52:02+00:00",
+      "summary": "Por Gabriela Frías y Uriel Blanco, CNN en Español El Cartel Jalisco Nueva Generación (CJNG) es una de las organizaciones del crimen organizado más sanguinarias de México y la que ha tenido la mayor expansión en el país desde 2010. Miles de…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.89
+    },
+    {
+      "title": "Lutnick tries to deflect blame for chips going to China, pointing finger at Bessent",
+      "link": "https://krdo.com/politics/cnn-us-politics/2026/12/12/lutnick-tries-to-deflect-blame-for-chips-going-to-china-pointing-finger-at-bessent/",
+      "source": "KRDO",
+      "published": "2026-12-12T20:46:35+00:00",
+      "summary": "By Kevin Liptak, CNN (CNN) — Preparing to face angry lawmakers next week seeking answers on the administrations’s handling of chip export rules, Commerce Secretary Howard Lutnick has looked to preempt reproach by blaming someone else:…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXhqa2Y4YTcwMDAxM2I2dG5xenNpZG9k-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteGpqejdtNDAwNjAyN3FwN3IyaDN2ZmE-scaled.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.89
+    },
+    {
+      "title": "“Como si hubiera caído una bomba atómica”: qué sabemos de las explosiones que destruyeron una fábrica de explosivos en Serbia",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/12/como-si-hubiera-caido-una-bomba-atomica-que-sabemos-de-las-explosiones-que-destruyeron-una-fabrica-de-explosivos-en-serbia/",
+      "source": "KRDO",
+      "published": "2026-12-12T20:44:57+00:00",
+      "summary": "Por Sophie Tanno, CNN Al menos 11 personas han muerto, entre ellas un bombero, y más de 1.770 han resultado heridas tras una serie de explosiones en una fábrica de explosivos cerca de Belgrado, la capital de Serbia. Las explosiones fueron…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.89
+    },
+    {
+      "title": "Trump y Xi hablarán sobre IA el martes, informa la Casa Blanca al presentar la agenda del G20",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/12/trump-y-xi-hablaran-sobre-ia-el-martes-informa-la-casa-blanca-al-presentar-la-agenda-del-g20/",
+      "source": "KRDO",
+      "published": "2026-12-12T20:25:54+00:00",
+      "summary": "Por Aileen Graef y Logan Schiciano, CNN El presidente de Estados Unidos, Donald Trump, y el presidente de China, Xi Jinping, tienen previsto hablar sobre inteligencia artificial (IA) durante una cena bilateral el martes, después de la…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.89
+    },
+    {
+      "title": "Cities are stepping up as a long-term solution to the Colorado River crisis remains murky",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVndjTTVFcXgxaWpJa2hwX0p3VGU2c1YzbDRpM2pOVFJkU3k5c0RjVng0SlZrTzg4bm1taHgyWmdUd1FrdHFwMWI2WjQ5S1R1RGs3SWVGSWxwYll3ZDRxOGtrbGNkNTdtOGJ2cTlFLVVFTVRfY0VLNGlRcW9kWU1aMENfSlNHdDJ2bVZZcW1BRjFsWk9HWFFuRkZpTm9rOEtHWmhETTVONXNyaC0yci1TMTNoWWFhN0diUDBuUy1rZ3BCNzA?oc=5",
+      "source": "PBS",
+      "published": "2026-12-12T20:19:02+00:00",
       "summary": "",
       "image": null,
       "image_source": null,
       "outlets": [
-        "University of Colorado Athletics"
+        "PBS"
       ],
       "coverage": [],
-      "score": 4.94
+      "score": 4.89
     },
     {
-      "title": "Shooter kills 1 person and wounds another in ‘targeted attack’ at Milwaukee Islamic center",
-      "link": "https://krdo.com/news/national-world/cnn-national/2026/12/11/shooter-kills-1-person-and-wounds-another-in-targeted-attack-at-milwaukee-islamic-center/",
+      "title": "Ukraine blames Russia after blast kills general in what appears to be one of the highest-profile assassinations of the war",
+      "link": "https://krdo.com/news/national-world/cnn-world/2026/12/12/ukrainian-general-among-four-killed-in-kyiv-car-explosion/",
       "source": "KRDO",
-      "published": "2026-12-12T01:37:27+00:00",
-      "summary": "By Isa Mudannayake, Emma Tucker One person was killed and another wounded in a shooting at an Islamic center in Milwaukee Friday afternoon, according to local officials. The gunman is also dead after an armed witness shot him. The city’s…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/ap26345796648280.jpg",
+      "published": "2026-12-12T20:04:22+00:00",
+      "summary": "By Victoria Butenko, Kosta Gak, CNN (CNN) — Ukrainian authorities have blamed Moscow after a car bombing killed a Ukrainian general and three others in Kyiv, in what appears to be one of the highest-profile Russian assassinations of the…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXhqMGpoZngwMDAxM2I2dGl2aDVvNjIz-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteGowMXIwejAwMHkyN3FrZTBhbzh4NXI-scaled.jpg",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
       ],
       "coverage": [],
-      "score": 4.94
-    },
-    {
-      "title": "Passport details of Harry and Meghan, Sam Altman and other leading figures posted online in hack",
-      "link": "https://krdo.com/news/national-world/cnn-world/2026/12/11/travel-documents-of-harry-and-meghan-sam-altman-and-bill-gates-exposed-in-data-breach/",
-      "source": "KRDO",
-      "published": "2026-12-12T01:21:39+00:00",
-      "summary": "By Lex Harvey, Ara Eugenio, Billy Stockwell, CNN (CNN) — Passport details belonging to a slew of politicians, royals, business leaders and other prominent figures, including Prince Harry and his wife Meghan, have allegedly been posted…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXhpcG50MGQwMDE2M2I2dDR1aXQyN3N5-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteGlvb3JobjAwMXEyOW5xNmV2N2dvcHM.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.93
-    },
-    {
-      "title": "Lutnick intenta eludir la responsabilidad por la llegada de chips a China y culpa a Bessent",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/11/lutnick-intenta-eludir-la-responsabilidad-por-la-llegada-de-chips-a-china-y-culpa-a-bessent/",
-      "source": "KRDO",
-      "published": "2026-12-12T01:20:20+00:00",
-      "summary": "Por Kevin Liptak, CNN Mientras se prepara para comparecer la próxima semana ante legisladores indignados que buscan respuestas sobre cómo el Gobierno ha gestionado las normas de exportación de chips, el secretario de Comercio, Howard…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.93
-    },
-    {
-      "title": "Nexstar, Tegna can’t combine operations until after antitrust trial is over, appeals court rules",
-      "link": "https://coloradosun.com/2026/12/11/nexstar-tegna-appeals-court-antitrust-case/",
-      "source": "The Colorado Sun",
-      "published": "2026-12-12T01:15:59+00:00",
-      "summary": "Combining assets in the merger of parents to 9News and Fox31 in Denver could not be “unscrambled” if the $6.2B deal is found to be illegal in a trial set for July 2027",
-      "image": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2025/08/Screenshot-2025-08-19-at-3.59.02-PM.png?fit=1024%2C557&ssl=1",
-      "image_source": "The Colorado Sun",
-      "outlets": [
-        "The Colorado Sun"
-      ],
-      "coverage": [],
-      "score": 4.93
-    },
-    {
-      "title": "Denver investment firm sued by the SEC for alleged AI-generated images of its CEO",
-      "link": "https://kdvr.com/news/local/denver-investment-firm-sued-by-the-sec-for-alleged-ai-generated-images-of-its-ceo/",
-      "source": "FOX31 Denver",
-      "published": "2026-12-12T01:02:17+00:00",
-      "summary": "Self-proclaimed investment firm WealthInfra is facing a lawsuit from the SEC after it was discovered they were using a fake Denver address and had allegedly AI-generated images of a CEO named “Robert Frank Hawley”.",
-      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/11/AP26321564161535-e1797036906802.jpg?w=900",
-      "image_source": "FOX31 Denver",
-      "outlets": [
-        "FOX31 Denver"
-      ],
-      "coverage": [],
-      "score": 4.93
-    },
-    {
-      "title": "XITE Edibles, under ownership of Patsy’s Candies, hit hard by new federal hemp-based THC ban",
-      "link": "https://krdo.com/news/2026/12/11/new-hemp-thc-regulations-impact/",
-      "source": "KRDO",
-      "published": "2026-12-12T00:44:51+00:00",
-      "summary": "COLORADO SPRINGS, Colo. (KRDO) -- New federal restrictions on hemp-based THC products went into effect Friday, Dec. 11. It’s closing a legal loophole from when hemp was re-legalized in the US in the 2018 Farm Bill. Under the new stricter…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/Untitled-Design-3.png",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.93
-    },
-    {
-      "title": "La Corte Suprema decidirá si los principales fiscales de Trump pueden ejercer sin confirmación del Senado",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/11/la-corte-suprema-decidira-si-los-principales-fiscales-de-trump-pueden-ejercer-sin-confirmacion-del-senado/",
-      "source": "KRDO",
-      "published": "2026-12-12T00:36:32+00:00",
-      "summary": "John Fritze, CNN La Corte Suprema acordó este viernes revisar las maniobras de la administración de Trump para designar a fiscales federales interinos sin confirmación del Senado, en un caso que podría tener amplias repercusiones para la…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.92
-    },
-    {
-      "title": "Trump dice que Putin ha aceptado dos altos el fuego temporales en la guerra de Ucrania durante las fiestas",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/11/trump-dice-que-putin-ha-aceptado-dos-altos-el-fuego-temporales-en-la-guerra-de-ucrania-durante-las-fiestas/",
-      "source": "KRDO",
-      "published": "2026-12-12T00:20:42+00:00",
-      "summary": "Por Molly English, Katharina Krebs y Kevin Liptak, CNN El presidente Donald Trump dijo este viernes que el líder ruso, Vladimir Putin, ha aceptado dos altos el fuego temporales durante las fiestas en la guerra con Ucrania. “Tuve una…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.92
-    },
-    {
-      "title": "NBC’s 100th anniversary special omits ‘The Apprentice,’ the hit that made Trump a TV star",
-      "link": "https://krdo.com/money/cnn-business-consumer/2026/12/11/nbcs-100th-anniversary-special-omits-the-apprentice-the-hit-that-made-trump-a-tv-star/",
-      "source": "KRDO",
-      "published": "2026-12-12T00:09:41+00:00",
-      "summary": "By Brian Stelter, CNN (CNN) — NBC celebrated its 100th anniversary Thursday night with a three-hour televised extravaganza featuring cast reunions, musical numbers and heartfelt tributes. But one of the network’s biggest hits went…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXhqaXhwb2YwMDAzM2I2dDE1NnN1MnUz-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteGpobmNybzAwM3gyOHFwNGI2NGNrcmU.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.92
-    },
-    {
-      "title": "Exclusive: Trump’s AI-made Lincoln promenade images have sent architectural firms fleeing",
-      "link": "https://krdo.com/politics/cnn-us-politics/2026/12/11/exclusive-trumps-ai-made-lincoln-promenade-images-have-sent-architectural-firms-fleeing/",
-      "source": "KRDO",
-      "published": "2026-12-12T00:08:17+00:00",
-      "summary": "By Sunlen Serfaty, CNN (CNN) — Two architectural firms have backed away from helping to design and build President Donald Trump’s latest construction project in the nation’s capital — a proposed promenade at the Lincoln Memorial that would…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXhqYjIzbGUwMDA3M2I2dDJkbnl0a2Iy-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteGo4eDJzNjAwNjEyN3FlNzI3cjNkNXg.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.92
-    },
-    {
-      "title": "Tribunal dictamina que Pete Hegseth no puede sancionar a Mark Kelly por instar a militares a rechazar órdenes ilegales",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/11/tribunal-dictamina-que-pete-hegseth-no-puede-sancionar-a-mark-kelly-por-instar-a-militares-a-rechazar-ordenes-ilegales/",
-      "source": "KRDO",
-      "published": "2026-12-12T00:02:24+00:00",
-      "summary": "Por Dan Berman, CNN Un tribunal federal de apelaciones dividido dictaminó este viernes que el Departamento de Defensa no puede sancionar al senador demócrata Mark Kelly por instar a los militares estadounidenses, en un video grabado el año…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.92
-    },
-    {
-      "title": "Adams County Sheriff's Office investigating homicide near Westminster public school",
-      "link": "https://kdvr.com/news/local/adams-county-sheriffs-office-investigating-homicide-near-westminster-public-school/",
-      "source": "FOX31 Denver",
-      "published": "2026-12-11T23:50:22+00:00",
-      "summary": "The Adams County Sheriff's Office said it is investigating a homicide after an incident Thursday afternoon near a Westminster public school.",
-      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/Screenshot-Featured-Image2026-12-11-16h50m06s222.jpg?w=900",
-      "image_source": "FOX31 Denver",
-      "outlets": [
-        "FOX31 Denver"
-      ],
-      "coverage": [],
-      "score": 4.92
-    },
-    {
-      "title": "Woman seriously injured after being struck by school bus",
-      "link": "https://kdvr.com/news/local/crash-allegedly-involving-bus-and-pedestrian-sends-1-to-hospital/",
-      "source": "FOX31 Denver",
-      "published": "2026-12-11T23:49:45+00:00",
-      "summary": "A crash which officials say may have been between a bus and a pedestrian led to one person being taken to the hospital on Friday afternoon.",
-      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/SkyFOX.jpg?w=900",
-      "image_source": "FOX31 Denver",
-      "outlets": [
-        "FOX31 Denver"
-      ],
-      "coverage": [],
-      "score": 4.92
-    },
-    {
-      "title": "Local Pueblo church vandalized for a second time, Pueblo Police department asking for help identifying suspects",
-      "link": "https://krdo.com/news/2026/12/11/local-pueblo-church-vandalized-for-a-second-time-pueblo-police-department-asking-for-help-identifying-suspects/",
-      "source": "KRDO",
-      "published": "2026-12-11T23:45:58+00:00",
-      "summary": "PUEBLO, Colo. (KRDO) -- The Pueblo Police Department (PPD) is asking the public for help identifying two suspects after a church was vandalized on Wednesday. Investigators said two masked males wearing hoods and hats marked a side door…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/Untitled-Design-22-1024x576.png",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.91
-    },
-    {
-      "title": "What ski travelers should know about winter weather this weekend",
-      "link": "https://kdvr.com/weather/wx-news/what-ski-travelers-should-know-about-winter-weather-this-weekend/",
-      "source": "FOX31 Denver",
-      "published": "2026-12-11T23:34:50+00:00",
-      "summary": "Looking to go skiing this weekend? The Colorado Department of Transportation said to be extra cautious as winter weather strikes again.",
-      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/11/Loveland-Ski-Area.jpg?w=900",
-      "image_source": "FOX31 Denver",
-      "outlets": [
-        "FOX31 Denver"
-      ],
-      "coverage": [],
-      "score": 4.91
-    },
-    {
-      "title": "Customers locked out of their retirement accounts for more than a week after cyber incident at major 401(k) provider",
-      "link": "https://krdo.com/money/cnn-business-consumer/2026/12/11/customers-locked-out-of-their-retirement-accounts-for-more-than-a-week-after-cyber-incident-at-major-401k-provider/",
-      "source": "KRDO",
-      "published": "2026-12-11T23:33:22+00:00",
-      "summary": "By Matt Egan, CNN (CNN) — Customers have been locked out of their retirement accounts at Principal Financial for the past nine days, the latest in a string of cybersecurity events disrupting daily life. The outage at Principal Financial,…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXhqOG9sZDEwMDAxM2I2dHJ6ZWVqY2Nj-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteGo3cDRqbzAwNXgyN252N3pzZDlyOGk.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.91
+      "score": 4.88
     }
   ]
 }
