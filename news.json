@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T21:42:52.174591+00:00",
+  "updated": "2026-12-22T19:56:39.914836+00:00",
   "days": 7,
   "sources_ok": [
     "The Colorado Sun (10)",
@@ -12,25 +12,30 @@
   ],
   "stories": [
     {
-      "title": "‘She was not something to be discarded’: Man sentenced to 13 years for tampering with body of Jax Gratton",
-      "link": "https://denverite.com/2026/12/21/brandon-david-mumma-sentenced-jax-gratton-death/",
-      "source": "Denverite",
-      "published": "2026-12-21T18:56:50+00:00",
-      "summary": "Gratton, a trans woman, was missing for weeks. Her cause of death remains unknown.",
-      "image": "https://wp-denverite.s3.amazonaws.com/wp-content/uploads/sites/4/2026/03/260112-JAX-GRATTON-PROTEST-LAKEWOOD-CITY-COUNCIL-KEVINJBEATY-14.jpg",
-      "image_source": "Denverite",
+      "title": "Rep. Lauren Boebert resigns her seat in Congress immediately",
+      "link": "https://coloradosun.com/2026/12/21/lauren-boebert-resigns-from-congress-early/",
+      "source": "The Colorado Sun",
+      "published": "2026-12-21T23:17:07+00:00",
+      "summary": "The 4th District Republican congresswoman, who lost her reelection bid in November, says she's saving taxpayers money by forfeiting nearly two weeks of her congressional salary",
+      "image": "https://newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/12/Boebert-resignation-2-1024x768.avif",
+      "image_source": "The Colorado Sun",
       "outlets": [
-        "Denverite",
-        "FOX31 Denver"
+        "Colorado Newsline",
+        "The Colorado Sun"
       ],
       "coverage": [
         {
-          "source": "FOX31 Denver",
-          "title": "Man sentenced for tampering with body, evidence in Jax Gratton's death",
-          "link": "https://kdvr.com/news/local/man-sentenced-for-tampering-with-body-evidence-in-jax-grattons-death/"
+          "source": "Colorado Newsline",
+          "title": "Colorado’s Rep. Lauren Boebert resigns from Congress early",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQek9NamNkY1BQUDltWVFXSTRIU1RHOFRJZnQwZ3dfV2RHRk1BeDJCdUV1MXpVMjRhUnh4cFRQMUJqWlB0b0JRTmxjRkw5NkJaMWNPSExWcjI4WlRCM2huN2NMNnBlMVJVdzdfZHlKd1U0UnV1bzdIR1hnbzQ0SHNzOUpPZkxuWWR6V0hn?oc=5"
+        },
+        {
+          "source": "Colorado Newsline",
+          "title": "Colorado’s Rep. Lauren Boebert resigns from Congress early",
+          "link": "https://coloradonewsline.com/2026/12/21/lauren-boebert-resigns-from-congress-early/"
         }
       ],
-      "score": 7.97
+      "score": 7.75
     },
     {
       "title": "Polis OKs 35 Colorado organizations for federal education tax credit donations",
@@ -51,28 +56,7 @@
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVXRNeGRzVnJnTmVDSjBjMy1xbGxmSFNLNnplc0JnQWlKbXRlUVVfeHlNdGdQMWM0UnJHQXBIVnpIMmxuNENkcG15bk9KbktoUkp6WnRjZnkzeHhRRTlLWXBHVXBBaFVyM2p5aHdfVHJGc0ZpMFk5dUV1akNPMFU2Y0FPeGJkMnJxN3JabXo4elJUWjdhYjZlSThvbVVFSUtrcWxFRU5RQ2dubHc5UEs2a0dXa21qbWJKN3pNWmp0SQ?oc=5"
         }
       ],
-      "score": 7.86
-    },
-    {
-      "title": "Buffs Rally But Fall To Purdue In Indy Classic",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZkZ0MUo4Q0ZCZ2Qzd3N1dlY0ZVZGYU4ycVBQYVI1azUzMEpMd2lmN0lsU1RHQktoR203VmY4T2VHZzdHNnZELTZyN1FrTWdTa0owMWZCOXlVY19NQ0lLUElIaVlUemNnTUlmNUd5eV9mUEhZc0tQeWdpRFlNTXgwR3dLQXRXWUdsa3VMc3BLa1lLS3NJMm1VSi1KSUtacjQ?oc=5",
-      "source": "University of Colorado Athletics",
-      "published": "2026-12-20T06:58:59+00:00",
-      "summary": "",
-      "image": null,
-      "image_source": null,
-      "outlets": [
-        "Purdue Boilermakers",
-        "University of Colorado Athletics"
-      ],
-      "coverage": [
-        {
-          "source": "Purdue Boilermakers",
-          "title": "Purdue Battles Colorado in Saturday's Indy Classic",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeVZuX2ItZVN3cmpvSi1wVktqUUcyRHctQ1RUN1dCWURaNVdaZWstNnRtT2txdldnekoxYkhma0RHMVNHcnhJdGp2OVctVlN4M1R6cW1XN3NaNUJkQWZJUE9GWWZkV1poX1I2TnYzaTBYZEhLbmcyS04tbFVDeWNna3NHZjlmeGFmYW9YUjlTTnFWM1Nf?oc=5"
-        }
-      ],
-      "score": 7.52
+      "score": 7.58
     },
     {
       "title": "Suspect killed in officer-involved shooting near southbound I-25 in Colorado Springs",
@@ -93,78 +77,36 @@
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVlptR0tIQUFVNzZlSWdFZWthYnNobWtVTEVaUG9jYUZWRkE5ZzYtSGNoeEhPcDRPNm5fZm52aVZta3pKOFRtdjlNN2xfQzdaWllRQzNEMXZYRXdCVkdPb0lDNFBnQnZFd19vUm9RelpSUUtHM1gzSDhHUWx0NDRoQmROX3pfZUZZRFVMQmp3?oc=5"
         }
       ],
-      "score": 7.42
+      "score": 7.14
     },
     {
-      "title": "Suspect identified, charged in deadly Evergreen hit-and-run",
-      "link": "https://kdvr.com/news/local/suspect-identified-charged-in-deadly-evergreen-hit-and-run/",
-      "source": "FOX31 Denver",
-      "published": "2026-12-19T18:06:54+00:00",
-      "summary": "A 41-year-old woman has been charged in connection with a deadly Evergreen hit-and-run in March.",
-      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/03/GettyImages-2243381035.jpg?w=900",
-      "image_source": "FOX31 Denver",
-      "outlets": [
-        "Colorado First Judicial District Attorney's Office",
-        "FOX31 Denver"
-      ],
-      "coverage": [
-        {
-          "source": "Colorado First Judicial District Attorney's Office",
-          "title": "Suspected Driver Identified and Charged in Fatal Evergreen Hit-and-Run",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmdPZUs1eWtLRk1oRDFSVWFiV0ZfM1VCdkVoU0dPM2FtUEpqaXlEYlR3ZXBMMTVMcFNDSXNqTV9DTkFkWk4wNUtTcnZzbEE0T1JIeFhtZnNnX3lMNkh4UVFLMWhSR3pOQ2dlMXZsTDZHLV95Zm90cGNQd284V0p0X1FwLVozd1k3WktRdDRCNjFHalB0NlJpQkk0ZTJQdExSUmJEWA?oc=5"
-        }
-      ],
-      "score": 7.36
-    },
-    {
-      "title": "The 2026 Colorado Preps Elite all-state football teams",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZWd5XzFxQ1VOMjhnWVJ5eDRCU184Q2hXYUVuMjVyY1BVTEw1RjhiRFQtQ2hHU1Rkc1NBTXphcmJUeTJ4Q2xYLVVlX09hRmxTRDhkRjFKNnFkUTZVcW11a3dEOTdxN3hwa3BqRzZmS3oxMnNsTHZWeGxDazZtX0dyWnNTNFhZOUNy?oc=5",
-      "source": "Colorado Preps",
-      "published": "2026-12-18T18:22:57+00:00",
+      "title": "Buffs Set For Indy Classic Against Purdue",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeHF0TENZZWt1TG1sbWZiNVBxanQ1RWV3d3JseFpKZVRmVTZTam0wOXJJQnRwcXM0LXdBMkVwSktuTkF3VHJjR0dCRzZUYW9saVMwbkpWN0wyNDZjS2wxUTU2Rm1xTVp5ZmVyeEpteWhiX3hJWDNRa2ptOElzbFk0YTRRaXhXbHZPMFpBMUhPdjNWMWVGcUxPRA?oc=5",
+      "source": "University of Colorado Athletics",
+      "published": "2026-12-18T18:31:18+00:00",
       "summary": "",
       "image": null,
       "image_source": null,
       "outlets": [
-        "CHSAA",
-        "Colorado Preps"
+        "Purdue Boilermakers",
+        "University of Colorado Athletics"
       ],
       "coverage": [
         {
-          "source": "CHSAA",
-          "title": "2026 Football All-State Teams",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kdGhRcFRXWkFnWTBraXNsNTVJRXQ5YzZwV0RrZ2ZBbHM4M183YVVEOWJMOFI0R3ZramppMnBUQ1VTRFJranRmbkRuVV9KNV9MWF9oSGY5Q050WjhTaDNIWm5wZDU0Q0FMRXptS3hyQ09hYVZh?oc=5"
+          "source": "Purdue Boilermakers",
+          "title": "Purdue Battles Colorado in Saturday's Indy Classic",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeVZuX2ItZVN3cmpvSi1wVktqUUcyRHctQ1RUN1dCWURaNVdaZWstNnRtT2txdldnekoxYkhma0RHMVNHcnhJdGp2OVctVlN4M1R6cW1XN3NaNUJkQWZJUE9GWWZkV1poX1I2TnYzaTBYZEhLbmcyS04tbFVDeWNna3NHZjlmeGFmYW9YUjlTTnFWM1Nf?oc=5"
         }
       ],
-      "score": 7.06
+      "score": 6.78
     },
     {
-      "title": "Things to do in Denver this weekend, Dec. 18-20",
-      "link": "https://denverite.com/2026/12/18/things-to-do-in-denver-this-weekend-dec-18-20-2026/",
-      "source": "Denverite",
-      "published": "2026-12-18T11:00:00+00:00",
-      "summary": "Have you done all your present shopping?",
-      "image": null,
-      "image_source": null,
-      "outlets": [
-        "9News",
-        "Denverite"
-      ],
-      "coverage": [
-        {
-          "source": "9News",
-          "title": "9Things to do in Colorado this weekend: Dec. 18-20",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdmJmREFGSjgwQ2R4WVNDUmNsX1UtSmJFZHo4MzNpckc3bFpvTXkzZGRNTXVKN29RVWtvSE1QTWdGM0hzbldzMXNXcjZFQ0xvYUM5dlRNbTU2bTBGLTl0dEI3TGdxMGxRUUpJTUNwZGpXdjBOR0Jrdkd3WVA0TGtLQXRGa3V6ZkUyUmNhS0ZHc2ZHNWhBRjJrVEtubnlUMnY0VVA4dDd2dFZHWGdhYUVqblRybFBQOGZ0UGgwdWF6UlN1SUduUWNQd0RpZ3hlZUtkbWE5ckRyYV84V1E?oc=5"
-        }
-      ],
-      "score": 6.97
-    },
-    {
-      "title": "City expands ‘Learn to Skate’ program with new lessons at Acacia Park",
-      "link": "https://krdo.com/news/2026/12/21/city-expands-learn-to-skate-program-with-new-lessons-at-acacia-park/",
+      "title": "Man accused of stabbing CSPD K9 Roam found not guilty by reason of insanity",
+      "link": "https://krdo.com/top-story/2026/12/22/man-accused-of-stabbing-cspd-k9-roam-found-not-guilty-by-reason-of-insanity/",
       "source": "KRDO",
-      "published": "2026-12-21T21:41:21+00:00",
-      "summary": "COLORADO SPRINGS, Colo. (KRDO) -- The City of Colorado Springs announces it is expanding opportunities for residents to learn how to ice skate this winter with a new introductory program at Acacia Park. The city says the new three-week…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/Untitled-Design-8.jpg",
+      "published": "2026-12-22T19:52:33+00:00",
+      "summary": "COLORADO SPRINGS, Colo. (KRDO) -- The man accused of stabbing K9 Roam during a barricade situation was found not guilty by reason of insanity on Dec. 9, according to online court records. Anthony Bryant was accused of stabbing K9 Roam…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-22T125117.380.png",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
@@ -173,248 +115,164 @@
       "score": 5.0
     },
     {
-      "title": "Colorado lawmakers lack ‘great map’ for how voter-approved tax changes will affect budget",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcXJWUHJpMTAyOVUzWTdMcElXU3dOTy1Gb2RieXpsbkFKb25ta2JJMjl2MnV4eXpOc2JNU1c3QmxHRjhkVkpCWDhKcWl3cmhNSENrNHRWb1FQZFN2ZUJuNk9PY28zand0cFZNZ1VrTzI5OUY5TnFZdTBYeGFOcloyZ3hZcw?oc=5",
-      "source": "Colorado Newsline",
-      "published": "2026-12-21T21:39:41+00:00",
-      "summary": "",
-      "image": null,
-      "image_source": null,
-      "outlets": [
-        "Colorado Newsline"
-      ],
-      "coverage": [],
-      "score": 5.0
-    },
-    {
-      "title": "CSFD responding to structure fire on Dale Street",
-      "link": "https://krdo.com/news/2026/12/21/csfd-responding-to-structure-fire-on-dale-street/",
+      "title": "New York boat captain pleads guilty after deadly capsizing",
+      "link": "https://krdo.com/news/2026/12/22/new-york-boat-captain-pleads-guilty-after-deadly-capsizing/",
       "source": "KRDO",
-      "published": "2026-12-21T21:26:50+00:00",
-      "summary": "COLORADO SPRINGS, Colo. (KRDO) -- The Colorado Springs Fire Department (CSFD) is on scene at a structure fire in the 300 block of West Dale Street. CSFD says smoke may be visible from the highway. Details at this time are limited. Stay up…",
-      "image": "https://krdo.b-cdn.net/2026/06/New-CSFD-Truck-1.webp",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 5.0
-    },
-    {
-      "title": "‘I let you down’: Nvidia CEO promises board and compliance oversight",
-      "link": "https://krdo.com/money/cnn-business-consumer/2026/12/21/i-let-you-down-nvidia-ceo-promises-board-and-compliance-oversight/",
-      "source": "KRDO",
-      "published": "2026-12-21T21:01:25+00:00",
-      "summary": "By Lisa Eadicicco, CNN (CNN) — Nvidia CEO Jensen Huang sent a holiday note to staff on Monday in which he apologized for his “personal failings” and promised the company will be introducing new board and compliance oversight. The note,…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXh4cHBmbWcwMDAxM2I2dGE2amFjdTJx-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteHhwNndkbjAwNzcyZG95MjBhOTM3aXY.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.99
-    },
-    {
-      "title": "Chefs en Pueblo cocinan para financiar comidas gratis para adultos mayores en necesidad",
-      "link": "https://krdo.com/telemundo/noticias-locales/2026/12/21/chefs-en-pueblo-cocinan-para-financiar-comidas-gratis-para-adultos-mayores-en-necesidad/",
-      "source": "KRDO",
-      "published": "2026-12-21T20:58:19+00:00",
-      "summary": "CONDADO PUEBLO, Colo. (KTLO)-- Una agencia en Pueblo está usando su propio servicio de catering para asegurarse de que ningún adulto mayor en el condado se quede sin comer. La Senior Resource Development Agency, conocida como SRDA, lanzó…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-21T060206.658.png",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.99
-    },
-    {
-      "title": "Esposo con orden de protección amenazó a su pareja, las autoridades lo arrestaron tras atraparse en la vivienda",
-      "link": "https://krdo.com/telemundo/noticias-locales/2026/12/21/esposo-con-orden-de-proteccion-amenazo-a-su-pareja-las-autoridades-lo-arrestaron-tras-atraparse-en-la-vivienda/",
-      "source": "KRDO",
-      "published": "2026-12-21T20:55:07+00:00",
-      "summary": "COLORADO SPRINGS, Colo. (KTLO)-- Un hombre de Colorado Springs se atrincheró en una casa con varios cuchillos durante varias horas y amenazó con hacerle daño a su esposa y a sí mismo, según el Departamento de Policía de Colorado Springs.…",
-      "image": "https://krdo.b-cdn.net/2024/09/Jail-.png",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.99
-    },
-    {
-      "title": "Hombre con órdenes de arresto pendientes detenido tras persecución en Colorado Springs",
-      "link": "https://krdo.com/telemundo/noticias-locales/2026/12/21/hombre-con-ordenes-de-arresto-pendientes-detenido-tras-persecucion-en-colorado-springs/",
-      "source": "KRDO",
-      "published": "2026-12-21T20:51:10+00:00",
-      "summary": "COLORADO SPRINGS, Colo. (KTLO)-- Un hombre con múltiples órdenes de arresto por delitos graves fue detenido el lunes por la mañana después de que la policía de Colorado Springs lo rastreó con un dron y un lector automático de placas, según…",
-      "image": "https://krdo.b-cdn.net/2026/02/050823-Police-Lights.webp",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.99
-    },
-    {
-      "title": "Más de 700 clientes sin luz cerca de Gleneagle, Colorado",
-      "link": "https://krdo.com/telemundo/noticias-locales/2026/12/21/mas-de-700-clientes-sin-luz-cerca-de-gleneagle-colorado/",
-      "source": "KRDO",
-      "published": "2026-12-21T20:48:13+00:00",
-      "summary": "GLENEAGLE, Colo. (KTLO)-- Más de 700 clientes en el área de Gleneagle se quedaron sin electricidad este domingo, según informó Mountain View Electric Association. La compañía eléctrica estima que el servicio se restaurará a la 1 p.m. del…",
-      "image": "https://krdo.b-cdn.net/2025/07/WTVFlinemanpraisedsavingtreetrimmer071025.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.99
-    },
-    {
-      "title": "El primer día del invierno ya llegó, más del 25% de los accidentes en Colorado pasan en esta temporada",
-      "link": "https://krdo.com/telemundo/noticias-locales/2026/12/21/el-primer-dia-del-invierno-ya-llego-mas-del-25-de-los-accidentes-en-colorado-pasan-en-esta-temporada/",
-      "source": "KRDO",
-      "published": "2026-12-21T20:43:24+00:00",
-      "summary": "Este lunes es el primer día oficial del invierno, y la Patrulla Estatal de Colorado advierte que el exceso de velocidad provoca más de uno de cada cinco accidentes en esta temporada. Según la Patrulla Estatal, aunque los conductores…",
-      "image": "https://krdo.b-cdn.net/2025/03/snow-plow.png",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.99
-    },
-    {
-      "title": "Aurora state Sen. Mike Weissman to reintroduce bill allowing lawsuits against ICE",
-      "link": "https://sentinelcolorado.com/state-and-region-news/colorado-news-state-and-region-news/aurora-state-sen-mike-weissman-to-reintroduce-bill-allowing-lawsuits-against-ice/",
-      "source": "Sentinel Colorado",
-      "published": "2026-12-21T20:42:47+00:00",
-      "summary": "\"This kind of racially, ethnically based dragnet always ends up doing this kind of thing, ensnaring innocent people who are citizens, violating their rights, and we need to have remedies for this.\"",
-      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/05/Mike-Weissman-Large.jpeg?fit=1024%2C683&ssl=1",
-      "image_source": "Sentinel Colorado",
-      "outlets": [
-        "Sentinel Colorado"
-      ],
-      "coverage": [],
-      "score": 4.99
-    },
-    {
-      "title": "Air ambulance reported electrical problems moments before crashing into ocean near Nantucket",
-      "link": "https://krdo.com/news/national-world/cnn-national/2026/12/21/air-ambulance-reported-electrical-problems-moments-before-crashing-into-ocean-near-nantucket/",
-      "source": "KRDO",
-      "published": "2026-12-21T20:33:05+00:00",
-      "summary": "By Aaron Cooper, CNN (CNN) — An air ambulance that crashed off the coast of Nantucket in October, killing six people, reported electrical problems shortly before disappearing from radar, according to a preliminary report from the Canadian…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXh4aHJjc3cwMDA1M2I2dG1tbm5nYmNl-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteHhoYW11ZTAwNjgyZG95YTF4YjRrZWs-scaled.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.99
-    },
-    {
-      "title": "‘We are grieving, but we are exhausted’: Anti-hatred vigil fills Aurora mosque",
-      "link": "https://denverite.com/2026/12/21/aurora-vigil-milwaukee-shooting/",
-      "source": "Denverite",
-      "published": "2026-12-21T20:24:45+00:00",
-      "summary": "Political leaders and the community condemned the killing of a Milwaukee security guard.",
-      "image": "https://wp-denverite.s3.amazonaws.com/wp-content/uploads/sites/4/2026/12/261218-COLORADO-MUSLIM-SOCIETY-COMMUNITY-PUBLIC-SAFETY-MEETING-VIGIL-ISLAM-RELIGION-MOSQUE-KEVINJBEATY-22.jpg",
-      "image_source": "Denverite",
-      "outlets": [
-        "Denverite"
-      ],
-      "coverage": [],
-      "score": 4.98
-    },
-    {
-      "title": "Semi-truck goes over retaining wall into Home Depot parking lot in Lone Tree",
-      "link": "https://kdvr.com/news/local/semi-truck-goes-over-retaining-wall-into-home-depot-parking-lot-in-lone-tree/",
-      "source": "FOX31 Denver",
-      "published": "2026-12-21T20:09:45+00:00",
-      "summary": "South Metro firefighters and other crews worked for hours Monday to remove a semi truck lodged on a retaining wall between the Home Depot and Floor and Decor parking lots in Lone Tree.",
-      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/semi-truck.00_00_00_28.Still001.jpg?w=900",
-      "image_source": "FOX31 Denver",
-      "outlets": [
-        "FOX31 Denver"
-      ],
-      "coverage": [],
-      "score": 4.98
-    },
-    {
-      "title": "Juicio por la muerte de Maradona: los acusados esperan la sentencia después de dos juicios y seis años de investigación",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/21/juicio-por-la-muerte-de-maradona-los-acusados-esperan-la-sentencia-despues-de-dos-juicios-y-seis-anos-de-investigacion/",
-      "source": "KRDO",
-      "published": "2026-12-21T20:08:09+00:00",
-      "summary": "Por Cecilia Domínguez, CNN en Español Más de seis años después de la muerte de Diego Maradona, uno de los casos judiciales que más conmoción generó en Argentina está a punto de llegar a una instancia decisiva. Este martes, el tribunal dará…",
+      "published": "2026-12-22T19:43:46+00:00",
+      "summary": "By Brynn Gingras, Linh Tran, CNN (CNN) — A boat captain pleaded guilty to federal misconduct and neglect charges for capsizing a boat near the Statue of Liberty this summer, killing a mother and her baby. The Southern District of New York…",
       "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
       ],
       "coverage": [],
-      "score": 4.98
+      "score": 5.0
     },
     {
-      "title": "Snow strands passengers at Seattle’s airport as Christmas week storm begins cross-country trek",
-      "link": "https://krdo.com/cnn-weather-environment/2026/12/21/a-storm-sweeping-the-country-could-disrupt-christmas-travel/",
+      "title": "City Council shoots down big raises for Mayor Mike Johnston’s cabinet",
+      "link": "https://denverite.com/2026/12/22/city-council-votes-against-cabinet-raise-bill/",
+      "source": "Denverite",
+      "published": "2026-12-22T19:40:45+00:00",
+      "summary": "But the discussion isn’t over yet.",
+      "image": null,
+      "image_source": null,
+      "outlets": [
+        "Denverite"
+      ],
+      "coverage": [],
+      "score": 5.0
+    },
+    {
+      "title": "Iraqi leader tells US not to use country to attack neighbors after lethal drone strike",
+      "link": "https://krdo.com/news/national-world/cnn-world/2026/12/22/iraqi-pm-tells-us-not-to-use-country-for-attacks-against-neighbors-after-lethal-drone-strike/",
       "source": "KRDO",
-      "published": "2026-12-21T20:03:31+00:00",
-      "summary": "By Meteorologist Tyler Ory, Briana Waxman, Chris Dolce, CNN (CNN) — A storm threatening to disrupt holiday travel for millions of Americans moving across the country this week is already causing travel woes in the Pacific Northwest.…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXh1czJ1a3gwMDBmM2I2dHRjdXk5bXhq-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteHVxODR4ZTAwMHkyN3AyY2VnZTM3d2Q.jpg",
+      "published": "2026-12-22T19:27:21+00:00",
+      "summary": "By Mohammed Tawfeeq, Issy Ronald, CNN (CNN) — Iraqi Prime Minister Ali al-Zaidi told the United States on Tuesday not to use his country for attacks on neighboring nations after a drone strike on a vehicle in southern Iraq killed at least…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXh5dTFrZGMwMDAxM2I2dGQyempjc29k-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteHlzc2JpMDAwNXkyOG96OTFyMjJqcDA.jpg",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
       ],
       "coverage": [],
-      "score": 4.98
+      "score": 4.99
     },
     {
-      "title": "Man arrested after alleged bias-motivated attack in Washington Park",
-      "link": "https://kdvr.com/news/local/man-arrested-after-alleged-bias-motivated-attack-in-washington-park/",
-      "source": "FOX31 Denver",
-      "published": "2026-12-21T19:59:52+00:00",
-      "summary": "Denver police officers arrested a 68-year-old man accused of assaulting a Muslim woman in broad daylight at Washington Park, Oct. 7.",
-      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/07/GettyImages-943697000-1-1-3-2-2-e1697928619486-1-e1698682964713-1_92da3b-e1743430271414_864bd0_33791a.jpg?w=800",
-      "image_source": "FOX31 Denver",
-      "outlets": [
-        "FOX31 Denver"
-      ],
-      "coverage": [],
-      "score": 4.98
-    },
-    {
-      "title": "UK judge gives life sentence to man in Pelicot-type rape case, hails ex-wife as a ‘hero of our time’",
-      "link": "https://krdo.com/news/national-world/cnn-world/2026/12/21/uk-judge-gives-life-sentence-to-man-in-pelicot-type-rape-case-hails-ex-wife-as-a-hero-of-our-time/",
+      "title": "Trump names new White House communications director",
+      "link": "https://krdo.com/politics/cnn-us-politics/2026/12/22/trump-names-new-white-house-communications-director/",
       "source": "KRDO",
-      "published": "2026-12-21T19:57:49+00:00",
-      "summary": "By Kara Fox, CNN (CNN) — A British man who drugged and raped his then-wife and advertised online for other men to abuse her, in a case that has drawn comparison with that of Frenchwoman Gisèle Pelicot, was sentenced Monday to life…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXh4a2FlY3cwMDFvM2I2dGx6b3FldzBv-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteHhpdzU0dTAwNXEyN295YmdiNzZiZWw-scaled.jpg",
+      "published": "2026-12-22T19:26:34+00:00",
+      "summary": "By Donald Judd, CNN (CNN) — President Donald Trump has tapped Jarrod Agen, who serves as executive director of the National Energy Dominance Council, to replace outgoing communications director Stephen Cheung, an administration official…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXh6Mjg5cnUwMDAxM2I2dGcyOGpuYWxs-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteHoyM2htNTAwNjgyN3A3NjB0ZDllOGU.jpg",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
       ],
       "coverage": [],
-      "score": 4.98
+      "score": 4.99
     },
     {
-      "title": "Women's Basketball Closes Nonconference Play at Northern Colorado",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeXljSXgwNnlsYzZPeHlYQ0ZuQ2tJZV93SGV4aXFPVl9KT1FWcnFNdUxBSHZiNnhTb3I0V09SdVVDZnVQc1ZhbGE1WnBDQ0Vpaml0TnQwV2VRR0tTc0JJVGk1elJiS2FRU1RhTk9QelhUZm5PNVRncEk0T2FQZ0NDbnFzU2txbnZ0NE9MT2x0XzdOTnRPNDZ3OUZjRnhseE1oaUlkaVhiREFNX2R2?oc=5",
-      "source": "University of North Texas Athletics",
-      "published": "2026-12-21T19:50:10+00:00",
+      "title": "Sospechoso muere al caer con su auto luego de robarse un cajero automático y comenzar una persecución con las autoridades",
+      "link": "https://krdo.com/telemundo/noticias-locales/2026/12/22/sospechoso-muere-al-caer-con-su-auto-luego-de-robarse-un-cajero-automatico-y-comenzar-una-persecucion-con-las-autoridades/",
+      "source": "KRDO",
+      "published": "2026-12-22T19:24:44+00:00",
+      "summary": "CONDADO PUEBLO, Colo. (KTLO)-- Un sospechoso de robo murió después de que su auto cayó a un barranco profundo mientras huía de los agentes del Departamento del Alguacil del Condado Pueblo, según informó esa dependencia. El incidente…",
+      "image": "https://krdo.b-cdn.net/2026/04/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbW5ldGhuaHEwMDA5M2I2cXJzNHI5NHdu-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NtbmV0ZDFobDAwMHkyNm5uZHAxbWM3Yzk.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.99
+    },
+    {
+      "title": "Sospechoso con antecedentes enfrenta cargos por mostrar arma de fuego dentro de un bar",
+      "link": "https://krdo.com/telemundo/noticias-locales/2026/12/22/sospechoso-con-antecedentes-enfrenta-cargos-por-mostrar-arma-de-fuego-dentro-de-un-bar/",
+      "source": "KRDO",
+      "published": "2026-12-22T19:20:52+00:00",
+      "summary": "COLORADO SPRINGS, Colo. (KTLO)-- Un hombre con antecedentes penales mostró un arma a clientes dentro de un bar de Colorado Springs, según la policía, y cuando los detectives fueron a arrestarlo cinco días después, encontraron cuatro armas…",
+      "image": "https://krdo.b-cdn.net/2023/03/POLICE-CAR-MGN.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.99
+    },
+    {
+      "title": "El actual médico forense de Pueblo sigue buscando a las familias de aquellas víctimas de David Mortuary",
+      "link": "https://krdo.com/telemundo/noticias-locales/2026/12/22/el-actual-medico-forense-de-pueblo-sigue-buscando-a-las-familias-de-aquellas-victimas-de-david-mortuary/",
+      "source": "KRDO",
+      "published": "2026-12-22T19:15:09+00:00",
+      "summary": "CONDADO PUEBLO, Colo. (KTLO)-- Una familia de Pueblo pagó por la cremación de su abuelo hace más de 30 años. Ahora el gobierno les dice que lo que recibieron puede haber sido concreto premezclado. Tina Thomas y James Hume presentaron una…",
+      "image": "https://krdo.b-cdn.net/2025/08/DAVISTHUMBNAIL.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.99
+    },
+    {
+      "title": "Hombre muerto hallado en el fondo del río cerca del estadio",
+      "link": "https://krdo.com/telemundo/noticias-locales/2026/12/22/hombre-muerto-hallado-en-el-fondo-del-rio-cerca-del-estadio/",
+      "source": "KRDO",
+      "published": "2026-12-22T19:11:47+00:00",
+      "summary": "PUEBLO, Colo. (KTLO)-- La Policía de Pueblo investiga la muerte de un hombre encontrado este martes en el lecho del río debajo del estadio Dutch Clark. Agentes respondieron a una llamada de servicio en la calle W. Abriendo el martes 22 de…",
+      "image": "https://krdo.b-cdn.net/2025/08/Police-lights-crime-tape-MGN.webp",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.99
+    },
+    {
+      "title": "Familiar Faces Grace Basketball Benches",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSEgyQ1U5WXZDRmswR0l3cjFmTk9HYm5SbHZraEswUGhTTF9icDBRVUN4dzgzdFVMTEE4TUhDWFBuekNuSGpuMVV4dGlQRFhzcGNYVERqMmRpT1YtalZadFlySFNtSjZBZm5QU0tOVkxqc2NrSFNoYjVxTFdEcXdnLUwwV1psLUtYY3Uw?oc=5",
+      "source": "Colorado State Athletics",
+      "published": "2026-12-22T19:06:55+00:00",
       "summary": "",
       "image": null,
       "image_source": null,
       "outlets": [
-        "University of North Texas Athletics"
+        "Colorado State Athletics"
       ],
       "coverage": [],
-      "score": 4.98
+      "score": 4.99
     },
     {
-      "title": "Colorado Rapids acquire first-round pick in 2027 MLS SuperDraft from Nashville SC",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORWlQQmtsd25HdWRRMVhNQWdfTWxBYkhnTnNmWjVFY1BwV0dlc3o3WjZQZmxsMU5pVkNMYmc4aGlZSzdyNG1PTDV4bzM1alJqRFVqZWh5T2VONGdiUGQwWFRBWWgwdlZ6LVluMTNDNE9obVlieWo3VUc2SHNKRTlyY3lCb2JoZGc4N3JtTk0zY3QzX01uTFRHd2lFRnM4cjJZcnFYSXhRYzhlaUgzSkdYdlBGWDRGS1Qx?oc=5",
+      "title": "Trump dice que convertirá sede de la Cruz Roja en una extensión de la Casa Blanca, vendiéndola a fundación de su biblioteca",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/22/trump-dice-que-convertira-sede-de-la-cruz-roja-en-una-extension-de-la-casa-blanca-vendiendola-a-fundacion-de-su-biblioteca/",
+      "source": "KRDO",
+      "published": "2026-12-22T19:06:51+00:00",
+      "summary": "Por Aileen Graef, Piper Hudspeth Blackburn y Adam Cancryn, CNN El presidente Donald Trump dijo el martes que la sede histórica de la Cruz Roja de EE.UU. se está vendiendo a la fundación de su biblioteca para que sirva como una extensión…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.99
+    },
+    {
+      "title": "Romack Selected As USBWA DII National Player Of The Week",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZFJ2azd4c1kwX0xRaVlxYTVkb2d3TWJtM2s0Z2VnMFkxWjRmZEZ6WjV4dzJNaVpBVmpoQlVqemx4WWppMzNfa1BCNVNqYWhXckRzVHBncGZweTB2M2hZaHNhdW40ZzRQMkM5SlVpdjlvTVdmUlpiWl96QjFqZnllTVNZTlVsYkV2YVlLWUkyd3ZPRlozOXVzYkN2TXBOS0RvTE9JMk9GR2xNaEVlaWdqQXFlekxhM1JIQXNYbw?oc=5",
+      "source": "Colorado School of Mines Athletics",
+      "published": "2026-12-22T19:06:10+00:00",
+      "summary": "",
+      "image": null,
+      "image_source": null,
+      "outlets": [
+        "Colorado School of Mines Athletics"
+      ],
+      "coverage": [],
+      "score": 4.99
+    },
+    {
+      "title": "Colorado Rapids select eight players in 2027 MLS SuperDraft",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcUlPVFdZbzIwRGZ2VUkzOERmX3dsU2djdG5ydjI3TlRad29aSEpQOTlLNV81aHNUV2V0bTRGNWJYcTJ1VlBIbkoxM0ZhNkdqMkFZX2gzRWtHa2lFb1Z6eGR0WVlhMHpZUmoxcU9Qdk4zYV9jZEVkRFhCRS1KdXFQU0Zfb2c3ZXJWWEQxMUwyQW9DWGY5UWs4SFJEaw?oc=5",
       "source": "Colorado Rapids",
-      "published": "2026-12-21T19:50:00+00:00",
+      "published": "2026-12-22T19:00:09+00:00",
       "summary": "",
       "image": null,
       "image_source": null,
@@ -422,28 +280,14 @@
         "Colorado Rapids"
       ],
       "coverage": [],
-      "score": 4.98
+      "score": 4.99
     },
     {
-      "title": "US Senate in final lame-duck hours restores Federal Election Commission quorum",
-      "link": "https://coloradonewsline.com/2026/12/21/repub/senate-restores-federal-election-commission-quorum/",
-      "source": "Colorado Newsline",
-      "published": "2026-12-21T19:47:04+00:00",
-      "summary": "The nation’s campaign finance watchdog is back. The Federal Election Commission will again have a quorum after the U.S. Senate on Sunday confirmed two of President Donald Trump’s nominees to lead the agency. The confirmations will allow…",
-      "image": "https://coloradonewsline.com/wp-content/uploads/2026/12/ivotedstickers-1024x681.jpg",
-      "image_source": "Colorado Newsline",
-      "outlets": [
-        "Colorado Newsline"
-      ],
-      "coverage": [],
-      "score": 4.98
-    },
-    {
-      "title": "Red Flag Warning issued December 21 at 12:44PM MST until December 21 at 6:00PM MST by NWS Pueblo CO",
-      "link": "https://krdo.com/weather/alerts-weather/2026/12/21/red-flag-warning-issued-december-21-at-1244pm-mst-until-december-21-at-600pm-mst-by-nws-pueblo-co-2/",
+      "title": "Winter Weather Advisory issued December 22 at 11:59AM MST until December 22 at 11:00PM MST by NWS Pueblo CO",
+      "link": "https://krdo.com/weather/alerts-weather/2026/12/22/winter-weather-advisory-issued-december-22-at-1159am-mst-until-december-22-at-1100pm-mst-by-nws-pueblo-co/",
       "source": "KRDO",
-      "published": "2026-12-21T19:44:00+00:00",
-      "summary": "Red Flag Warning: Crowley County Including Ordway, Otero County Including La Junta and Western Comanche Grasslands, Eastern Las Animas County Including Pinon Canyon and 1 more area until Dec 21 at 7:49 PM",
+      "published": "2026-12-22T18:59:00+00:00",
+      "summary": "Winter Weather Advisory: Northern Sangre de Cristo Mountains Between 8500 And 11000 Ft, Northern Sangre de Cristo Mountains above 11000 Ft, Southern Sangre De Cristo Mountains Between 7500 and 11000 Ft and 9 more areas until Dec 22 at 7:49…",
       "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
       "image_source": "KRDO",
       "outlets": [
@@ -452,199 +296,334 @@
       "coverage": [
         {
           "source": "KRDO",
-          "title": "Red Flag Warning issued December 21 at 12:44PM MST until December 21 at 6:00PM MST by NWS Pueblo CO",
-          "link": "https://krdo.com/weather/alerts-weather/2026/12/21/red-flag-warning-issued-december-21-at-1244pm-mst-until-december-21-at-600pm-mst-by-nws-pueblo-co/"
+          "title": "Winter Weather Advisory issued December 22 at 11:59AM MST until December 22 at 11:00PM MST by NWS Pueblo CO",
+          "link": "https://krdo.com/weather/alerts-weather/2026/12/22/winter-weather-advisory-issued-december-22-at-1159am-mst-until-december-22-at-1100pm-mst-by-nws-pueblo-co-4/"
         },
         {
           "source": "KRDO",
-          "title": "High Wind Warning issued December 21 at 11:50AM MST until December 22 at 12:00AM MST by NWS Pueblo CO",
-          "link": "https://krdo.com/weather/alerts-weather/2026/12/21/high-wind-warning-issued-december-21-at-1150am-mst-until-december-22-at-1200am-mst-by-nws-pueblo-co/"
+          "title": "Winter Weather Advisory issued December 22 at 11:59AM MST until December 22 at 11:00PM MST by NWS Pueblo CO",
+          "link": "https://krdo.com/weather/alerts-weather/2026/12/22/winter-weather-advisory-issued-december-22-at-1159am-mst-until-december-22-at-1100pm-mst-by-nws-pueblo-co-2/"
         },
         {
           "source": "KRDO",
-          "title": "High Wind Warning issued December 21 at 11:50AM MST until December 21 at 8:00PM MST by NWS Pueblo CO",
-          "link": "https://krdo.com/weather/alerts-weather/2026/12/21/high-wind-warning-issued-december-21-at-1150am-mst-until-december-21-at-800pm-mst-by-nws-pueblo-co/"
+          "title": "Winter Weather Advisory issued December 22 at 11:59AM MST until December 22 at 11:00PM MST by NWS Pueblo CO",
+          "link": "https://krdo.com/weather/alerts-weather/2026/12/22/winter-weather-advisory-issued-december-22-at-1159am-mst-until-december-22-at-1100pm-mst-by-nws-pueblo-co-3/"
         },
         {
           "source": "KRDO",
-          "title": "High Wind Warning issued December 21 at 11:50AM MST until December 21 at 7:00PM MST by NWS Pueblo CO",
-          "link": "https://krdo.com/weather/alerts-weather/2026/12/21/high-wind-warning-issued-december-21-at-1150am-mst-until-december-21-at-700pm-mst-by-nws-pueblo-co/"
-        },
-        {
-          "source": "KRDO",
-          "title": "Winter Weather Advisory issued December 21 at 11:47AM MST until December 22 at 11:00PM MST by NWS Pueblo CO",
-          "link": "https://krdo.com/weather/alerts-weather/2026/12/21/winter-weather-advisory-issued-december-21-at-1147am-mst-until-december-22-at-1100pm-mst-by-nws-pueblo-co-2/"
+          "title": "Cold Weather Advisory issued December 22 at 11:30AM MST until December 24 at 10:00AM MST by NWS Pueblo CO",
+          "link": "https://krdo.com/weather/alerts-weather/2026/12/22/cold-weather-advisory-issued-december-22-at-1130am-mst-until-december-24-at-1000am-mst-by-nws-pueblo-co/"
         }
       ],
-      "score": 4.98
+      "score": 4.99
     },
     {
-      "title": "Herniated or Bulging Disc: Do I Need Surgery? Who Is and Isn’t a Candidate for DRX9000 Decompression in Colorado Springs",
-      "link": "https://krdo.com/health/healthy-colorado/chiropractic/2026/12/21/herniated-or-bulging-disc-do-i-need-surgery-who-is-and-isnt-a-candidate-for-drx9000-decompression-in-colorado-springs/",
+      "title": "4 ways to use AI that build skills for career growth",
+      "link": "https://krdo.com/stacker-ai/2026/12/22/4-ways-to-use-ai-that-build-skills-for-career-growth/",
       "source": "KRDO",
-      "published": "2026-12-21T19:30:20+00:00",
-      "summary": "Most herniated and bulging discs improve without surgery. The emergency signs, what the surgery research shows, and who is and isn’t a DRX9000 decompression candidate in Colorado Springs.",
-      "image": "https://krdo.com/wp-content/uploads/2026/11/94538-Blance-Chiropractic_Healthy-Colorado-logo.jpg",
+      "published": "2026-12-22T18:50:15+00:00",
+      "summary": "By Brian Acord for Verizon AI can help workers do something new in their current role or prepare for their next role. Verizon’s AI Skills for America recommends strategies for using AI to identify and practice skills for career growth.…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/Verizon-4-ways-to-use-AI.jpg",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
       ],
       "coverage": [],
-      "score": 4.97
+      "score": 4.99
     },
     {
-      "title": "Dunesday’s $445 million box office weekend was a gift that malls needed",
-      "link": "https://krdo.com/money/cnn-business-consumer/2026/12/21/dunesdays-445-million-box-office-weekend-was-a-gift-that-malls-needed/",
+      "title": "Americans buy snow gear after the storm, not before. Amazon sales show how late winter shopping starts",
+      "link": "https://krdo.com/stacker-shopping/2026/12/22/americans-buy-snow-gear-after-the-storm-not-before-amazon-sales-show-how-late-winter-shopping-starts/",
       "source": "KRDO",
-      "published": "2026-12-21T19:14:59+00:00",
-      "summary": "By Auzinea Bacon, CNN (CNN) — Hollywood studios and movie theaters aren’t alone in rejoicing over this weekend’s record box office numbers. Mall stores and food courts also welcomed extra foot traffic. Disney’s “Avengers: Doomsday” and…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXh0aHAyYTcwMDA0M2I2dGNiNDczemkw-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteHQ5bTBpcTAwMmkyOG92MXZkNTRqOTU.jpg",
+      "published": "2026-12-22T18:50:13+00:00",
+      "summary": "By Scott Needham for SmartScout Shoppers wait until winter to buy snow shovels, snow blowers and ice melt, according to a SmartScout analysis of Amazon data. Across the three categories, October and November together made up only 12.6% of…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/SmartScout-Americans-buy-snow-gear-after-the-storm.jpg",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
       ],
       "coverage": [],
-      "score": 4.97
+      "score": 4.99
     },
     {
-      "title": "Fight breaks out at girls youth basketball game in Parker",
-      "link": "https://krdo.com/news/2026/12/21/fight-breaks-out-at-girls-youth-basketball-game-in-parker/",
+      "title": "PFAS rules are shifting. Your water filter strategy should, too.",
+      "link": "https://krdo.com/stacker-home-garden/2026/12/22/pfas-rules-are-shifting-your-water-filter-strategy-should-too/",
       "source": "KRDO",
-      "published": "2026-12-21T18:59:31+00:00",
-      "summary": "PARKER, Colo. (KRDO) -- A fight broke out at a girls youth basketball game at the Parker Fieldhouse between teams from Castle Rock and Parker. The Town of Parker Parks, Recreation, and Open Space says it will provide KRDO13 with more…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "published": "2026-12-22T18:50:11+00:00",
+      "summary": "By John Kim for Brita PFAS chemicals are getting more attention — and for good reasons. A 2023 study by the U.S. Geological Survey found at least 45% of the nation’s tap water is estimated to have one or more types of these “forever…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/Brita-PFAS-rules-are-shifting.jpg",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
       ],
       "coverage": [],
-      "score": 4.97
+      "score": 4.99
     },
     {
-      "title": "New year, new financial resolutions: How to start the year right with your money",
-      "link": "https://krdo.com/stacker-personal-finance-investing/2026/12/21/new-year-new-financial-resolutions-how-to-start-the-year-right-with-your-money/",
+      "title": "Why January is called 'divorce month': A look at the data",
+      "link": "https://krdo.com/stacker-relationships/2026/12/22/why-january-is-called-divorce-month-a-look-at-the-data/",
       "source": "KRDO",
-      "published": "2026-12-21T18:50:00+00:00",
-      "summary": "By Chris Taylor for Current The best way to start 2027 off right with your money is to follow three strategies: focus on one change instead of many, review where your finances stand right now, and start before Jan. 1 rather than waiting…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/Current-New-year.jpg",
+      "published": "2026-12-22T18:50:08+00:00",
+      "summary": "By Matthew Skillern for Skillern Firm Divorce & Child Custody Lawyers Every January, family law attorneys report an uptick in calls, consultations, and people who spent the holidays deciding what comes next. The pattern is consistent…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/Skillern-Why-January.jpg",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
       ],
       "coverage": [],
-      "score": 4.96
+      "score": 4.99
     },
     {
-      "title": "7 tips for a more sustainable holiday celebration",
-      "link": "https://krdo.com/stacker-sustainability-climate/2026/12/21/7-tips-for-a-more-sustainable-holiday-celebration/",
+      "title": "The most common holiday home injuries, according to data",
+      "link": "https://krdo.com/stacker-home-garden/2026/12/22/the-most-common-holiday-home-injuries-according-to-data/",
       "source": "KRDO",
-      "published": "2026-12-21T18:49:57+00:00",
-      "summary": "By Jessica Scott-Reid for Sentient December is the season of giving for many — a time for joy and cheer, gifts and goodwill. But for those hoping to limit their environmental impact, this time of year can feel overwhelming. Consumerism and…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/Sentient-7-tips-for-a-more-sustainable-holiday-celebration.jpg",
+      "published": "2026-12-22T18:50:06+00:00",
+      "summary": "By Ali Mokaram for Mokaram Injury Lawyers Holiday decorating, cooking, candles, gifts, and crowded homes create risks that are less common at other times of year. Federal injury data show that falls stand out during decorating, while cuts,…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/Mokaram-Holiday-home-injuries.jpg",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
       ],
       "coverage": [],
-      "score": 4.96
+      "score": 4.99
     },
     {
-      "title": "From the mosh pit to making money: The concert content creator side hustle",
-      "link": "https://krdo.com/stacker-small-business/2026/12/21/from-the-mosh-pit-to-making-money-the-concert-content-creator-side-hustle/",
+      "title": "Why your vibe-coded website could be a security risk, and how to build with safety in mind",
+      "link": "https://krdo.com/stacker-cybersecurity-privacy/2026/12/22/why-your-vibe-coded-website-could-be-a-security-risk-and-how-to-build-with-safety-in-mind/",
       "source": "KRDO",
-      "published": "2026-12-21T18:49:54+00:00",
-      "summary": "By Rachel Brodsky for Intuit TurboTax Any music fan with a smartphone can turn concert clips into a following. But what if that passion could become more than just a hobby? From understanding your audience to setting aside cash for upfront…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/TurboTax-From-the-mosh-pit-to-making-money.jpg",
+      "published": "2026-12-22T18:50:03+00:00",
+      "summary": "By Lauren Mazzo for Wix Headless With new AI tools, it’s easier than ever to launch a functional website with a few simple prompts. It might look and feel the way you want, but is it secure? If you haven’t considered vibe-coding security,…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/Wix-Headless-Why-your-vibe-coded-website.jpg",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
       ],
       "coverage": [],
-      "score": 4.96
+      "score": 4.99
     },
     {
-      "title": "Can supplements really help with perimenopause? Here's what we know",
-      "link": "https://krdo.com/stacker-womens-health/2026/12/21/can-supplements-really-help-with-perimenopause-heres-what-we-know/",
+      "title": "Yellow gold is back: What 6 years of jewelry data says about the warm metal comeback",
+      "link": "https://krdo.com/stacker-shopping/2026/12/22/yellow-gold-is-back-what-6-years-of-jewelry-data-says-about-the-warm-metal-comeback/",
       "source": "KRDO",
-      "published": "2026-12-21T18:49:51+00:00",
-      "summary": "By Emily Laurence Sardinha for Ritual It can lowkey be a relief to know when you’ve entered perimenopause, the transition leading up to menopause. Suddenly, there’s an explanation for why you’re feeling hot when no one else is, or why you…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/Ritual-Can-supplements-really-help.jpg",
+      "published": "2026-12-22T18:50:01+00:00",
+      "summary": "By Dustin Lemick for BriteCo According to the BriteCo Jewelry, Diamond, & Watch Price Index, yellow gold expanded from representing 32% of all jewelry in 2019 to 39% in 2025. Over the same period, white gold decreased in popularity from…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/BriteCo-Yellow-gold-is-back.jpg",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
       ],
       "coverage": [],
-      "score": 4.96
+      "score": 4.99
     },
     {
-      "title": "6 tasks to test a CRM’s visual sales pipeline during your free trial",
-      "link": "https://krdo.com/stacker-technology/2026/12/21/6-tasks-to-test-a-crms-visual-sales-pipeline-during-your-free-trial/",
+      "title": "Behind the scenes: How the holiday season tests your bank’s fraud defenses",
+      "link": "https://krdo.com/stacker-cybersecurity-privacy/2026/12/22/behind-the-scenes-how-the-holiday-season-tests-your-banks-fraud-defenses/",
       "source": "KRDO",
-      "published": "2026-12-21T18:49:49+00:00",
-      "summary": "By Will Gordon for Nutshell A typical CRM free trial lasts about two weeks, which leaves you a fairly small window of time to test the features you intend to use. In fact, 14 days is the most common software trial period, according to…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/Nutshell-6-tasks-to-test-a-CRM-s-visual-sales.jpg",
+      "published": "2026-12-22T18:49:59+00:00",
+      "summary": "By Alejandro Murcia for Sinch On a busy December morning, somewhere between work emails and group chats sits a notification from your bank about a $7 charge at a pizza place. Like many of the morning’s notifications, it gets swiped away…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/Sinch-Behind-the-scenes-How-the-holiday-season-tests-your-banks-fraud-defenses.jpg",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
       ],
       "coverage": [],
-      "score": 4.96
+      "score": 4.99
     },
     {
-      "title": "What to do when you forget your deodorant",
-      "link": "https://krdo.com/stacker-beauty-grooming/2026/12/21/what-to-do-when-you-forget-your-deodorant/",
+      "title": "The holiday guilt tax: 38% of Gen Z buy gifts for people they don’t like",
+      "link": "https://krdo.com/stacker-shopping/2026/12/22/the-holiday-guilt-tax-38-of-gen-z-buy-gifts-for-people-they-dont-like/",
       "source": "KRDO",
-      "published": "2026-12-21T18:49:45+00:00",
-      "summary": "By Rachel Brown for Dove Left home in a rush and realized you forgot to put on deodorant? We’ve all been there. But forgetting deodorant (or antiperspirant) doesn’t mean you need to spend the whole day feeling self-conscious. Follow these…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/Dove-forget-your-deodorant.jpg",
+      "published": "2026-12-22T18:49:56+00:00",
+      "summary": "By Anna Caldwell for Beyond Finance Most of us know the feeling of buying a gift for someone we don’t really like. A coworker in the office gift exchange, an extended family member you only see once a year or the new neighbor you barely…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/Beyond-Finance-The-holiday-guilt-tax.jpg",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
       ],
       "coverage": [],
-      "score": 4.96
+      "score": 4.99
     },
     {
-      "title": "A winter shopping essential: What to know before buying hand sanitizer",
-      "link": "https://krdo.com/stacker-shopping/2026/12/21/a-winter-shopping-essential-what-to-know-before-buying-hand-sanitizer/",
+      "title": "Your HSA and FSA may cover more than you think: The top products people are buying before their FSA funds expire",
+      "link": "https://krdo.com/stacker-health/2026/12/22/your-hsa-and-fsa-may-cover-more-than-you-think-the-top-products-people-are-buying-before-their-fsa-funds-expire/",
       "source": "KRDO",
-      "published": "2026-12-21T18:49:42+00:00",
-      "summary": "By Jackie Dowling for Purell As winter arrives and holiday shopping, parties and travel pick up, hand sanitizers are likely to be close at hand. In the 12 weeks leading up to Feb. 22, 2026, hand sanitizer spray shoppers bought about…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/Purell-A-winter-shopping-essential.jpg",
+      "published": "2026-12-22T18:49:54+00:00",
+      "summary": "By Sinduja Rangarajan for Truemed For most people with a flexible spending account, unused money expires at the end of the year, sometimes after a short grace period. About 40% of FSA holders forfeited unused money in 2024, including…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/Truemed-Your-HSA-and-FSA-may-cover-more-than-you-think.jpg",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
       ],
       "coverage": [],
-      "score": 4.96
+      "score": 4.99
     },
     {
-      "title": "Exploring commercial insurance for errors",
-      "link": "https://krdo.com/stacker-small-business/2026/12/21/exploring-commercial-insurance-for-errors/",
+      "title": "The silent money struggle: Financial FOMO",
+      "link": "https://krdo.com/stacker-personal-finance-investing/2026/12/22/the-silent-money-struggle-financial-fomo/",
       "source": "KRDO",
-      "published": "2026-12-21T18:49:39+00:00",
-      "summary": "By Natalie Dowdle for Thimble Errors and omissions insurance differs from other coverage, like workers’ compensation or general liability, as it helps protect a business or person from claims that may arise from a mistake made in the…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/Thimble-Exploring-commercial-insurance-for-errors.jpg",
+      "published": "2026-12-22T18:49:52+00:00",
+      "summary": "By Erin Voisin, CFP for CFP Board You’d love to attend the bachelorette party in Cabo San Lucas or the 30th birthday trip to Nashville, but can you actually afford it? Sixty-seven percent of Americans have declined social events in the…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/CFP-Board-The-silent-money-struggle.jpg",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
       ],
       "coverage": [],
-      "score": 4.96
+      "score": 4.99
     },
     {
-      "title": "Make bikes cheap and people will ride, this city's bike share program finds",
-      "link": "https://krdo.com/stacker-cities/2026/12/21/make-bikes-cheap-and-people-will-ride-this-citys-bike-share-program-finds/",
+      "title": "How people and AI are reshaping business innovation and decision-making",
+      "link": "https://krdo.com/stacker-small-business/2026/12/22/how-people-and-ai-are-reshaping-business-innovation-and-decision-making/",
       "source": "KRDO",
-      "published": "2026-12-21T18:49:35+00:00",
-      "summary": "By Reagin von Lehe for Next City Dylan Rivera stood at the front of a line on a mild Sunday morning in July, greeting over a thousand bikers waiting to break the Guinness World Record for the largest group e-bike ride in Portland, Oregon.…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/Next-City-Make-bikes-cheap.jpg",
+      "published": "2026-12-22T18:49:49+00:00",
+      "summary": "By Simon Worsfold for Intuit QuickBooks Running a successful business is challenging. Today’s owners have to keep finding ways to improve and innovate, and the pace keeps getting faster. There’s no single playbook for staying ahead. So…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/Intuit-QuickBooks-How-people-and-AI.jpg",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
       ],
       "coverage": [],
-      "score": 4.96
+      "score": 4.99
+    },
+    {
+      "title": "Your security team is probably working this holiday weekend. Here's what's on their list",
+      "link": "https://krdo.com/stacker-business-economy/2026/12/22/your-security-team-is-probably-working-this-holiday-weekend-heres-whats-on-their-list/",
+      "source": "KRDO",
+      "published": "2026-12-22T18:49:47+00:00",
+      "summary": "By Lucia Giles for Vanta The last meeting of the year has been declined, the out-of-office replies are going up, and the team chat has gone quiet. Somewhere, though, someone is still approving access requests. Security doesn’t sleep, and…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/Vanta-Your-security-team.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.99
+    },
+    {
+      "title": "Live in a high-risk area? Here’s how to get insurance",
+      "link": "https://krdo.com/stacker-personal-finance-investing/2026/12/22/live-in-a-high-risk-area-heres-how-to-get-insurance/",
+      "source": "KRDO",
+      "published": "2026-12-22T18:49:44+00:00",
+      "summary": "By Erik J. Martin for TheZebra.com Live in a state with a higher likelihood of storms, wildfires, or natural disasters? You might have noticed it can be more difficult and expensive to get proper homeowners insurance coverage. Even if you…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/The-Zebra-Live-in-a-high-risk-area.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.99
+    },
+    {
+      "title": "What is a lien, and how can you get one removed from your home?",
+      "link": "https://krdo.com/stacker-real-estate/2026/12/22/what-is-a-lien-and-how-can-you-get-one-removed-from-your-home/",
+      "source": "KRDO",
+      "published": "2026-12-22T18:49:42+00:00",
+      "summary": "By Jake Costello for Hometap A lien can stop a home sale or refinance in its tracks. Avvo says a lien against a property prevents the owner from selling it until the debt is paid, and Nolo notes that a recorded mechanics’ lien creates a…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/Hometap-What-is-a-lien.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.99
+    },
+    {
+      "title": "Juma Xipaia on ‘Yanuni’ and the forest her children will inherit",
+      "link": "https://krdo.com/stacker-movies/2026/12/22/juma-xipaia-on-yanuni-and-the-forest-her-children-will-inherit/",
+      "source": "KRDO",
+      "published": "2026-12-22T18:49:40+00:00",
+      "summary": "By Daphne Chouliaraki Milner for Atmos In the new documentary, Brazil’s first secretary of Indigenous Rights took an active role in shaping how her life, community, and fight for the Amazon were represented. When Juma Xipaia first agreed…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/ATmos-Juma-Xipaia.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.99
+    },
+    {
+      "title": "The daily coffee run is changing: Here's what Americans are doing instead",
+      "link": "https://krdo.com/stacker-food-drink/2026/12/22/the-daily-coffee-run-is-changing-heres-what-americans-are-doing-instead/",
+      "source": "KRDO",
+      "published": "2026-12-22T18:49:35+00:00",
+      "summary": "By Jackie Dowling for Flavia The daily coffee run is changing. While a morning coffee remains an essential part of the workday, today’s beverage routines are about more than just getting a caffeine fix. Whether working from a home office,…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/Flavia-The-daily-coffee.png",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.99
+    },
+    {
+      "title": "The biggest web design trends of 2026",
+      "link": "https://krdo.com/stacker-technology/2026/12/22/the-biggest-web-design-trends-of-2026/",
+      "source": "KRDO",
+      "published": "2026-12-22T18:49:32+00:00",
+      "summary": "By Jenna Romano for Wix Studio It’s never been easier to build a website, which has created more room for designers to push their ideas further. But AI can’t set trends, react to a cultural moment or decide a look has worn out its welcome.…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/Wix-Studio-The-biggest-web-design.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.99
+    },
+    {
+      "title": "Study: Tech issues cause accounting problems for more than 50% of small businesses",
+      "link": "https://krdo.com/stacker-small-business/2026/12/22/study-tech-issues-cause-accounting-problems-for-more-than-50-of-small-businesses/",
+      "source": "KRDO",
+      "published": "2026-12-22T18:49:30+00:00",
+      "summary": "By Candace Osterhout for Bluevine Up-to-date cash flow visibility can be a major asset for small business owners. But many founders continue to rely on manual spreadsheet bookkeeping that can leave them vulnerable to errors,…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/Bluevine-Study-Tech-issues.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.99
+    },
+    {
+      "title": "Accelerating AI cyberattacks create demand for retro strategies",
+      "link": "https://krdo.com/stacker-cybersecurity-privacy/2026/12/22/accelerating-ai-cyberattacks-create-demand-for-retro-strategies/",
+      "source": "KRDO",
+      "published": "2026-12-22T18:49:28+00:00",
+      "summary": "By Natalie Dowdle for Thimble As AI ramps up and becomes more enmeshed in daily lives, so too have cyberattacks. Reuters surveyed 16 cyber incident response, tech and insurance firms that reported dramatic increases in breaches in October.…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/Thimble-Accelerating-AI-cyberattacks.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.99
+    },
+    {
+      "title": "Survey: 43% of Americans say cost of living is affecting their year-end giving. 40% of Gen Z plan to give more anyway",
+      "link": "https://krdo.com/stacker-personal-finance-investing/2026/12/22/survey-43-of-americans-say-cost-of-living-is-affecting-their-year-end-giving-40-of-gen-z-plan-to-give-more-anyway/",
+      "source": "KRDO",
+      "published": "2026-12-22T18:49:25+00:00",
+      "summary": "By Sheeka Sanahori for Direct Relief For some, a year-end donation is a way to spread holiday cheer. For others, it’s an opportunity to support a cause that matters to them. For many Gen Z adults, giving more has meant spending less on…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/Direct-Relief-cost-of-living.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.99
+    },
+    {
+      "title": "Navigating holidays with the in-laws: The secret is a room down the road, survey shows",
+      "link": "https://krdo.com/stacker-parenting-family/2026/12/22/navigating-holidays-with-the-in-laws-the-secret-is-a-room-down-the-road-survey-shows/",
+      "source": "KRDO",
+      "published": "2026-12-22T18:49:23+00:00",
+      "summary": "By Yvonne Bonanati for KAYAK Spending Christmas at the in-laws might mean a pull-out couch, a guest room with a mystery smell or a broken bathroom lock. It’s not uncommon for people to arrive back home in need of a vacation from the…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/KAYAK-Navigating-holidays-with-the-in-laws.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.99
     }
   ]
 }
