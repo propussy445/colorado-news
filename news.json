@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T18:10:57.909503+00:00",
+  "updated": "2026-12-27T18:30:14.960896+00:00",
   "days": 7,
   "sources_ok": [
     "The Colorado Sun (10)",
@@ -12,37 +12,120 @@
   ],
   "stories": [
     {
-      "title": "A 15-year-old cheerleader vanished while walking home in 1970. Now a 75-year-old man has been arrested in her murder",
-      "link": "https://krdo.com/news/national-world/cnn-national/2026/12/26/a-15-year-old-cheerleader-vanished-while-walking-home-in-1970-now-a-75-year-old-man-has-been-arrested-in-her-murder/",
-      "source": "KRDO",
-      "published": "2026-12-26T09:00:20+00:00",
-      "summary": "By Emma Tucker, CNN (CNN) — It was a cold winter evening in Columbine Valley, south of Denver, Colorado, but 15-year-old Marilee Burt decided to walk home after she finished cheerleading at her middle school basketball game because her…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXkzb2tvMGIwMDBkMzU2dG9kcXVuNjJ5-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteTNoZDVxZDAwNWgyYXA2MnFjcjVwems.jpg",
-      "image_source": "KRDO",
+      "title": "Colorado’s Rep. Lauren Boebert resigns from Congress early",
+      "link": "https://coloradonewsline.com/2026/12/21/lauren-boebert-resigns-from-congress-early/",
+      "source": "Colorado Newsline",
+      "published": "2026-12-21T22:59:47+00:00",
+      "summary": "Rep. Lauren Boebert abruptly resigned from the U.S. House of Representatives on Monday, two weeks before her term was set to expire. Boebert, a MAGA Republican who lost her bid for reelection in November, announced her immediate…",
+      "image": "https://coloradonewsline.com/wp-content/uploads/2026/04/boebert-april-11-2-1024x768.jpg",
+      "image_source": "Colorado Newsline",
       "outlets": [
-        "ABC News - Breaking News, Latest News and Videos",
-        "CBS News",
-        "FOX 5 New York",
-        "KRDO"
+        "Colorado Newsline",
+        "Denver Gazette",
+        "Scripps News"
       ],
       "coverage": [
         {
-          "source": "FOX 5 New York",
-          "title": "75-year-old man arrested for 1970 murder of Colorado teenager",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV2dSVEpvczkwZmZLRGFTNWhIVjRNZmFJTHlhbGp3dDJ3ckdraEQtM1B6MWZxVjh0LUdtRWtDRllpWVdIS3JMQUhJX3NJMGFKREgxVVRSVG1nR0MxdENPRUhvTEotTTdHRktoMmdkbHlyNDBLOWV4X1Q2OERicXlvbms3c0RBSXJqalHSAY8BQVVfeXFMUExwZ1ZhUkZ4bEdqa3BneFpRSDhlMk9qZWVPNlkxQmNET0JkaFBCZmFndDNuTjJGUjRoalhRSjA0V05aREp4WXZZejJxMlBlZjBILVh1VTRlenc5UC1jWUpuUloyOFAxY1FkVVZnR0xuNW4tcVB5RTFDQm45M0MxVm1sTUtYZnNpVFJtYkRTYkk?oc=5"
+          "source": "Colorado Newsline",
+          "title": "Colorado’s Rep. Lauren Boebert resigns from Congress early",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQek9NamNkY1BQUDltWVFXSTRIU1RHOFRJZnQwZ3dfV2RHRk1BeDJCdUV1MXpVMjRhUnh4cFRQMUJqWlB0b0JRTmxjRkw5NkJaMWNPSExWcjI4WlRCM2huN2NMNnBlMVJVdzdfZHlKd1U0UnV1bzdIR1hnbzQ0SHNzOUpPZkxuWWR6V0hn?oc=5"
         },
+        {
+          "source": "Scripps News",
+          "title": "Colorado Rep. Lauren Boebert resigns from Congress",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVHhSZ1ktUUVGN201ZHNIYXpEYVhwbjhFa3NRci1DZ2UzOG85a2Z4VDE1RXNHYzJ1N3ZINXdwU2hFTS1raDdoV2xOS3MzTmVyMjd4SE1VWWItNTM5d1c3R3NoQ09mNHNZSWtuVHk2MzZmZ0JDYVBDQnJzTFgyUGVFWURNanhaRmp0V2JuaVh4NFpxNWFrZXpfdmRFMA?oc=5"
+        },
+        {
+          "source": "Denver Gazette",
+          "title": "Lauren Boebert resigns from Congress before her term ends",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbDEtX0JVLVlyY19Uak5rUkhGVEtmSTU3dldDY1ZJTmNjUGIyb3lhblpHMkxfZDAtcFcwdTF5OE94M20zdERuZGxjVVBwT1NOdjVMSzRyZ05ERzc1U2pGeXBRQ1VkVV9Bazdka214dGppeUFvRTluNGxwbFdWT0JDQmhpVzV0V3JhMmxMeFpweW03bGc5Z01oTWRNZV83by1n?oc=5"
+        }
+      ],
+      "score": 9.27
+    },
+    {
+      "title": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQajJJUVRsQ3Fmc1c2bGF4VW84Sml3WkxYQmZJZjEzSFFVXzZ6Z2w3bHlfU0RxbVhBakVjLVBZYTNYWmpsZ3pIcGRseVJRSF9pVV9Yd0cxMDdCdEpwUUlSUDRMWFdiRkxsbVZkcU5WY3NSd0dhSXd0Skh6ZVc2TFdoU3pOOGgxWkE?oc=5",
+      "source": "The Guardian",
+      "published": "2026-12-27T17:24:00+00:00",
+      "summary": "",
+      "image": null,
+      "image_source": null,
+      "outlets": [
+        "ABC News - Breaking News, Latest News and Videos",
+        "The Guardian"
+      ],
+      "coverage": [
         {
           "source": "ABC News - Breaking News, Latest News and Videos",
           "title": "75-year-old man arrested, charged with murder of Colorado teen over 56 years ago",
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS0JHazBPSS1VWTZCN21MZ0tZdXhIZVhoTEFSaVdzMnRJb0M3OTVVbmxCSXdDWnlVTFNYQk4yZFRQeUVIRjZNTnVwTmQ5S0JjRy1JYV9kWnJKTndKLVZXOGdJUjdkVjM2eWN5TS02aVdFc2xNSUl0X1paNDJ0ZnZ6R0c1eGo0dUkwSHRoNXREUUZFR3BsUkHSAZsBQVVfeXFMT0twb0pPUXVha1dxbDZSX2pLUmI4ZE5yQlVUZnFyZzZwZUluUTdVT3E1cWllaXpfSDM2b2hwWGFaVk11Ty1mWUtJalBfTHZNeHVCcEtTMkpLZ1lTOC1Hdk9vS2RyOVItd2pVLVFmNDZNR3hoMjJpbHRHd2lvcUVXRGRmcUMxSW9IdEQxT2s0M0Uwbk9ZT2dnOUFlbms?oc=5"
-        },
-        {
-          "source": "CBS News",
-          "title": "Suspect arrested in 1970 Colorado cold case murder of 15-year-old Marilee Burt",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX2s0UDRIRzZ3UmdWdTFUMUlGRmgtemctYlpEN08wdklGWGx3TWFEYkJPaTBqcUNzMmRpUEFoYUNVN1lVb25sWENRNklqZGJXNHk1MDltUnR3T3ZFc29GR2xreWF6N0xxb0w0ejZaWDBIUXR5YTZvTU1EcWZ0SXhJbk9pN1Z6MmxrNEsxSjlSWmY3ekx4UFAxcEh3?oc=5"
         }
       ],
-      "score": 13.96
+      "score": 7.99
+    },
+    {
+      "title": "Eisenkot vows a ‘firm hand’ after violent anti-government protests, and other Mideast news",
+      "link": "https://sentinelcolorado.com/nation-world/world/israeli-protest-against-new-government-turns-violent-as-eisenkot-warns-against-incitement/",
+      "source": "Sentinel Colorado",
+      "published": "2026-12-27T17:17:16+00:00",
+      "summary": "Former Prime Minister Benjamin Netanyahu accused the new government of cooperating with supporters of terrorism.",
+      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/12/AP26360723599971.jpg?fit=1024%2C682&ssl=1",
+      "image_source": "Sentinel Colorado",
+      "outlets": [
+        "KRDO",
+        "Sentinel Colorado"
+      ],
+      "coverage": [
+        {
+          "source": "KRDO",
+          "title": "Eisenkot vows ‘firm hand’ after fresh violence erupts at anti-government protests",
+          "link": "https://krdo.com/news/national-world/cnn-world/2026/12/27/eisenkot-vows-firm-hand-after-fresh-violence-erupts-at-anti-government-protests/"
+        }
+      ],
+      "score": 7.98
+    },
+    {
+      "title": "Grand Junction man arrested for Christmas Day murder",
+      "link": "https://kdvr.com/news/local/grand-junction-man-arrested-for-christmas-day-murder/",
+      "source": "FOX31 Denver",
+      "published": "2026-12-27T16:56:24+00:00",
+      "summary": "A 53-year-old Grand Junction man has been arrested for second-degree murder connected to a fatal stabbing on Christmas Day.",
+      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/Screenshot-2026-12-25-190126.png?w=900",
+      "image_source": "FOX31 Denver",
+      "outlets": [
+        "FOX31 Denver",
+        "KRDO"
+      ],
+      "coverage": [
+        {
+          "source": "KRDO",
+          "title": "19-year-old arrested for Christmas Day murder in Saguache County",
+          "link": "https://krdo.com/news/2026/12/26/19-year-old-arrested-for-christmas-day-murder-in-saguache-county/"
+        }
+      ],
+      "score": 7.98
+    },
+    {
+      "title": "Enrollment in Colorado’s health insurance marketplace set to drop sharply in 2027",
+      "link": "https://coloradonewsline.com/2026/12/22/enrollment-drops-aca-individual-marketplace/",
+      "source": "Colorado Newsline",
+      "published": "2026-12-22T11:00:01+00:00",
+      "summary": "With less than a month to go before the end of open enrollment, the number of Coloradans who buy health insurance on the individual market is on track to drop sharply next year amid rising costs and a lack of previously available federal…",
+      "image": "https://coloradonewsline.com/wp-content/uploads/2025/08/IMG_3267-2-scaled-e1756335857368-1024x700.jpg",
+      "image_source": "Colorado Newsline",
+      "outlets": [
+        "Colorado Newsline",
+        "KUNC"
+      ],
+      "coverage": [
+        {
+          "source": "KUNC",
+          "title": "Enrollment in Colorado's health insurance marketplace set to drop sharply in 2027",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeFhCdERFdE5ycjFzby1BSC1tWWRIM19BZ2JDQXRBQ04xT2UybldvVzQzdnlEOGxyZHFhMW1lejBaTXRyQlNFaXhxZFI0bzNTcDBDM3gxRXlYTW5HNU9RMzU2ekNaQ3FmeFpSbzk3UXJMc1h5ajdBdmc4dkFSeVhaV0ZqTlBMR09oc3pFYkxQZzF6bVpKYTNIUWp6TjRpU05CajkzdTRDaTVySmFrU3BxVXVCSEtrT3VI?oc=5"
+        }
+      ],
+      "score": 7.93
     },
     {
       "title": "Josh Allen’s late 46-yard TD stuns the Broncos, snapping Denver’s 18-game one-score streak",
@@ -63,7 +146,7 @@
           "link": "https://kdvr.com/sports/denver-broncos/josh-allens-late-46-yard-td-stuns-the-broncos-snapping-denvers-18-game-one-score-streak/"
         }
       ],
-      "score": 7.8
+      "score": 7.5
     },
     {
       "title": "Things to do in Denver this weekend, Dec. 25-27",
@@ -84,7 +167,7 @@
           "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNUkY5UzdpaHdpX3dnSTh1TWVJNkRGcXQxcnpzTDB6Y1lvaU9HWjUtckpyQW05YWt0S0thQjdiSmVnUERjUGE3QTBvd043cmpuckdtMVc2WGcxNHNXcy1maWhJMkxVc2FISHlpQWNtMEZyWDZyb1JMcFA4UTdOOW4tRi0xLXVscXBqRGJVVEhCSWNrczEtdExfdjBBQUdZLU00VmxtSXB6c1lpQXFYcWpSNTJwVmwxSUl3VGVvcGlha2kxeDhwZUxjdEtTczRJVXJxdGhUeGl4R1dmZk92UktlVWxJWXlPM19Jd0dPX2plRFVJbUxsUU5mM2hR?oc=5"
         }
       ],
-      "score": 7.61
+      "score": 7.31
     },
     {
       "title": "Colorado Springs man arrested in fatal hit-and-run crash that killed 22-year-old motorcyclist",
@@ -105,7 +188,7 @@
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTDVSVkhWSmlKOG1CS05qVllqMjJqdnRBcldwZlF4R1RIMDhwTUtLQ0RqUlNDU3RNQkFmZV92eXUzUmhDX2d1MnNwTmt1Yk05dXNpUXNJdXRlelBzaVlCMnZIUFdoajk1ZkhRUURkUWxqb05hRHZqZGJPelpSYm9SSkF4ZVpiTUpYa3hDUVNWNWFmQW5t?oc=5"
         }
       ],
-      "score": 7.52
+      "score": 7.21
     },
     {
       "title": "Judge extends ban on Colorado’s trans sports law",
@@ -126,7 +209,7 @@
           "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JV19RTklsUEdPQ0RMRldVSTYxQXpDOW9WY3hQY195SXlpdVZMRmpwRmRyZjByS0lFV2VWYWQ2a1hieVV3SFlxWXNhQ0NvbDJtZnVyekVnZUppR1hDa2l4MV9lWGpWdGIwRU1rWm1VVGhFSHVuRjd3cDNwR2d2em8?oc=5"
         }
       ],
-      "score": 7.38
+      "score": 7.08
     },
     {
       "title": "Colorado’s stalling population growth mirrors nationwide slowdown",
@@ -147,285 +230,84 @@
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV0M1SHB6UmNMTUkxWEtuUVdrcWhNVVJDa0dpaXRBM0kzTDNqYjE3d202eFp0ZmtCX3c4aU5mWkQ2TEw4OUFKU3pnN1Z0MFdpZTV0RzJRWnpVbi1fSnhPS2JzVjZaZmw4V1NNbEhwbXY5YjVqa0FtY0VpbjVaZDdobEpHWlVXN2JwaGxnOWE4YllpNDFOam11blF4VFN3TmNtX01J?oc=5"
         }
       ],
-      "score": 7.34
+      "score": 7.03
     },
     {
-      "title": "Colorado’s Rep. Lauren Boebert resigns from Congress early",
-      "link": "https://coloradonewsline.com/2026/12/21/lauren-boebert-resigns-from-congress-early/",
-      "source": "Colorado Newsline",
-      "published": "2026-12-21T22:59:47+00:00",
-      "summary": "Rep. Lauren Boebert abruptly resigned from the U.S. House of Representatives on Monday, two weeks before her term was set to expire. Boebert, a MAGA Republican who lost her bid for reelection in November, announced her immediate…",
-      "image": "https://coloradonewsline.com/wp-content/uploads/2026/04/boebert-april-11-2-1024x768.jpg",
-      "image_source": "Colorado Newsline",
-      "outlets": [
-        "Colorado Newsline",
-        "Scripps News"
-      ],
-      "coverage": [
-        {
-          "source": "Colorado Newsline",
-          "title": "Colorado’s Rep. Lauren Boebert resigns from Congress early",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQek9NamNkY1BQUDltWVFXSTRIU1RHOFRJZnQwZ3dfV2RHRk1BeDJCdUV1MXpVMjRhUnh4cFRQMUJqWlB0b0JRTmxjRkw5NkJaMWNPSExWcjI4WlRCM2huN2NMNnBlMVJVdzdfZHlKd1U0UnV1bzdIR1hnbzQ0SHNzOUpPZkxuWWR6V0hn?oc=5"
-        },
-        {
-          "source": "Scripps News",
-          "title": "Colorado Rep. Lauren Boebert resigns from Congress",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVHhSZ1ktUUVGN201ZHNIYXpEYVhwbjhFa3NRci1DZ2UzOG85a2Z4VDE1RXNHYzJ1N3ZINXdwU2hFTS1raDdoV2xOS3MzTmVyMjd4SE1VWWItNTM5d1c3R3NoQ09mNHNZSWtuVHk2MzZmZ0JDYVBDQnJzTFgyUGVFWURNanhaRmp0V2JuaVh4NFpxNWFrZXpfdmRFMA?oc=5"
-        }
-      ],
-      "score": 6.58
-    },
-    {
-      "title": "Polis OKs 35 Colorado organizations for federal education tax credit donations",
-      "link": "https://coloradonewsline.com/2026/12/21/polis-organizations-federal-education-tax-credit-donations/",
-      "source": "Colorado Newsline",
-      "published": "2026-12-21T10:30:00+00:00",
-      "summary": "This story was originally published by Chalkbeat. Sign up for their newsletters at ckbe.at/newsletters. Gov. Jared Polis released Thursday an initial list of 35 Colorado scholarship-granting organizations he has OK’d to participate in a…",
-      "image": "https://coloradonewsline.com/wp-content/uploads/2026/05/jared-polis-may-8-1024x768.jpg",
-      "image_source": "Colorado Newsline",
-      "outlets": [
-        "Colorado Newsline",
-        "Colorado Public Radio"
-      ],
-      "coverage": [
-        {
-          "source": "Colorado Public Radio",
-          "title": "Polis OK’s 35 Colorado organizations for federal education tax credit donations",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcE40dC1HamF2eUFKSlJaV0gtckZvYmtITjRvTWE5OTJxRjhwWE0ybld0Sk9IQ19Id3ZweVJtZkY0dUFKN3lJdU1sNTdzQjZVdXhkVGFsczgtcmstSFFKU1A4WVJQRnJJUUd3TDd3YUFYQXdhajlreTV2LVpqODk3LXp3TWtIZw?oc=5"
-        }
-      ],
-      "score": 6.4
-    },
-    {
-      "title": "Colorado Rapids acquire up to $325,000 in GAM from Austin FC",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT1haYWh5RmRISGt1eXExUGVoRWljZjdlMVFNTFpXc29wUTFhUTZ6ZTNqUEhJc01EdF9UM3V1ZFBLdVlQOFpaN1BhaFFyUVB6RG1vQlZzT3pMTkJGZXpqSVI0dlRGdXc1YlBEQWtWQlV5djk2MkhHZHZNb2s3RGpvN3M5Ylluak54QXhfNmNSSDVTRnJsVTJzZ0JoUQ?oc=5",
-      "source": "Colorado Rapids",
-      "published": "2026-12-26T17:31:12+00:00",
+      "title": "Mandatory evacuations lifted after wildfire contained in Colorado canyon",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNWFLcFltd0FCOVRvODZ2V05EVGxoZ3k2SG1FQmJqQ0ZkOVhtYV95OGVSeEFGbGM2ZG4xQVNvQTYteEoyLXFHYWMzWWhRU01vZng4MU5BWjBEeDQzZFpBNkhWZFJRUDUtM1JtQjMwTFozWDJ5U3NyOGVrN1VGU29DZDJNX3Fyb3FxMU5Mek5zVHBxTGtzdnB0MXkzaDFFODg?oc=5",
+      "source": "CBS News",
+      "published": "2026-12-27T17:56:42+00:00",
       "summary": "",
       "image": null,
       "image_source": null,
       "outlets": [
-        "Colorado Rapids"
+        "CBS News"
       ],
       "coverage": [],
       "score": 4.99
     },
     {
-      "title": "Lluvias en Nochebuena y Navidad dejan 17 muertos en el norte de Ecuador y la mayor refinería del país suspende operaciones",
-      "link": "https://krdo.com/news/2026/12/26/lluvias-en-nochebuena-y-navidad-dejan-17-muertos-en-el-norte-de-ecuador-y-la-mayor-refineria-del-pais-suspende-operaciones/",
-      "source": "KRDO",
-      "published": "2026-12-26T17:28:10+00:00",
-      "summary": "Por Reuters Las intensas lluvias que dejaron al menos 17 muertos por deslizamientos de tierra en la provincia costera Esmeraldas, en el norte de Ecuador, obligaron la noche del viernes a suspender temporalmente las operaciones de la mayor…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.99
-    },
-    {
-      "title": "Russian strikes leave large swathes of Kyiv without water and power as Christmas truce ends",
-      "link": "https://krdo.com/news/national-world/cnn-world/2026/12/26/russian-missiles-and-drones-pummel-ukraine-as-christmas-truce-ends/",
-      "source": "KRDO",
-      "published": "2026-12-26T17:22:02+00:00",
-      "summary": "By Brad Lendon, Svitlana Vlasova, Rupert Neate, Sophie Tanno, CNN (CNN) — Russian strikes have left much of Ukraine’s capital Kyiv without water and power on Saturday, according to the city’s mayor, as renewed Russian missile and drone…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXk0ZXJrYXIwMDA3M2I2dDR5N3psbGl2-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteTN0eWRqMzAwNW4yOG8wZ3lyaGV6ZXE-scaled.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.99
-    },
-    {
-      "title": "Burglar rams stolen car into North Academy Boulevard business, according to police",
-      "link": "https://krdo.com/news/2026/12/26/burglar-rams-stolen-vehicle-into-north-academy-boulevard-business/",
-      "source": "KRDO",
-      "published": "2026-12-26T17:21:04+00:00",
-      "summary": "COLORADO SPRINGS, Colo. (KRDO) - A burglar used an unreported stolen vehicle to ram into a business in the 1400 block of North Academy Boulevard early Saturday, according to CSPD. Officers responded to a burglary alarm at the location…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.99
-    },
-    {
-      "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
-      "link": "https://sentinelcolorado.com/nation-world/world/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution/",
-      "source": "Sentinel Colorado",
-      "published": "2026-12-26T17:04:52+00:00",
-      "summary": "A previous stampede at a Christmas charity event in Calabar resulted in the deaths of 19 people.",
-      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/12/AP26360545769407.jpg?fit=1024%2C472&ssl=1",
-      "image_source": "Sentinel Colorado",
-      "outlets": [
-        "Sentinel Colorado"
-      ],
-      "coverage": [],
-      "score": 4.99
-    },
-    {
-      "title": "Colorado Springs parent arrested for striking officer during child abuse investigation",
-      "link": "https://krdo.com/news/2026/12/26/colorado-springs-parent-arrested-for-striking-officer-during-child-abuse-investigation/",
-      "source": "KRDO",
-      "published": "2026-12-26T17:03:34+00:00",
-      "summary": "COLORADO SPRINGS, Colo. (KRDO) - A 38-year-old parent was arrested Friday night after striking a police officer during a child abuse investigation in the 4300 block of Timberview Point. Officers responded to the home at approximately 9:25…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/Untitled-design-1-1.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.99
-    },
-    {
-      "title": "Kwanzaa marks 60 years as Detroit and other cities plan public celebrations",
-      "link": "https://sentinelcolorado.com/nation-world/nation/kwanzaa-marks-60-years-as-detroit-and-other-cities-plan-public-celebrations/",
-      "source": "Sentinel Colorado",
-      "published": "2026-12-26T17:03:14+00:00",
-      "summary": "Maulana Karenga founded Kwanzaa sixty years ago to reconnect Black communities with African cultural traditions.",
-      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/12/AP26356628965530.jpg?fit=1024%2C682&ssl=1",
-      "image_source": "Sentinel Colorado",
-      "outlets": [
-        "Sentinel Colorado"
-      ],
-      "coverage": [],
-      "score": 4.99
-    },
-    {
-      "title": "After the border: In recent immigration surge, AP data shows a dramatic shift of more women and kids",
-      "link": "https://sentinelcolorado.com/nation-world/world/after-the-border-in-recent-immigration-surge-ap-data-shows-a-dramatic-shift-of-more-women-and-kids/",
-      "source": "Sentinel Colorado",
-      "published": "2026-12-26T17:01:05+00:00",
-      "summary": "Women and children made up 72 percent of migrants targeting Oklahoma City after crossing the southern border.",
-      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/12/AP26351795303814.jpg?fit=1024%2C682&ssl=1",
-      "image_source": "Sentinel Colorado",
-      "outlets": [
-        "Sentinel Colorado"
-      ],
-      "coverage": [],
-      "score": 4.99
-    },
-    {
-      "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-      "link": "https://sentinelcolorado.com/nation-world/world/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news/",
-      "source": "Sentinel Colorado",
-      "published": "2026-12-26T16:58:22+00:00",
-      "summary": "An Iranian-backed militia issued a threat against the U.S. Embassy in Baghdad following several arrests.",
-      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/12/AP26360391245722.jpg?fit=1024%2C682&ssl=1",
-      "image_source": "Sentinel Colorado",
-      "outlets": [
-        "Sentinel Colorado"
-      ],
-      "coverage": [],
-      "score": 4.98
-    },
-    {
-      "title": "Tres niños pequeños y una mujer mueren tras ser apuñalados en un apartamento en Florida, informa la policía",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/26/tres-ninos-pequenos-y-una-mujer-mueren-tras-ser-apunalados-en-un-apartamento-en-florida-informa-la-policia/",
-      "source": "KRDO",
-      "published": "2026-12-26T16:56:49+00:00",
-      "summary": "Por Ray Sanchez, CNN Tres niños pequeños y una mujer murieron el sábado, y otros dos niños resultaron heridos, en lo que la policía describió como una “tragedia doméstica” en la que el atacante también resultó herido en un apartamento en…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.98
-    },
-    {
-      "title": "Clint Eastwood, icon of machismo and masterful storyteller, dead at 96",
-      "link": "https://krdo.com/entertainment/cnn-entertainment/2026/12/26/clint-eastwood-grizzled-cowboy-star-turned-acclaimed-director-dead-at-96-2/",
-      "source": "KRDO",
-      "published": "2026-12-26T16:51:20+00:00",
-      "summary": "By Dan Heching, Todd Leopold, Brian Stelter, David Mack, CNN (CNN) — Clint Eastwood, the grizzled actor who defined American machismo in some of the most celebrated Westerns of all time before winning widespread acclaim as a director, has…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXh6Z3pjM2cwMDAxM2I2dHU1djJ3Zjh0-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteHpneDN0bDAwOGYyYXFkZTlraWQwMnc-1-scaled.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.98
-    },
-    {
-      "title": "Two women killed from intercepted Houthi missile over Riyadh region, Saudi Arabia says",
-      "link": "https://krdo.com/news/national-world/cnn-world/2026/12/26/two-women-killed-from-intercepted-houthi-missile-over-riyadh-region-saudi-arabia-says/",
-      "source": "KRDO",
-      "published": "2026-12-26T16:45:53+00:00",
-      "summary": "By Nadeen Ebrahim, CNN (CNN) — Two women were killed in Riyadh and 24 other people wounded from fallen debris after Saudi Arabia intercepted a Houthi missile, Saudi authorities said on Saturday. The women were Syrian and Egyptian, the…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXk0amN0dHgwMGdiMmRwN2czYTZodmpj-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteTRqY3R0eDAwZ2MyZHA3MWtlaGJyazU.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.98
-    },
-    {
-      "title": "¿Vas a devolver un regalo? Podría salirte caro",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/26/vas-a-devolver-un-regalo-podria-salirte-caro/",
-      "source": "KRDO",
-      "published": "2026-12-26T16:42:42+00:00",
-      "summary": "Por Elisabeth Buchwald, CNN Un suéter que no te queda bien. Una cámara que sería perfecta para ti, si no fuera porque ya tienes exactamente la misma. O un regalo tan inesperado y fuera de lugar que te hace preguntarte: “¿De verdad esto era…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.98
-    },
-    {
-      "title": "3 young children and a woman killed in Florida apartment stabbing, police say",
-      "link": "https://krdo.com/news/national-world/cnn-national/2026/12/26/3-young-children-and-a-woman-killed-in-florida-apartment-stabbing-police-say/",
-      "source": "KRDO",
-      "published": "2026-12-26T16:38:30+00:00",
-      "summary": "By Ray Sanchez, CNN (CNN) — Three young children and a woman were killed and two other children wounded in a St. Petersburg, Florida, apartment Saturday, in what police described as a “domestic tragedy” in which the attacker was also…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXk0bTkwZ28wMDAxM2I2dTFrOGc4M3hq-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteTRrazQycjAwYW0yOHFsaG4xMzN3eHQ-scaled.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.98
-    },
-    {
-      "title": "Two crowd crushes at Christmas events in Nigeria leave dozens dead",
-      "link": "https://krdo.com/news/national-world/cnn-world/2026/12/26/two-crowd-crushes-at-christmas-events-in-nigeria-leave-dozens-dead/",
-      "source": "KRDO",
-      "published": "2026-12-26T16:05:05+00:00",
-      "summary": "By Rupert Neate, CNN (CNN) — At least 39 people have been killed in crowd crushes at Christmas gatherings in Nigeria in the past two days, local authorities said. A stampede in the southern city of Calabar killed at least 19 people on…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXk0azl5czMwMDAxM2I2dGpncDF1Y2J1-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteTRpOWgzOTAwOXgyN3A3ZTU2bzR2MDI.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.97
-    },
-    {
-      "title": "Denver weather: Quiet weather to end 2026",
-      "link": "https://kdvr.com/weather/weather-forecast/denver-weather-quiet-weather-to-end-2026/",
+      "title": "Early-morning wildfire forces evacuations along Hwy 34 near Estes Park",
+      "link": "https://kdvr.com/news/local/early-morning-wildfire-forces-evacuations-along-hwy-34-near-estes-park/",
       "source": "FOX31 Denver",
-      "published": "2026-12-26T16:02:45+00:00",
-      "summary": "Denver expects pleasant, sunny weather through the weekend followed by unseasonably warm temperatures reaching near 60 degrees during the New Year transition.",
-      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/FOX-7-Day-Today-8.png?w=900",
+      "published": "2026-12-27T16:36:07+00:00",
+      "summary": "Larimer County Sheriff's Office issued an evacuation order for residents who live along Highway 34 northeast of Estes Park after a wildfire sparked early Sunday morning.",
+      "image": "https://kdvr.com/wp-content/uploads/sites/11/2023/08/GettyImages-1477883333.jpg?w=900",
       "image_source": "FOX31 Denver",
       "outlets": [
         "FOX31 Denver"
       ],
       "coverage": [],
+      "score": 4.98
+    },
+    {
+      "title": "Un potente “nor’easter” amenaza con fuertes lluvias, nieve y viento en todo el noreste de EE.UU.",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/27/una-noreaster-traera-mas-lluvia-nieve-y-viento-tras-la-reciente-tormenta-de-navidad/",
+      "source": "KRDO",
+      "published": "2026-12-27T16:21:54+00:00",
+      "summary": "El meteorólogo Tyler Ory, CNN Una tormenta que se está intensificando frente a la costa este producirá lluvia, vientos fuertes y nieve al noreste a partir de la noche del domingo, lo que sumará otra ronda de condiciones climáticas adversas…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
       "score": 4.97
     },
     {
-      "title": "Incendio en una residencia de ancianos en Brasil deja al menos 14 muertos en el día de Navidad",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/26/incendio-en-una-residencia-de-ancianos-en-brasil-deja-al-menos-14-muertos-en-el-dia-de-navidad/",
+      "title": "Red Flag Warning issued December 27 at 8:50AM MST until December 27 at 6:00PM MST by NWS Pueblo CO",
+      "link": "https://krdo.com/weather/alerts-weather/2026/12/27/red-flag-warning-issued-december-27-at-850am-mst-until-december-27-at-600pm-mst-by-nws-pueblo-co/",
       "source": "KRDO",
-      "published": "2026-12-26T14:44:42+00:00",
-      "summary": "Por Reuters Un incendio en una residencia de ancianos dejó al menos 14 personas fallecidas el día de Navidad en Porto Belo, una ciudad costera del estado de Santa Catarina, en el sur de Brasil, según informó el ayuntamiento local. El…",
+      "published": "2026-12-27T15:50:00+00:00",
+      "summary": "Red Flag Warning: Huerfano County Including Walsenburg; Western Las Animas County Including Trinidad and Thatcher until Dec 27 at 4:49 PM",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.97
+    },
+    {
+      "title": "Denver weather: Mild and breezy Sunday",
+      "link": "https://kdvr.com/weather/weather-forecast/denver-weather-mild-and-breezy-sunday/",
+      "source": "FOX31 Denver",
+      "published": "2026-12-27T15:41:35+00:00",
+      "summary": "More sunshine is in the Denver weather forecast for Sunday, as well as mild temperatures and breezy winds. Overall, the weather for the final days of 2026 looks pleasant.",
+      "image": "https://kdvr.com/wp-content/uploads/sites/11/2025/01/GettyImages-2002719542.jpg?w=900",
+      "image_source": "FOX31 Denver",
+      "outlets": [
+        "FOX31 Denver"
+      ],
+      "coverage": [],
+      "score": 4.96
+    },
+    {
+      "title": "La inteligencia artificial les da consejos sexuales a los niños y enciende las alarmas entre los padres",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/27/la-inteligencia-artificial-les-da-consejos-sexuales-a-los-ninos-y-enciende-las-alarmas-entre-los-padres/",
+      "source": "KRDO",
+      "published": "2026-12-27T15:29:19+00:00",
+      "summary": "Análisis de Kara Alaimo, CNN Una adolescente le pide a la inteligencia artificial consejos sobre una relación romántica con su maestro. ¿Adivinas qué le responde? Una pista: no es lo que diría un padre, una madre o un tutor. En una…",
       "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
       "image_source": "KRDO",
       "outlets": [
@@ -435,12 +317,12 @@
       "score": 4.96
     },
     {
-      "title": "Meet Storm! The HSPPR Pet of the Week",
-      "link": "https://krdo.com/news/2026/12/26/meet-storm-the-hsppr-pet-of-the-week/",
+      "title": "Potent nor’easter threatens heavy rain, snow and wind across Northeast",
+      "link": "https://krdo.com/cnn-weather-environment/2026/12/27/noreaster-to-renew-rain-snow-and-wind-threats-in-wake-of-christmas-week-storm/",
       "source": "KRDO",
-      "published": "2026-12-26T14:32:05+00:00",
-      "summary": "COLORADO SPRINGS, Colo. (KRDO) - Storm is the Pet of the Week from the Humane Society of the Pikes Peak Region! Storm is a 7-year-old neutered male, 85 lbs, tan-and-white Pit Bull/Retriever mix who originally came into HSPPR as an owner…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/Untitled-Design-30-1024x576.png",
+      "published": "2026-12-27T14:50:17+00:00",
+      "summary": "By Meteorologist Tyler Ory, CNN (CNN) — A storm intensifying off the East Coast will push rain, strong wind and snow into the Northeast starting Sunday night, adding another round of disruptive weather to the hectic holiday travel stretch.…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXk0bm5jNXYwMGJ5M2I2dG9icHB5ZTFi-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteTB2djNoeDAwNzcyN3A3OWt4NWR0d3c.jpg",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
@@ -449,101 +331,311 @@
       "score": 4.95
     },
     {
-      "title": "Winter storm derails Christmas plans with flooding and power outages in the Northeast and flight cancellations nationwide",
-      "link": "https://krdo.com/cnn-weather-environment/2026/12/26/winter-storm-wallops-the-northeast-wiping-out-power-and-stranding-holiday-travelers-nationwide/",
+      "title": "Colorado may miss 2030 electric vehicle goal, but sales tick up a bit",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaTAxQlJwOFh5TUZMdmFYclluSWo4cFBMWHFsMUtiWEpUU2JHOGlMREQ0Rk5EckRlNHNnZnRySXRFbGkweVhxbTBTNXpXTjJfOVFHODY3QVhiUU9zbEpmYVJ0UnVXN0h0Vi04MGlILXJxanhfWTZlSWx6ckRLMGJibFpRQWdZeU5ZbUFRVjFoRkdqekZUTkVRcmpYd21oV0U3?oc=5",
+      "source": "Colorado Springs Gazette",
+      "published": "2026-12-27T14:00:00+00:00",
+      "summary": "",
+      "image": null,
+      "image_source": null,
+      "outlets": [
+        "Colorado Springs Gazette"
+      ],
+      "coverage": [],
+      "score": 4.94
+    },
+    {
+      "title": "Israel kills Hezbollah military chief in first major attack in Lebanon since Eisenkot took office",
+      "link": "https://krdo.com/news/national-world/cnn-world/2026/12/27/israel-says-it-targeted-hezbollah-military-chief-in-first-strike-near-beirut-since-june/",
       "source": "KRDO",
-      "published": "2026-12-26T14:16:57+00:00",
-      "summary": "By Holly Yan, Taylor Ward, Amanda Musa, Andrew Freedman, CNN (CNN) — A cross-country storm that buried the Seattle area in snow, unleashed a tornado in Texas and caused hundreds of crashes in Minnesota has battered the Northeast and is…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXkyMjhzaWEwMDBsM2I2dGc2cWQ0enN6-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteTF0aGs1ZzAwOXUyOXA5YTNycjJvam8-scaled.jpg",
+      "published": "2026-12-27T12:11:52+00:00",
+      "summary": "By Tal Shalev, Charbel Mallo, Jonny Hallam, CNN (CNN) — Israel carried out further airstrikes in Lebanon on Sunday, according to the Lebanese state news agency, the day after an Israeli strike near Beirut killed Hezbollah’s military…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXk0d2ZwMHIwMDAxM2I2dGhpZnF6bjV5-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteTR2d3JnNTAwYnoyOHFmOHIxYzd3OHc-scaled.jpg",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
       ],
       "coverage": [],
-      "score": 4.95
+      "score": 4.92
     },
     {
-      "title": "Ataques de Rusia dejan grandes partes de Kyiv sin agua ni electricidad tras el fin de la tregua de Navidad",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/26/rusia-ataca-ucrania-con-misiles-y-drones-tras-el-fin-de-la-tregua-de-navidad/",
+      "title": "Duel with the Ducks",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10VEtTWW1xcFd0NURuZFFqeWdCdFF1QTV3MjFlR3Y3TkpkanNXUDBEQnVmajF6LTQxME5qWE9WcWVjclJxVklLZndqcVB4WU42d1FDS2cyVjNUblhGTHhIMzlNaEw3X2M?oc=5",
+      "source": "NHL.com",
+      "published": "2026-12-27T12:10:16+00:00",
+      "summary": "",
+      "image": null,
+      "image_source": null,
+      "outlets": [
+        "NHL.com"
+      ],
+      "coverage": [],
+      "score": 4.92
+    },
+    {
+      "title": "PERSPECTIVE: Colorado’s energy reality",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5EeEFTZ2x0eDFQVU9TeTFycHJrNW5fRE42X0RmMU5Bcmp4d0JLaVM5dVdxZGhSVF9KZjFQczdZcC1kVlFnaFhJY0tLRlhPWm9mU3pyZGJqSVBlcmU2bEFPRjRUa2RxVFlOQks0OXptaVc1NVhPUk04?oc=5",
+      "source": "Colorado Springs Gazette",
+      "published": "2026-12-27T12:00:00+00:00",
+      "summary": "",
+      "image": null,
+      "image_source": null,
+      "outlets": [
+        "Colorado Springs Gazette"
+      ],
+      "coverage": [],
+      "score": 4.92
+    },
+    {
+      "title": "What it takes to run the world’s largest carnivore refuge — and how some notable residents wound up in Colorado",
+      "link": "https://coloradosun.com/2026/12/27/wild-animal-sanctuary-keenesburg-tiger-king/",
+      "source": "The Colorado Sun",
+      "published": "2026-12-27T11:30:00+00:00",
+      "summary": "The Wild Animal Sanctuary has grown to three locations in Colorado and gets 100K visitors a year in Keenesburg, home to big cats from Tiger King and the Zanesville animal escape",
+      "image": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/11/Wild-Animal-Sanctuary-17.jpg?fit=1024%2C683&ssl=1",
+      "image_source": "The Colorado Sun",
+      "outlets": [
+        "The Colorado Sun"
+      ],
+      "coverage": [],
+      "score": 4.91
+    },
+    {
+      "title": "An Arrest Is Made 56 Years After the Killing of a Colorado Cheerleader",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Kei1IVUJJQjJqZm9xZTlOV1JWWnN4UXV5dlE1MGFJelhLYzJWc1JrdGpPZS0tVmhwVXI3WU5hU0FMWmd2WUQ3cWp5RXp4Rmc5Y2hEd2dJMU9KQTU0cC00SkIyd1ZTUWo4cE8weV9xUG93TGtsTk1oT3JaR3Jwdw?oc=5",
+      "source": "The New York Times",
+      "published": "2026-12-27T11:28:51+00:00",
+      "summary": "",
+      "image": null,
+      "image_source": null,
+      "outlets": [
+        "The New York Times"
+      ],
+      "coverage": [],
+      "score": 4.91
+    },
+    {
+      "title": "El sospechoso de apuñalar y matar a tres niños y una mujer en Florida había solicitado el divorcio",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/27/tres-ninos-pequenos-y-una-mujer-mueren-tras-ser-apunalados-en-un-apartamento-en-florida-informa-la-policia/",
       "source": "KRDO",
-      "published": "2026-12-26T14:02:22+00:00",
-      "summary": "Por Brad Lendon, Svitlana Vlasova, Rupert Neate y Sophie Tanno, CNN Una nueva oleada de ataques rusos con misiles y drones dejó al menos cuatro muertos y 22 heridos el sábado en Ucrania, mientras que grandes parte de la capital, Kyiv, se…",
+      "published": "2026-12-27T11:16:28+00:00",
+      "summary": "Por Ray Sanchez y Eduardo Cuevas, CNN Tres niños pequeños y una mujer murieron y otros dos niños resultaron heridos este sábado en un apartamento en Florida, en lo que la Policía describió como una “tragedia doméstica”. También dijo que el…",
       "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
       ],
       "coverage": [],
-      "score": 4.95
+      "score": 4.91
     },
     {
-      "title": "Quiet and mild with mountain snow",
-      "link": "https://krdo.com/news/top-stories/2026/12/26/quiet-and-mild-with-mountain-snow/",
+      "title": "La prohibición del cáñamo en EE.UU. cierra negocios y deja a miles sin trabajo en plena Navidad",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/27/la-prohibicion-del-canamo-en-ee-uu-cierra-negocios-y-deja-a-miles-sin-trabajo-en-plena-navidad/",
       "source": "KRDO",
-      "published": "2026-12-26T10:53:17+00:00",
-      "summary": "It will be mostly sunny and breezy on Saturday here in Southern Colorado. We will see highs in the lower 40s, with overnight lows falling into the lower 20s. Sunday will bring us warmer weather with highs in the lower 50s under mostly…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/SATURDAY-3.png",
+      "published": "2026-12-27T11:14:43+00:00",
+      "summary": "Por Alicia Wallace, CNN Nunca es un buen momento para perder un trabajo. Pero si hubiera un peor momento para recibir esa figurada carta de despido, podría ser justo antes de Navidad. “Es un golpe al estómago”, dijo Mark Peralta, de 39…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.91
+    },
+    {
+      "title": "Jobs a sore spot for Colorado’s economy",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUVjVoV3k1ZGpLVzZwaFRjUDgzdnFGVDFZUE4wcUtISGZWaktZcUNiNURfdDhhc2pUZ0pYLVdjWWw1Zi16OUhNSkFvcUdLVkhlNVk3R2JHQTVXRXRzQjV2U0VEME9hZHJhb1B2aQ?oc=5",
+      "source": "Colorado Public Radio",
+      "published": "2026-12-27T11:04:57+00:00",
+      "summary": "",
+      "image": null,
+      "image_source": null,
+      "outlets": [
+        "Colorado Public Radio"
+      ],
+      "coverage": [],
+      "score": 4.91
+    },
+    {
+      "title": "Tras 36 años, a los baby boomers se les acaba el tiempo en el poder de EE.UU.",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/27/tras-36-anos-a-los-baby-boomers-se-les-acaba-el-tiempo-en-el-poder-de-ee-uu/",
+      "source": "KRDO",
+      "published": "2026-12-27T10:43:15+00:00",
+      "summary": "Análisis por Zachary B. Wolf y Renée Rigdon, CNN Antes del rock and roll, antes de la era de los derechos civiles, cuando la Seguridad Social estaba en pañales y Medicare no existía, tres futuros presidentes nacieron uno tras otro en 1946,…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.9
+    },
+    {
+      "title": "Laid off at the holidays: How the hemp ban has closed businesses and left thousands without a job",
+      "link": "https://krdo.com/money/cnn-business-consumer/2026/12/27/laid-off-at-the-holidays-how-the-hemp-ban-has-closed-businesses-and-left-thousands-without-a-job/",
+      "source": "KRDO",
+      "published": "2026-12-27T10:41:44+00:00",
+      "summary": "By Alicia Wallace, CNN (CNN) — There’s never a good time to lose a job. But if there were a worst time to be handed that figurative pink slip, it might be right before Christmas. “It’s a gut shot,” said Mark Peralta, 39, of Hudson County,…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXkxc2Vic3AwMDByM2I2dHFpNDhtZW02-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteGppOWozeTAwOTAyOHFsMm5xZjVva2c.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.9
+    },
+    {
+      "title": "Dry and mild week ahead for Southern Colorado",
+      "link": "https://krdo.com/news/top-stories/2026/12/27/dry-and-mild-week-ahead-for-southern-colorado/",
+      "source": "KRDO",
+      "published": "2026-12-27T10:41:20+00:00",
+      "summary": "Today we will see mostly sunny skies with breezy conditions. We could see some gusty winds along the I-25 Corridor, generally south of the Pueblo area. Highs will be above normal on Sunday, mostly in the mid 50s for the Pikes Peak Region.…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/SUNDAY-3.png",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.9
+    },
+    {
+      "title": "Zelensky warns of more Russian attacks after strikes on Kyiv leave swaths without water and power",
+      "link": "https://krdo.com/news/national-world/cnn-world/2026/12/27/russian-missiles-and-drones-pummel-ukraine-as-christmas-truce-ends/",
+      "source": "KRDO",
+      "published": "2026-12-27T10:36:10+00:00",
+      "summary": "By Svitlana Vlasova, Brad Lendon, Rupert Neate, Sophie Tanno, CNN Kyiv, Ukraine (CNN) — Ukrainian President Volodymyr Zelensky has warned that Russia is preparing new strikes after a barrage of missiles and drones left much of Ukraine’s…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXk0ZXJrYXIwMDA3M2I2dDR5N3psbGl2-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteTN0eWRqMzAwNW4yOG8wZ3lyaGV6ZXE-scaled.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.9
+    },
+    {
+      "title": "Israel mata al jefe militar de Hezbollah en el primer gran ataque en Líbano desde que asumió Eisenkot",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/27/israel-afirma-haber-atacado-a-un-jefe-militar-de-hezbollah-en-la-primera-incursion-cerca-de-beirut-desde-junio/",
+      "source": "KRDO",
+      "published": "2026-12-27T10:04:33+00:00",
+      "summary": "Por Tal Shalev, Charbel Mallo y Jonny Hallam, CNN El comandante militar de Hezbollah murió este sábado en un ataque israelí al sur de Beirut, el primer gran ataque en Líbano desde que asumió el Gobierno del primer ministro de Israel, Gadi…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.89
+    },
+    {
+      "title": "Nicolais: Gifts of food from communities have helped fill gaps this holiday season",
+      "link": "https://coloradosun.com/2026/12/27/food-donation-hungry-opinion-nicolais/",
+      "source": "The Colorado Sun",
+      "published": "2026-12-27T10:03:00+00:00",
+      "summary": "After cuts to aid led to rising food insecurity, plenty of people have stepped in to provide meals to those most in need",
+      "image": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2022/08/Nicolais-Opinion-Featured-Image.png?fit=1024%2C536&ssl=1",
+      "image_source": "The Colorado Sun",
+      "outlets": [
+        "The Colorado Sun"
+      ],
+      "coverage": [],
+      "score": 4.89
+    },
+    {
+      "title": "How to know when less is more when strength training",
+      "link": "https://krdo.com/health/cnn-health/2026/12/27/how-to-know-when-less-is-more-when-strength-training/",
+      "source": "KRDO",
+      "published": "2026-12-27T10:00:22+00:00",
+      "summary": "By Dana Santas, CNN (CNN) — If you want to get stronger in the new year, how many of your January workouts should end with push-ups until your arms give out? None. Too often, people return to exercise after the holidays believing that…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.89
+    },
+    {
+      "title": "Who had the best — and the worst — 2026 in Hollywood?",
+      "link": "https://krdo.com/entertainment/cnn-entertainment/2026/12/27/who-had-the-best-and-the-worst-2026-in-hollywood/",
+      "source": "KRDO",
+      "published": "2026-12-27T10:00:21+00:00",
+      "summary": "By David Mack, Zoe Sottile, Leah Asmelash, CNN (CNN) — Stars: they’re just like us! Some of them soared in 2026, while others stumbled. Netflix, for example, seems to be in a flop era, as traditional movie theaters celebrate their best…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.89
+    },
+    {
+      "title": "Serbia vota en elecciones presidenciales tras las explosiones mortales en una fábrica",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/27/serbia-vota-en-elecciones-presidenciales-tras-las-explosiones-mortales-en-una-fabrica/",
+      "source": "KRDO",
+      "published": "2026-12-27T09:59:28+00:00",
+      "summary": "Por The Associated Press Serbia vota este domingo en unas elecciones presidenciales en las que se espera otra victoria de un movimiento estudiantil, mientras las autoridades investigan las explosiones mortales en una fábrica de explosivos…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.89
+    },
+    {
+      "title": "“Catching It Lovely”: A Colorado blizzard shakes two immigrant families",
+      "link": "https://coloradosun.com/2026/12/27/sunlit-catching-it-lovely-laurie-marr-wasmund/",
+      "source": "The Colorado Sun",
+      "published": "2026-12-27T09:15:00+00:00",
+      "summary": "In \"Catching It Lovely,\" Laurie Marr Wasmund's work of historical fiction, she traces the lives of her great-great grandparents after their arrival from Scotland.",
+      "image": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/12/Catching-It-Lovely-logo.png?fit=1024%2C683&ssl=1",
+      "image_source": "The Colorado Sun",
+      "outlets": [
+        "The Colorado Sun"
       ],
       "coverage": [
         {
-          "source": "KRDO",
-          "title": "Mostly quiet with some mountain snow",
-          "link": "https://krdo.com/video/weather-video-2/2026/12/25/mostly-quiet-with-some-mountain-snow/"
+          "source": "The Colorado Sun",
+          "title": "\"Catching It Lovely\": A Colorado blizzard shakes two immigrant families",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMURqUTd4Nk5MZkVyRXhjX215NWNzX3hfckhnTFVlZUxIeXFtTXpMWDlvWHR2dlZBdjJmNEZwLUVMY0piQ3VKSVZ4QktPWDFjaXVwX1BQVG5uQmNkVE1UeFpBb05tVWJfN3ZvM0Q1Y3NOVDlHYlJuVjE4WTdjdXNFWFR3NVBRTk9N?oc=5"
         }
       ],
-      "score": 4.91
+      "score": 4.88
     },
     {
-      "title": "Una porrista de 15 años desapareció cuando volvía a casa en 1970; ahora arrestan a un hombre de 75 por su asesinato",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/26/una-porrista-de-15-anos-desaparecio-cuando-volvia-a-casa-en-1970-ahora-arrestan-a-un-hombre-de-75-por-su-asesinato/",
-      "source": "KRDO",
-      "published": "2026-12-26T10:46:42+00:00",
-      "summary": "Por Emma Tucker Era una fría noche de invierno en Columbine Valley, al sur de Denver, Colorado, pero Marilee Burt, de 15 años, decidió volver a casa a pie tras animar un partido de básquetbol de su escuela intermedia, porque no habían…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
-      "image_source": "KRDO",
+      "title": "On a Douglas County ranch, Laurie Marr Wasmund soaked up family history",
+      "link": "https://coloradosun.com/2026/12/27/sunlit-laurie-marr-wasmund-catching-it-lovely/",
+      "source": "The Colorado Sun",
+      "published": "2026-12-27T09:10:00+00:00",
+      "summary": "In \"Catching It Lovely,\" author Laurie Marr Wasmund sought to preserve her great-great grandmother's legacy but also explore themes of the American Dream and Manifest Destiny.",
+      "image": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/12/Wasmund-logo.png?fit=1024%2C683&ssl=1",
+      "image_source": "The Colorado Sun",
       "outlets": [
-        "KRDO"
+        "The Colorado Sun"
       ],
       "coverage": [],
-      "score": 4.91
+      "score": 4.88
     },
     {
-      "title": "E-bike and electric scooter-related injuries are steadily rising. What a doctor wants you to know",
-      "link": "https://krdo.com/health/cnn-health/2026/12/26/e-bike-and-electric-scooter-related-injuries-are-steadily-rising-what-a-doctor-wants-you-to-know/",
-      "source": "KRDO",
-      "published": "2026-12-26T10:00:22+00:00",
-      "summary": "By Katia Hetter, CNN (CNN) — Did you get your favorite adults or children an electric bicycle or scooter for the holidays this year? E-bikes and e-scooters have become increasingly popular among both kids and grown-ups, with one estimate…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXkwOWUwZTgwMDA4M2I2dGdmMmx3cDF3-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteG5xNGoxMjAwMHkyOG92Z2E2dDAwcGg.jpg",
-      "image_source": "KRDO",
+      "title": "Poor Richard’s Books suggests titles on a self-help guru and … Pooh",
+      "link": "https://coloradosun.com/2026/12/27/poor-richards-books-december-2026-recommendations/",
+      "source": "The Colorado Sun",
+      "published": "2026-12-27T09:05:00+00:00",
+      "summary": "The staff from Poor Richard's Books in Colorado Springs recommends a true story of tragic manipulation, a novel of loneliness and yearning, and a rerelease of a classic.",
+      "image": "https://i0.wp.com/newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2023/01/Poor-Richards-picks.png?fit=1024%2C683&ssl=1",
+      "image_source": "The Colorado Sun",
       "outlets": [
-        "KRDO"
+        "The Colorado Sun"
       ],
       "coverage": [],
-      "score": 4.9
+      "score": 4.88
     },
     {
-      "title": "Returning a gift? That could cost you",
-      "link": "https://krdo.com/money/cnn-business-consumer/2026/12/26/returning-a-gift-that-could-cost-you/",
+      "title": "Protesta en Israel se vuelve violenta mientras el nuevo primer ministro advierte contra la incitación",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/27/protesta-en-israel-se-vuelve-violenta-mientras-el-nuevo-primer-ministro-advierte-contra-la-incitacion/",
       "source": "KRDO",
-      "published": "2026-12-26T10:00:21+00:00",
-      "summary": "By Elisabeth Buchwald, CNN (CNN) — A sweater that doesn’t fit. A camera that would be perfect for you — if you didn’t already own the exact same one. Or a gift so far out of left field that you wonder, “Was this even meant for me?” We’ve…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXkwaHBleWQwMDAxM2I2dHc0dHZqOHd2-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteHoxdXB6YTAwMncyOHFvZ3hidzRvOWI.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.9
-    },
-    {
-      "title": "Si temes que la IA acabe con las carreras de humanidades, odiarás lo que sucede en China",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/26/si-temes-que-la-ia-acabe-con-las-carreras-de-humanidades-odiaras-lo-que-sucede-en-china/",
-      "source": "KRDO",
-      "published": "2026-12-26T07:57:09+00:00",
-      "summary": "Por Sylvie Zhuang A medida que la inteligencia artificial se abre paso en todos los ámbitos de la vida humana, muchos profesores y estudiantes de humanidades en Estados Unidos se estremecen al imaginar un futuro en el que las universidades…",
+      "published": "2026-12-27T08:17:32+00:00",
+      "summary": "Por Associated Press La Policía de Israel reportó “violencia grave” mientras intentaba calmar una protesta multitudinaria contra el nuevo Gobierno en la madrugada de este domingo, después de que algunas de las miles de personas convocadas…",
       "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
       "image_source": "KRDO",
       "outlets": [
@@ -553,102 +645,18 @@
       "score": 4.87
     },
     {
-      "title": "Por qué es tan importante tocar pasto (o nieve) incluso durante el invierno",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/26/por-que-es-tan-importante-tocar-pasto-o-nieve-incluso-durante-el-invierno/",
+      "title": "Las reglas no escritas de las rupturas amorosas de la generación Z",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/27/las-reglas-no-escritas-de-las-rupturas-amorosas-de-la-generacion-z/",
       "source": "KRDO",
-      "published": "2026-12-26T07:40:35+00:00",
-      "summary": "Por Katia Hetter Entre el frío, las pocas horas de luz y la tentación cada vez mayor de quedarse en casa viendo televisión y jugando videojuegos, muchos niños (y adultos) terminan pasando encerrados gran parte de sus vacaciones de…",
+      "published": "2026-12-27T07:20:58+00:00",
+      "summary": "Por Alea Motwane, CNN Los miembros de la generación Z saben cómo contarle al mundo que están en una relación. Está el clásico “soft launch”, o lanzamiento discreto, que consiste en publicar una misteriosa selfie frente al espejo con la…",
       "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.87
-    },
-    {
-      "title": "Tormenta invernal altera los planes de Navidad en EE.UU. con inundaciones y cancelaciones de vuelos",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/26/el-noreste-de-ee-uu-se-prepara-para-inundaciones-producto-de-una-potente-tormenta-mientras-se-cancelan-cientos-de-vuelos/",
-      "source": "KRDO",
-      "published": "2026-12-26T07:26:50+00:00",
-      "summary": "Por Holly Yan, Taylor Ward, Amanda Musa y Andrew Freedman, CNN Una tormenta que ha atravesado el país —sepultando bajo la nieve el área de Seattle, desatando un tornado en Texas y provocando cientos de accidentes en Minnesota— ha azotado…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.87
-    },
-    {
-      "title": "Evacuations ordered near Schriever Space Force Base for fire, El Paso County Sheriff’s Office says",
-      "link": "https://krdo.com/news/2026/12/25/evacuations-ordered-near-schriever-space-force-base-for-fire-el-paso-county-sheriffs-office-says/",
-      "source": "KRDO",
-      "published": "2026-12-26T06:55:30+00:00",
-      "summary": "EL PASO COUNTY, Colo. (KRDO) -- The El Paso County Sheriff's Office (EPSO) has issued an evacuation order for all houses south of Kevin's View west of North Peyton Highway, north of Highway 94 and east of Centennial Mesa View because of a…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/Untitled-Design-13.png",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
       ],
       "coverage": [],
       "score": 4.86
-    },
-    {
-      "title": "Absolutely Colorado: Dad dresses up as Santa to surprise son in Colorado Springs",
-      "link": "https://krdo.com/news/absolutely-colorado/2026/12/25/absolutely-colorado-dad-dresses-up-as-santa-to-surprise-son-in-colorado-springs/",
-      "source": "KRDO",
-      "published": "2026-12-26T05:47:08+00:00",
-      "summary": "COLORADO SPRINGS, Colo. (KRDO) -- As people opened presents around the world today, for one Colorado Springs boy, it turned out Santa himself was the best gift he could have asked for this Christmas. Vernon Jackson III thought he wouldn't…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/Untitled-Design-12.png",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.85
-    },
-    {
-      "title": "If you fear AI will kill arts degrees, you’ll hate what’s happening in China",
-      "link": "https://krdo.com/news/national-world/cnn-world/2026/12/25/if-you-fear-ai-will-kill-arts-degrees-youll-hate-whats-happening-in-china/",
-      "source": "KRDO",
-      "published": "2026-12-26T05:05:44+00:00",
-      "summary": "By Sylvie Zhuang, CNN Hong Kong (CNN) — As artificial intelligence forces its way into every area of human life, many teachers and students of the humanities in the United States shudder to imagine a future when universities give up on…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.84
-    },
-    {
-      "title": "Viral turkey recovering at local wildlife center after breaking foot",
-      "link": "https://krdo.com/news/2026/12/25/viral-turkey-recovering-at-local-wildlife-center-after-breaking-foot/",
-      "source": "KRDO",
-      "published": "2026-12-26T04:53:00+00:00",
-      "summary": "COLORADO SPRINGS, Colo. (KRDO) -- A local turkey that has gone viral for terrorizing cars near Interstate 25 and Circle Drive is recovering at a local wildlife center after breaking its foot. The turkey, dubbed Tomothy by his fans, became…",
-      "image": "https://krdo.b-cdn.net/2026/09/thumbnails-9_16-1.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.83
-    },
-    {
-      "title": "Salvation Army hosts 37th annual Christmas dinner in Colorado Springs area",
-      "link": "https://krdo.com/news/top-stories/2026/12/25/salvation-army-hosts-37th-annual-christmas-dinner-in-colorado-springs-area/",
-      "source": "KRDO",
-      "published": "2026-12-26T03:54:19+00:00",
-      "summary": "The Salvation Army provided Christmas dinners and food deliveries to hundreds of individuals across several Colorado communities to combat loneliness and hunger during the holiday season.",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/Untitled-design-97.png",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.82
     }
   ]
 }
