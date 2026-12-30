@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T20:51:24.564099+00:00",
+  "updated": "2026-12-30T23:25:21.984519+00:00",
   "days": 7,
   "sources_ok": [
     "The Colorado Sun (10)",
@@ -12,73 +12,93 @@
   ],
   "stories": [
     {
-      "title": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQajJJUVRsQ3Fmc1c2bGF4VW84Sml3WkxYQmZJZjEzSFFVXzZ6Z2w3bHlfU0RxbVhBakVjLVBZYTNYWmpsZ3pIcGRseVJRSF9pVV9Yd0cxMDdCdEpwUUlSUDRMWFdiRkxsbVZkcU5WY3NSd0dhSXd0Skh6ZVc2TFdoU3pOOGgxWkE?oc=5",
-      "source": "The Guardian",
-      "published": "2026-12-27T16:38:00+00:00",
+      "title": "Meta AI chief apologizes for using a slur at a private event",
+      "link": "https://sentinelcolorado.com/uncategorized/meta-ai-chief-apologizes-for-using-a-slur-at-a-private-event/",
+      "source": "Sentinel Colorado",
+      "published": "2026-12-30T20:26:47+00:00",
+      "summary": "Meta Chief AI Officer Alexandr Wang apologized for using a slur during a private discussion about the future of artificial intelligence after a recording of the remarks was released.",
+      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/12/AP26364553442199.jpg?fit=1024%2C682&ssl=1",
+      "image_source": "Sentinel Colorado",
+      "outlets": [
+        "KRDO",
+        "Sentinel Colorado"
+      ],
+      "coverage": [
+        {
+          "source": "KRDO",
+          "title": "Meta AI chief apologizes after using a slur to describe ‘stupid’ humans",
+          "link": "https://krdo.com/money/cnn-business-consumer/2026/12/30/meta-ai-chief-apologizes-after-using-a-slur-to-describe-stupid-humans/"
+        }
+      ],
+      "score": 7.96
+    },
+    {
+      "title": "Deion Sanders, Fernando Lovo prepare Colorado for transfer portal",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPVFVFbHg3bVJvT0J3dlczVUI0RVZYWFRNZVgzMGFIN0dTWXV1c0plRzZQZnVKNWMtWW1idVNQYTJjWGJteVJYZmpQV3dNZF9jZ3dnblZwY0tsdENVLXdFZl9LZFZjX2M4ckgwYXRseHN0UXFURTRXanltQzRWbDNpdW94TTBrT2kxVURFeXduUldOUGZpcWY5cURJQmg3Z0UtOUxDLU05Tnc2RGROZHFEUWRUaS10TDRaN1gwdnZhYWpoSkRSdVRQMTFXWjNnV29ZakZ6TUxQd2ZmbzRTUUNxX0VWSWVUNVNxRjd0WHlySEF4b3UxU1MwZnBwbHYtSC1EU2NXOWVUUjRRdHRvNVE?oc=5",
+      "source": "Buffaloes Wire",
+      "published": "2026-12-30T19:19:00+00:00",
+      "summary": "",
+      "image": null,
+      "image_source": null,
+      "outlets": [
+        "Buffaloes Wire",
+        "Sports Illustrated"
+      ],
+      "coverage": [
+        {
+          "source": "Sports Illustrated",
+          "title": "Five Bold Transfer Portal Predictions for Colorado, Deion Sanders",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORDdVQ2lWNlJXd0poV2Z2dnpNeHN6clc5MEExY0VyR3RjeUhUVTFrNllELWlYZ0RTOEVVcm1VTm83RnhOS0RrZG9WUldGTlFZS3A5Vk1MZnJkRzNQSTZscGFmaGdvMHpZT1lWaGVxU3Uya2dVQ2VJT05XM1VySF95ZTNoSXNnb1lZUkxqbmNxcDRDakNSVFNIMS1uWW5PUnM0YXJ4NkxqV1F1Z0VHcXkyWkFIWkhYZw?oc=5"
+        }
+      ],
+      "score": 7.95
+    },
+    {
+      "title": "Here are some of the new laws taking effect Jan. 1 in Colorado",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTHRTMUFnN3NQYTN3dW5ZakNsVnR5dE52bjJyM0VkbkctX2M2MFNRcVlNUzctdjY3d3lzUWZKcTlqQW5QR0djamMzaEYtUF9vV1d0bmw0dWpydmV0Z1RzLVdmLXZ6OG9VVkctLU40TmxzazBLaGdQX18zVkRFUXg4VVpDX0ZHRlgxdnpROVRRcm9PMFNxWXRYdXk0WkF4NEtIZjJKWm1ZbG5XQWl5bjY1cVRRa3Z6Qm1QVUlWSmFvMkU?oc=5",
+      "source": "9News",
+      "published": "2026-12-30T03:41:00+00:00",
       "summary": "",
       "image": null,
       "image_source": null,
       "outlets": [
         "9News",
-        "ABC News - Breaking News, Latest News and Videos",
-        "The Guardian"
+        "The Coloradoan"
       ],
       "coverage": [
         {
-          "source": "9News",
-          "title": "What we learned about a 75-year-old man now accused of killing a 15-year-old Colorado girl in 1970",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbV9obENWR3JndmpYeUdBZy1BSGhyTzdleDFzeXhPWG5GUklWdUpWeV9pLXlxSEVySXpIOTRSX1pDYnV4S0NMOU9meGZZWTd2cUJDN2M2cWR1dksxQkJHTGhKbXczRzRZSHNvVlBtdjZSTnlta1hKSGpJQVFfZktnWmxlLVRYTHQ4eDkyZU1hX3RvSjI4cnI5eFFoN3Z5ZjBTX0pEY3ZleDdOYk5nWC10NHhYdjI0OUcy?oc=5"
-        },
-        {
-          "source": "ABC News - Breaking News, Latest News and Videos",
-          "title": "75-year-old man arrested, charged with murder of Colorado teen over 56 years ago",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS0JHazBPSS1VWTZCN21MZ0tZdXhIZVhoTEFSaVdzMnRJb0M3OTVVbmxCSXdDWnlVTFNYQk4yZFRQeUVIRjZNTnVwTmQ5S0JjRy1JYV9kWnJKTndKLVZXOGdJUjdkVjM2eWN5TS02aVdFc2xNSUl0X1paNDJ0ZnZ6R0c1eGo0dUkwSHRoNXREUUZFR3BsUkHSAZsBQVVfeXFMT0twb0pPUXVha1dxbDZSX2pLUmI4ZE5yQlVUZnFyZzZwZUluUTdVT3E1cWllaXpfSDM2b2hwWGFaVk11Ty1mWUtJalBfTHZNeHVCcEtTMkpLZ1lTOC1Hdk9vS2RyOVItd2pVLVFmNDZNR3hoMjJpbHRHd2lvcUVXRGRmcUMxSW9IdEQxT2s0M0Uwbk9ZT2dnOUFlbms?oc=5"
+          "source": "The Coloradoan",
+          "title": "New Colorado laws going into effect Jan. 1",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRkR4YzUtbkRvcFFqeE1takNqVGRLSHZLTUE5N0NzUlkyOEI4b2xXVUlvUjZib1BBZ0w3eE94bFJXeXN2WktYYTlBbmc4MHNvZWZRSzRTU28wMzZFUEhRTXk4U3lINE04UUwtczh2ZVlscmI4WGowTXA1dnJTdUNqcnQ5MHdtLTlHa2VlVkFDY09vVVVSeTBMU2tJR0VuQjJoZEVQYUJDV3ZTY0lsRHc?oc=5"
         }
       ],
-      "score": 10.35
+      "score": 7.75
     },
     {
-      "title": "3 backcountry skiers rescued after avalanche on Anvil Mountain in San Juan County",
-      "link": "https://krdo.com/news/2026/12/29/skiers-rescued-anvil-mountain-avalanche/",
-      "source": "KRDO",
-      "published": "2026-12-29T19:32:44+00:00",
-      "summary": "SAN JUAN COUNTY, Colo. (KRDO) -- Three backcountry skiers were rescued after being caught in an avalanche on the west side of Anvil Mountain in San Juan County Sunday afternoon. According to the Silverton Medical Rescue (SMR), around 4…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/thumbnails-12_29-4.png",
-      "image_source": "KRDO",
-      "outlets": [
-        "ABC News - Breaking News, Latest News and Videos",
-        "KRDO"
-      ],
-      "coverage": [
-        {
-          "source": "ABC News - Breaking News, Latest News and Videos",
-          "title": "3 backcountry skiers rescued from Colorado's Anvil Mountain after avalanche left 1 buried",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcEJyTlZGWnl0Z1NVLVBWVTl1eUJRNmVfYnVhamhtOUlIenpBOVNMMWdRRUM0MFdsc3BSYlU2bXpTbldOR2hjWkpCX1daNDBtZkpJT0pkV2k5MENhaEFEMVhvOW9NR0Q5QjZ5SnU5TGYtN0V4MmlvNGhtVTkyTmRBY2JUejNoZmNpWl9LS0xtLVdKOWE3Z3UyMXctSk03M2xSX2hR0gGoAUFVX3lxTE9lYl8xMW9OcjhkaXpVTG0tSl8wdC1NZWpUSFFwUlZ0emtCaktvQ3FzaTN3R1RTUUozdzhldW1fa0tVRFpfTmJ6V20ydHFweWkxcmViMGlFTEV1dk9QNEJUcERZM0xfNVZSekpaWE9GdGJtUl9mdXhyQ0pkV1VKWFRTTWRWTFU5eXpGbDl2bnFkRVhaX2VWbG9FcmpRbk1faGlXcy00T3gwYg?oc=5"
-        }
-      ],
-      "score": 7.98
-    },
-    {
-      "title": "Colorado Springs is our nation's premier military city",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY1I5N0hyQWV6VEdHTHhaLUpqTTl1V2draDhzeW12U2RyZFd0ZHE5Y3RSbjB5eF9DUUNtV1g5bERhd01ZaTNlYmRzSEctR2g3Rm5fM1cyUnRMYnNpb1l6WFo4R1ZsVXlGVFIyT3FHZGZVbVJpNEV2aDdKZGs1MkU0N3pQM09WUU9NdVFV?oc=5",
-      "source": "City of Colorado Springs (.gov)",
-      "published": "2026-12-29T17:00:14+00:00",
+      "title": "75-year-old man charged in 1970 cold case killing of Colorado teenager",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcllYX1J4QThNVzUtQUJRWndRQ0lUREJoYVpuTEV3RERrQzhURXQ1cUJBV2ZDc2JrUmVXTDNiLWluVWxzaHg2U0JJMVBBbFBOTXg4VU9HdFRKbVV3UWZrckxDd3pEUGJQbnB3R0w5Vk5MUzhrYi1aS1lGcFpzYVFsWW4tMjZQankxelFqZXdQdXg5aVVMYmNBeUZIR29EQnlKZExJcmVsQ2RhOGxiRU1iVjNXSQ?oc=5",
+      "source": "NBC News",
+      "published": "2026-12-29T05:34:50+00:00",
       "summary": "",
       "image": null,
       "image_source": null,
       "outlets": [
-        "City of Colorado Springs (.gov)",
-        "Colorado Springs Gazette"
+        "CBS News",
+        "NBC News"
       ],
       "coverage": [
         {
-          "source": "Colorado Springs Gazette",
-          "title": "GUEST OPINION: Colorado Springs is our nation’s premier military city",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWWh4ZjI3dzNnQ3FlalRkX3lZeUVNa2ZtVEM5Z3lWUWQ0YllRNFh1NFIwU00yVWhnUkEyVi1FQ05RTURqekFrUmw0TjFteVJib09mNTFMTlFmSGNVQUV6LU9sTWZFdHNnb1dKeGhqZlVlZTBaVC0zeU9kbGpnTGFvVlNVcXZQMm1ER3hTMDRJYU8wbzJEMnJDeHNma1Z1RUtl?oc=5"
+          "source": "NBC News",
+          "title": "Man, 75, charged in 1970 cold case killing of Colorado cheerleader",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ0dfZU5kNjEyT1FHWXE0bHpUdS1LSkt6bGlJcDJLNngwRHpNUGRkRl8wOGxqWFZnN1VTT2lVNGhUdWctdFVIemcxLXVWalF6eUU4bTBTT2NocWJrRW95enlfM0x6WmxYeWNKWUtDNmdxbEFhbW9iWUJJd1NnSUJqYW9IUWdob0tGQzFSdW5McTM3aHZxQjduWkZ0YU1ndkcxZV92ME93?oc=5"
+        },
+        {
+          "source": "CBS News",
+          "title": "Suspect arrested in 1970 Colorado cold case murder of 15-year-old Marilee Burt",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX2s0UDRIRzZ3UmdWdTFUMUlGRmgtemctYlpEN08wdklGWGx3TWFEYkJPaTBqcUNzMmRpUEFoYUNVN1lVb25sWENRNklqZGJXNHk1MDltUnR3T3ZFc29GR2xreWF6N0xxb0w0ejZaWDBIUXR5YTZvTU1EcWZ0SXhJbk9pN1Z6MmxrNEsxSjlSWmY3ekx4UFAxcEh3?oc=5"
         }
       ],
-      "score": 7.95
+      "score": 7.48
     },
     {
       "title": "Man killed, another injured in shooting at Colorado Springs home, suspect arrested",
@@ -99,15 +119,50 @@
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMG82MzJ4akxmdkNmSUZrdTNqamF5eVBHZ01iNVFXczZyQzJTWHlaU2ZoVDNtS1gzeWhjc2l1TWlkZ1hpNnpLNG03MHF6dWo4SXBXV05aZXFGR25EblBjQ2hOb2FGckxjUW9DYkhsQmNEcURJQVh1SlFWYVpXSVpUZW9qT2FFeTBXQmhwSVB3cW4?oc=5"
         }
       ],
-      "score": 7.35
+      "score": 7.02
     },
     {
-      "title": "Victim, suspect identified in Colorado Springs homicide investigation",
-      "link": "https://krdo.com/news/2026/12/29/colorado-springs-homicide-investigation/",
+      "title": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQajJJUVRsQ3Fmc1c2bGF4VW84Sml3WkxYQmZJZjEzSFFVXzZ6Z2w3bHlfU0RxbVhBakVjLVBZYTNYWmpsZ3pIcGRseVJRSF9pVV9Yd0cxMDdCdEpwUUlSUDRMWFdiRkxsbVZkcU5WY3NSd0dhSXd0Skh6ZVc2TFdoU3pOOGgxWkE?oc=5",
+      "source": "The Guardian",
+      "published": "2026-12-27T16:38:00+00:00",
+      "summary": "",
+      "image": null,
+      "image_source": null,
+      "outlets": [
+        "ABC News - Breaking News, Latest News and Videos",
+        "The Guardian"
+      ],
+      "coverage": [
+        {
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "title": "75-year-old man arrested, charged with murder of Colorado teen over 56 years ago",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS0JHazBPSS1VWTZCN21MZ0tZdXhIZVhoTEFSaVdzMnRJb0M3OTVVbmxCSXdDWnlVTFNYQk4yZFRQeUVIRjZNTnVwTmQ5S0JjRy1JYV9kWnJKTndKLVZXOGdJUjdkVjM2eWN5TS02aVdFc2xNSUl0X1paNDJ0ZnZ6R0c1eGo0dUkwSHRoNXREUUZFR3BsUkHSAZsBQVVfeXFMT0twb0pPUXVha1dxbDZSX2pLUmI4ZE5yQlVUZnFyZzZwZUluUTdVT3E1cWllaXpfSDM2b2hwWGFaVk11Ty1mWUtJalBfTHZNeHVCcEtTMkpLZ1lTOC1Hdk9vS2RyOVItd2pVLVFmNDZNR3hoMjJpbHRHd2lvcUVXRGRmcUMxSW9IdEQxT2s0M0Uwbk9ZT2dnOUFlbms?oc=5"
+        }
+      ],
+      "score": 7.02
+    },
+    {
+      "title": "'Fire season is year-round': Driver pulled over for tossing lit cigarette out window",
+      "link": "https://kdvr.com/news/local/fire-season-is-year-round-driver-pulled-over-for-tossing-lit-cigarette-out-window/",
+      "source": "FOX31 Denver",
+      "published": "2026-12-30T23:19:20+00:00",
+      "summary": "A Douglas County deputy pulled over a driver for allegedly throwing a cigarette out a window within the same week that communities remember the loss and destruction of the Marshall Fire.",
+      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/Screenshot-2026-12-30-151312.png?w=900",
+      "image_source": "FOX31 Denver",
+      "outlets": [
+        "FOX31 Denver"
+      ],
+      "coverage": [],
+      "score": 5.0
+    },
+    {
+      "title": "KRDO13 Investigates: Who’s watching the searches? Inside Colorado Springs police license plate reader oversight",
+      "link": "https://krdo.com/news/13-investigations/2026/12/30/krdo13-investigates-whos-watching-the-searches-inside-colorado-springs-police-license-plate-reader-oversight/",
       "source": "KRDO",
-      "published": "2026-12-29T20:50:38+00:00",
-      "summary": "COLORADO SPRINGS, Colo. (KRDO) -- The Colorado Springs Police Department (CSPD) is releasing new information about the victim and suspect in an ongoing homicide investigation that started over the weekend. According to CSPD, around 10:20…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/thumbnails-12_29-5.png",
+      "published": "2026-12-30T23:08:54+00:00",
+      "summary": "COLORADO SPRINGS, Colo. (KRDO) - Colorado Springs police say license plate readers help locate missing children, identify suspects and recover stolen vehicles. Privacy concerns have prompted a petition effort to ban city-operated license…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-30T160926.395.png",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
@@ -116,12 +171,26 @@
       "score": 5.0
     },
     {
-      "title": "Pueblo County authorities trying to ID woman's remains found in 2022",
-      "link": "https://kdvr.com/news/colorado/pueblo-county-authorities-trying-to-id-womans-remains-found-in-2022/",
+      "title": "Exclusivo: evaluación de la CIA cuestiona la capacidad de Cuba para desarrollar drones y justificación de Trump para atacar",
+      "link": "https://krdo.com/news/2026/12/30/exclusivo-evaluacion-de-la-cia-cuestiona-la-capacidad-de-cuba-para-desarrollar-drones-y-justificacion-de-trump-para-atacar/",
+      "source": "KRDO",
+      "published": "2026-12-30T23:01:46+00:00",
+      "summary": "Por Kylie Atwood, Natasha Bertrand y Zachary Cohen, CNN Una reciente evaluación de la CIA determinó que los drones de fabricación cubana no podían alcanzar el territorio continental de Estados Unidos y que algunos integrantes del Gobierno…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 5.0
+    },
+    {
+      "title": "Trump vetoes Boebert water bill, permitting reform tweaks",
+      "link": "https://kdvr.com/news/politics/colorado-politics-news/trump-vetoes-boebert-water-bill-permitting-reform-tweaks/",
       "source": "FOX31 Denver",
-      "published": "2026-12-29T20:19:48+00:00",
-      "summary": "New facial reconstruction images aim to identify a woman whose remains were found in a remote field in Pueblo County back in late 2022.",
-      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/5e1bb7e6-10e1-4e53-9058-b70d12812c3e.jpg?w=900",
+      "published": "2026-12-30T22:59:37+00:00",
+      "summary": "One of the bills Trump vetoed aimed to mitigate tribal concerns over the permitting reform legislation, which broadly seeks to speed up the buildout of energy and infrastructure projects, sometimes at the expense of previous environmental…",
+      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/AP26349817039087-e1797427123347_caf50e-e1798670803432.jpg?w=900",
       "image_source": "FOX31 Denver",
       "outlets": [
         "FOX31 Denver"
@@ -130,12 +199,12 @@
       "score": 4.99
     },
     {
-      "title": "ON THE LOOKOUT: Luis Daniel Perez, wanted in connection to 2024 disturbance where victim was shot, killed",
-      "link": "https://krdo.com/on-the-lookout/2026/12/29/luis-daniel-perez-wanted/",
+      "title": "US intel assesses Cuban regime remains deeply entrenched despite a year of Trump pressure",
+      "link": "https://krdo.com/politics/cnn-us-politics/2026/12/30/us-intel-assesses-cuban-regime-remains-deeply-entrenched-despite-a-year-of-trump-pressure/",
       "source": "KRDO",
-      "published": "2026-12-29T20:05:58+00:00",
-      "summary": "COLORADO SPRINGS, Colo. (KRDO) -- KRDO13 is working with Pikes Peak Area Crime Stoppers to keep you informed about what’s happening in your neighborhoods. Here’s this week’s On The Lookout: The Colorado Springs Police Department's Violent…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/ON-THE-LOOKOUT_-8.png",
+      "published": "2026-12-30T22:54:11+00:00",
+      "summary": "By Zachary Cohen, Kylie Atwood, CNN (CNN) — US intelligence agencies have assessed that the Cuban regime remains deeply entrenched and shows no signs that it is in danger of collapse, despite more than a year of increased pressure from the…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXlhYnE0dWQwMDA0M2I2dGxldnNiaWVz-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteWFibnkwczAwZDYyOXFlM2treDRzY2k-scaled.jpg",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
@@ -144,54 +213,12 @@
       "score": 4.99
     },
     {
-      "title": "KRDO’S Tuesday Afternoon Pet of the Week",
-      "link": "https://krdo.com/lifestyle/pet-of-the-week/2026/12/29/krdos-tuesday-afternoon-pet-of-the-week-291/",
-      "source": "KRDO",
-      "published": "2026-12-29T20:00:00+00:00",
-      "summary": "Befana is your KRDO Pet of the Week from the Humane Society of the Pikes Peak Region! She is about 3 years old and came to HSPPR as a stray. The adoption fee is $200 and includes a voucher for a vet exam, vaccinations, and a microchip. ·…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/Befana-A1808479.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.99
-    },
-    {
-      "title": "Nonstop storms threaten California with flooding, 11 feet of snow, as El Niño winter kicks into overdrive",
-      "link": "https://krdo.com/cnn-weather-environment/2026/12/29/el-nino-winter-arrives-in-full-force-on-the-west-coast-starting-now/",
-      "source": "KRDO",
-      "published": "2026-12-29T19:58:18+00:00",
-      "summary": "By Andrew Freedman, Meteorologist Mary Gilbert (CNN) — A powerful atmospheric river-fueled storm is hitting California, the latest in a relentless series that will wring out months’ worth of flooding rain and feet of blinding snow by the…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXk3a21iZXkwMDA0M2I2dDJubDBtYXBl-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteTdrZjRpcDAwYnYyZHA5NjZ6cTFiMWo-scaled.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.99
-    },
-    {
-      "title": "Federal agent still sought 2 weeks after being charged in Alex Pretti’s killing",
-      "link": "https://krdo.com/news/national-world/cnn-national/2026/12/29/federal-agent-still-sought-2-weeks-after-being-charged-in-alex-prettis-killing/",
-      "source": "KRDO",
-      "published": "2026-12-29T19:50:37+00:00",
-      "summary": "By Amanda Musa, Rebekah Riess, Holmes Lybrand, CNN (CNN) — Two weeks have passed since Minnesota authorities issued a nationwide warrant for the arrest of a federal immigration agent in connection with the death of Alex Pretti, who was…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXk4bzZscWUwMGQ1MjhwOWdiOGU4YjBi-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteThvNmxxZTAwZGsyOHA5NXY5emJhMW4.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.99
-    },
-    {
-      "title": "The Broncos and Chiefs have spun a wild web in the AFC West",
-      "link": "https://kdvr.com/sports/denver-broncos/the-broncos-and-chiefs-have-spun-a-wild-web-in-the-afc-west/",
+      "title": "Denver weather: Mild and dry to close out 2026",
+      "link": "https://kdvr.com/weather/weather-forecast/denver-weather-mild-and-dry-to-close-out-2026/",
       "source": "FOX31 Denver",
-      "published": "2026-12-29T19:46:03+00:00",
-      "summary": "The Denver Broncos and the Kansas City Chiefs are locked in a race for the AFC West that could end up lingering until the very last game of the season.",
-      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/11/AP26305805605573.jpg?w=900",
+      "published": "2026-12-30T22:53:08+00:00",
+      "summary": "The Denver weather forecast remains calm for the next few days ahead of our next storm system that arrives this weekend. This includes our New Years Eve where temperatures will mainly be in the 40s through Thursday evening.",
+      "image": "https://kdvr.com/wp-content/uploads/sites/11/2024/12/GettyImages-461097191.jpg?w=900",
       "image_source": "FOX31 Denver",
       "outlets": [
         "FOX31 Denver"
@@ -200,12 +227,12 @@
       "score": 4.99
     },
     {
-      "title": "Denver minimum wage workers to see pay increase in 2027",
-      "link": "https://kdvr.com/news/local/denver-minimum-wage-workers-to-see-pay-increase-in-2027/",
+      "title": "Do you know who this good Samaritan is?",
+      "link": "https://kdvr.com/news/local/do-you-know-who-this-good-samaritan-is/",
       "source": "FOX31 Denver",
-      "published": "2026-12-29T19:40:05+00:00",
-      "summary": "Denver's minimum wage is scheduled to increase from $19.29 to $19.84 per hour starting Jan. 1.",
-      "image": "https://kdvr.com/wp-content/uploads/sites/11/2025/06/GettyImages-1646206055-e1750182879576.jpg?w=800",
+      "published": "2026-12-30T22:41:14+00:00",
+      "summary": "On December 26, a good Samaritan stopped along Highway 40 when they noticed a woman standing alone on the edge of the road.",
+      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/Good-Samaritan-e1798664492146.png?w=900",
       "image_source": "FOX31 Denver",
       "outlets": [
         "FOX31 Denver"
@@ -214,39 +241,123 @@
       "score": 4.99
     },
     {
-      "title": "Police on scene of serious injury crash in northeast Denver",
-      "link": "https://kdvr.com/news/local/police-on-scene-of-serious-injury-crash-in-northeast-denver/",
+      "title": "New Mexico commission says Epstein used ‘powerful connections’ to get away with abuse at Zorro Ranch",
+      "link": "https://krdo.com/politics/cnn-us-politics/2026/12/30/new-mexico-commission-says-epstein-used-powerful-connections-to-get-away-with-abuse-at-zorro-ranch/",
+      "source": "KRDO",
+      "published": "2026-12-30T22:41:12+00:00",
+      "summary": "By Kaanita Iyer, MJ Lee, CNN A commission that investigated the mysterious New Mexico ranch that Jeffrey Epstein owned released a report Wednesday detailing the late sex offender’s horrific abuse of women there and criticized federal…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXk5MG9tazAwMDAxM2I2dHNrZnQ0dXY4-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteTh1dGMzMTAwZmIyZXAyMnVmejRqbG4.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.99
+    },
+    {
+      "title": "Aurora man arrested for allegedly possessing nearly 6k files of child sexual abuse",
+      "link": "https://kdvr.com/news/local/aurora-man-arrested-for-allegedly-possessing-nearly-6k-files-of-child-sexual-abuse/",
       "source": "FOX31 Denver",
-      "published": "2026-12-29T19:34:51+00:00",
-      "summary": "Police are on the scene of a serious injury crash in northeast Denver on Tuesday afternoon.",
-      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/generic-police-siren-generic-police-flashing-lights_36742007_ver1.0-3.jpg?w=650",
+      "published": "2026-12-30T22:37:37+00:00",
+      "summary": "The Aurora Police Department said on Wednesday that it arrested a man months after officers reportedly found thousands of child sexual abuse files in his home.",
+      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/Justin-Bernosky-.png?w=900",
       "image_source": "FOX31 Denver",
       "outlets": [
         "FOX31 Denver"
+      ],
+      "coverage": [],
+      "score": 4.99
+    },
+    {
+      "title": "AdAmAn Club begins annual ascent up Pikes Peak to ring in the new year",
+      "link": "https://krdo.com/news/2026/12/30/adaman-club-begins-annual-ascent-up-pikes-peak-to-ring-in-the-new-year/",
+      "source": "KRDO",
+      "published": "2026-12-30T22:33:41+00:00",
+      "summary": "EL PASO COUNTY, Colo. (KRDO) -- A New Year's tradition that's over a century old kicked off today in southern Colorado. This morning the AdAmAn club began their ascent up Pikes Peak. The group gathers a few days ahead of the new year to…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/Untitled-Design-2026-12-30T153302.947.png",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.99
+    },
+    {
+      "title": "Este es el Cangrejo, el Castro con quien el Gobierno de Trump está hablando en Cuba",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/30/este-es-el-cangrejo-el-castro-con-quien-el-gobierno-de-trump-esta-hablando-en-cuba/",
+      "source": "KRDO",
+      "published": "2026-12-30T22:29:10+00:00",
+      "summary": "Por Patrick Oppmann, CNN en Español Raúl Castro estaba siendo homenajeado por los franceses, caminando por una alfombra roja hacia un palacio gubernamental en París durante una visita de Estado en 2016, cuando varios fotógrafos airados…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.99
+    },
+    {
+      "title": "Op-Ed: Colorado’s Economic Future Depends on Immigrant Integration",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVWxtS280M216aklKTFI0X1JyQi1RWWJkMUpzbWw5YWpmNlRNOVFjWGwzV21pQU9TUm05WGtGSV9FejJQQlp1VGp3bVJPb0IyRXkyVzdhZnUwa1I0aVFIaklpd1ZFVktmT19xSjlfaUFtSm10bXFCdXEzR1pDMjl3N0IzQnBmWXlBY3ZwVWdIal9fZGxjRnpDXzBubWNDZGU3bjZSSXF5NTA?oc=5",
+      "source": "Colorado Department of Labor and Employment (.gov)",
+      "published": "2026-12-30T22:27:40+00:00",
+      "summary": "",
+      "image": null,
+      "image_source": null,
+      "outlets": [
+        "Colorado Department of Labor and Employment (.gov)"
+      ],
+      "coverage": [],
+      "score": 4.99
+    },
+    {
+      "title": "Exclusive: Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for strikes",
+      "link": "https://krdo.com/politics/cnn-us-politics/2026/12/30/exclusive-recent-cia-assessment-about-cuban-drone-capability-calls-into-question-trumps-justification-for-strikes/",
+      "source": "KRDO",
+      "published": "2026-12-30T22:23:01+00:00",
+      "summary": "By Kylie Atwood, Natasha Bertrand, Zachary Cohen, CNN (CNN) — A recent CIA assessment found that Cuba’s homemade drones could not reach the continental US and that some within the Cuban government were wary of trying to develop long-range…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXlhanhiamEwMDBhM2I2dDBvNndremZ6-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteWFpeXE3aDAwZzcyN3A3YnVjMzByZ3Y-scaled.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.99
+    },
+    {
+      "title": "Entra en vigor un alto el fuego de Año Nuevo horas después de mortíferos ataques entre Rusia y Ucrania",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/30/miles-de-personas-se-quedan-sin-electricidad-mientras-rusia-ataca-ucrania-antes-del-alto-el-fuego-de-ano-nuevo/",
+      "source": "KRDO",
+      "published": "2026-12-30T22:16:27+00:00",
+      "summary": "Por Helen Regan , Daria Tarasova-Markina, Billy Stockwell y Charlotte Reck, CNN Rusia y Ucrania intercambiaron ataques mortales en las horas previas a la entrada en vigor de un alto el fuego de dos días, negociado con la mediación de…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.99
+    },
+    {
+      "title": "New Year ceasefire takes effect hours after deadly Russia-Ukraine strikes",
+      "link": "https://krdo.com/news/national-world/cnn-world/2026/12/30/tens-of-thousands-left-without-power-as-russia-strikes-ukraine-ahead-of-new-year-ceasefire/",
+      "source": "KRDO",
+      "published": "2026-12-30T22:10:21+00:00",
+      "summary": "By Helen Regan, Daria Tarasova-Markina, Billy Stockwell, Charlotte Reck, CNN (CNN) — Russia and Ukraine have traded deadly strikes in the hours before a US-brokered two-day ceasefire went into effect to mark the new year. In the early…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXk5dmxyY2owMDAxM2I2dGF0bTdwanN5-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteTlyNjFheTAwZ3cyN252ZjJzcjl3b2g.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
       ],
       "coverage": [],
       "score": 4.98
     },
     {
-      "title": "Veo riders will have to park in designated parking areas downtown starting Dec. 31",
-      "link": "https://denverite.com/2026/12/29/veo-designated-parking-areas-downtown/",
-      "source": "Denverite",
-      "published": "2026-12-29T19:31:03+00:00",
-      "summary": "Those who park improperly face fines or suspension of their Veo accounts.",
-      "image": "https://wp-denverite.s3.amazonaws.com/wp-content/uploads/sites/4/2026/12/261229-DOWNTOWN-DENVER-SCOOTER-PARKING-MAPS-KEVINJBEATY-01c.jpg",
-      "image_source": "Denverite",
-      "outlets": [
-        "Denverite"
-      ],
-      "coverage": [],
-      "score": 4.98
-    },
-    {
-      "title": "Colorado Springs mayoral candidate addresses allegedly biting police officer at data center meeting",
-      "link": "https://krdo.com/news/2026/12/29/candidate-faces-assault-charges/",
+      "title": "Departamento de Justicia investiga a exabogada de un bufete de EE.UU. por posibles vínculos con la inteligencia china",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/30/departamento-de-justicia-investiga-a-exabogada-de-un-bufete-de-ee-uu-por-posibles-vinculos-con-la-inteligencia-china/",
       "source": "KRDO",
-      "published": "2026-12-29T18:55:00+00:00",
-      "summary": "COLORADO SPRINGS, Colo. (KRDO) -- Caleb Angellen, a local real estate agent and community advocate, announced his candidacy for mayor of Colorado Springs on Monday, Dec. 28. Angellen, under the name Caleb Miller, is still facing charges of…",
+      "published": "2026-12-30T22:02:20+00:00",
+      "summary": "Por Evan Perez y Holmes Lybrand, CNN El Departamento de Justicia de Estados Unidos está investigando a una exabogada de un prestigioso bufete estadounidense por presuntamente haber ayudado a coordinar las llamadas operaciones de “trampa de…",
       "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
       "image_source": "KRDO",
       "outlets": [
@@ -256,306 +367,96 @@
       "score": 4.98
     },
     {
-      "title": "Fue exonerado de un cargo violación horas antes de morir en un accidente. El verdadero sospechoso también murió",
-      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/29/fue-exonerado-de-un-cargo-violacion-horas-antes-de-morir-en-un-accidente-el-verdadero-sospechoso-tambien-murio/",
-      "source": "KRDO",
-      "published": "2026-12-29T18:52:39+00:00",
-      "summary": "Por Andy Rose, CNN La semana de Navidad ya había comenzado, pero las personas que llegaron el 21 de diciembre a la casa de Jordy Lopez y su familia, en Brooklyn, no iban a entregar regalos. Eran agentes del Servicio de Alguaciles de EE.UU.…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.98
-    },
-    {
-      "title": "He was cleared of rape hours before a crash killed him. The actual suspect, officials say, died with him",
-      "link": "https://krdo.com/news/national-world/cnn-national/2026/12/29/he-was-cleared-of-rape-hours-before-a-crash-killed-him-the-actual-suspect-officials-say-died-with-him/",
-      "source": "KRDO",
-      "published": "2026-12-29T18:51:54+00:00",
-      "summary": "By Andy Rose, CNN (CNN) — The week of Christmas had arrived, but the visitors to the Brooklyn home of Jordy Lopez and his family on December 21 were not there to give. US Marshals were taking him into custody on a sealed arrest warrant…",
-      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.98
-    },
-    {
-      "title": "How the holiday event calendar creates opportunities for beauty professionals",
-      "link": "https://krdo.com/stacker-small-business/2026/12/29/how-the-holiday-event-calendar-creates-opportunities-for-beauty-professionals/",
-      "source": "KRDO",
-      "published": "2026-12-29T18:49:50+00:00",
-      "summary": "By Michael Sjolie for SJOLIE According to the U.S. Bureau of Labor Statistics, in May 2025, the median hourly wage for hairdressers, hairstylists, and cosmetologists was $17.21. Only the highest 10% earned over $34.23. These professionals…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/SJOLIE-How-the-holiday-event-calendar.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.97
-    },
-    {
-      "title": "The collectible culture shaping the next generation of music releases",
-      "link": "https://krdo.com/stacker-music/2026/12/29/the-collectible-culture-shaping-the-next-generation-of-music-releases/",
-      "source": "KRDO",
-      "published": "2026-12-29T18:49:48+00:00",
-      "summary": "By Melanie Moore for Conectiv The disruptive power of streaming and premature claims about physical media’s death may leave many with the impression that the music industry is struggling to find its footing. Yet despite initial challenges…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/Conectiv-The-collectible-culture.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.97
-    },
-    {
-      "title": "How water quality rankings are encouraging states to improve infrastructure",
-      "link": "https://krdo.com/stacker-environment/2026/12/29/how-water-quality-rankings-are-encouraging-states-to-improve-infrastructure/",
-      "source": "KRDO",
-      "published": "2026-12-29T18:49:45+00:00",
-      "summary": "By Knecht McCall for BOROUX Water is fundamental to life, and so its management and provision underpin modern society as we know it, often to a degree that ordinary people are entirely unaware of. The U.S. Water Alliance points out that…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/BOROUX-How-water-quality-rankings.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.97
-    },
-    {
-      "title": "Why international payment reliability matters in today's travel economy",
-      "link": "https://krdo.com/stacker-business-economy/2026/12/29/why-international-payment-reliability-matters-in-todays-travel-economy/",
-      "source": "KRDO",
-      "published": "2026-12-29T18:49:42+00:00",
-      "summary": "By Horatiu Ionut Marc for Global App Testing A traveler in São Paulo is booking a hotel in Munich for an upcoming business trip. It’s late, they’re tired, and they just want to lock in the room. At checkout, they select Pix, the instant…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/Global-App-Testing-Why-international-payment.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.97
-    },
-    {
-      "title": "2026 home care statistics: A profile of families, services, and usage",
-      "link": "https://krdo.com/stacker-medical-care/2026/12/29/2026-home-care-statistics-a-profile-of-families-services-and-usage/",
-      "source": "KRDO",
-      "published": "2026-12-29T18:49:40+00:00",
-      "summary": "By Susanna Guzman for A Place for Mom For families exploring nonmedical home care, it helps to know what care looks like day-to-day. This report draws on proprietary survey data from 408 family caregivers whose loved ones were receiving…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/A-Place-for-Mom-2026-home-care-statistics.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.97
-    },
-    {
-      "title": "How advances in medical technology are changing the brain cancer treatment landscape",
-      "link": "https://krdo.com/stacker-medical-care/2026/12/29/how-advances-in-medical-technology-are-changing-the-brain-cancer-treatment-landscape/",
-      "source": "KRDO",
-      "published": "2026-12-29T18:49:37+00:00",
-      "summary": "By John Hudson for Neurosurgery One According to the National Cancer Institute, in 2026, there are an estimated 24,740 new cases of brain and other nervous system cancers. From 2016 to 2022, the 5-year relative survival rate was 32.9%,…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/Neurosurgery-One-How-advances-in-medical-technology.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.97
-    },
-    {
-      "title": "Biggest sports betting events across the world",
-      "link": "https://krdo.com/stacker-gambling/2026/12/29/biggest-sports-betting-events-across-the-world/",
-      "source": "KRDO",
-      "published": "2026-12-29T18:49:34+00:00",
-      "summary": "By Jake Ashton for OLBG Which sporting events attract the most bets? OLBG has updated its list of the biggest betting events in the world with the latest figures from 2026, a year that included a record-breaking World Cup in North America.…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/OLBG-Biggest-sports-betting-events.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.97
-    },
-    {
-      "title": "What’s actually in 3D-printed meat? Spoiler: It’s plants",
-      "link": "https://krdo.com/stacker-food-drink/2026/12/29/whats-actually-in-3d-printed-meat-spoiler-its-plants/",
-      "source": "KRDO",
-      "published": "2026-12-29T18:49:31+00:00",
-      "summary": "By Jessica Scott-Reid for Sentient 3D-printed meats are arriving on U.S. grocery shelves, and if your algorithm includes food, you may be seeing a barrage of hot takes about these novel products. Made primarily from plant proteins and…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/Sentient-What-s-actually-in-3D-printed-meat.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.97
-    },
-    {
-      "title": "Puppy growth chart: How big will my puppy get?",
-      "link": "https://krdo.com/stacker-pets/2026/12/29/puppy-growth-chart-how-big-will-my-puppy-get/",
-      "source": "KRDO",
-      "published": "2026-12-29T18:49:28+00:00",
-      "summary": "By Dr. Lindsay Cassibry for Ollie Puppies grow remarkably fast, and it’s natural to wonder how big yours will get and when they’ll finally stop growing. This guide from Ollie includes a puppy growth chart by size, simple ways to estimate…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/Ollie-Puppy-growth-chart_0.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.97
-    },
-    {
-      "title": "America’s homes are getting older. Here’s how every state compares.",
-      "link": "https://krdo.com/stacker-real-estate/2026/12/29/americas-homes-are-getting-older-heres-how-every-state-compares/",
-      "source": "KRDO",
-      "published": "2026-12-29T18:49:26+00:00",
-      "summary": "By Joe Santos Garcia for CMK Construction The typical American home was built in 1982, according to new estimates from the U.S. Census Bureau. That puts the median U.S. housing unit past 40 years old, and nearly half of the country’s 148…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/CMK-America-s-homes-are-getting-older.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.97
-    },
-    {
-      "title": "How to prevent theft and vandalism for commercial properties",
-      "link": "https://krdo.com/stacker-crime-safety/2026/12/29/how-to-prevent-theft-and-vandalism-for-commercial-properties/",
-      "source": "KRDO",
-      "published": "2026-12-29T18:49:23+00:00",
-      "summary": "By Brooke Crawford for SafeTouch After the doors lock and employees leave, a property can enter a vulnerable period. Lots grow quiet, reception areas sit unattended and a damaged fence or suspicious vehicle may go unnoticed until morning.…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/SafeTouch-How-to-prevent-theft-and-vandalism.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.97
-    },
-    {
-      "title": "Where 11 million Christmas trees go: How your city decides if yours becomes mulch or trash",
-      "link": "https://krdo.com/stacker-home-garden/2026/12/29/where-11-million-christmas-trees-go-how-your-city-decides-if-yours-becomes-mulch-or-trash/",
-      "source": "KRDO",
-      "published": "2026-12-29T18:49:21+00:00",
-      "summary": "By Loren Couse for Lugg Put a Christmas tree at the curb in New York City and it becomes compost. Put one at the curb in Philadelphia and it’s collected as trash. Growers sold about 11 million cultivated Christmas trees in 2024, according…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/Lugg-Where-11-million-Christmas-trees-go.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.97
-    },
-    {
-      "title": "Who's liable for a slip-and-fall on a rental's icy sidewalk?",
-      "link": "https://krdo.com/stacker-real-estate/2026/12/29/whos-liable-for-a-slip-and-fall-on-a-rentals-icy-sidewalk/",
-      "source": "KRDO",
-      "published": "2026-12-29T18:49:18+00:00",
-      "summary": "By Ryan Squires for TurboTenant Every rental owner knows that when a winter storm hits, there’s always a chance someone could take a nasty fall on a slick walkway. A slip-and-fall on ice in front of a rental property could lead to an…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/TurboTenant-Who-s-liable-for-a-slip-and-fall.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.97
-    },
-    {
-      "title": "New survey exposes critical gap in enterprise security.",
-      "link": "https://krdo.com/stacker-business-economy/2026/12/29/new-survey-exposes-critical-gap-in-enterprise-security/",
-      "source": "KRDO",
-      "published": "2026-12-29T18:49:16+00:00",
-      "summary": "By Jackie Palmer for Vasion Zero Trust is a security approach built on one idea: never trust a device or a person automatically, even when they are already inside the company network. Each one has to prove who it is and what it is allowed…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/Vasion-enterprise-security.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.97
-    },
-    {
-      "title": "11 signs it might be time for assisted living",
-      "link": "https://krdo.com/stacker-longevity/2026/12/29/11-signs-it-might-be-time-for-assisted-living/",
-      "source": "KRDO",
-      "published": "2026-12-29T18:49:14+00:00",
-      "summary": "By Rebecca Schier-Akamelu for A Place for Mom If your loved one has trouble completing activities of daily living, mismanages their medications, is isolated and lonely, or isn’t able to keep up with their home maintenance, it may be time…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/A-Place-for-Mom-11-signs-it-might-be-time-for-assisted-living.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.97
-    },
-    {
-      "title": "4 ways AI can help job seekers stand out when applying",
-      "link": "https://krdo.com/stacker-jobs/2026/12/29/4-ways-ai-can-help-job-seekers-stand-out-when-applying/",
-      "source": "KRDO",
-      "published": "2026-12-29T18:49:11+00:00",
-      "summary": "By Ngoc Cindy Pham, PhD for Verizon’s AI Skills for America AI can help you tailor a cover letter, reword your experience and apply to a dozen jobs in one day. The catch? Other candidates can do the same thing. But more applications do not…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/Verizon-AI-skills-1.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.97
-    },
-    {
-      "title": "Why the same dollar can show up twice in a company’s books",
-      "link": "https://krdo.com/stacker-business-economy/2026/12/29/why-the-same-dollar-can-show-up-twice-in-a-companys-books/",
-      "source": "KRDO",
-      "published": "2026-12-29T18:49:09+00:00",
-      "summary": "By Bisola Olulode for Campfire You’re scrolling through a spreadsheet when you see the same transaction show up twice. At first, you hope they’re two separate entries, but after a closer look, you realize it’s a duplicate. This can happen…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/Campfire-Why-the-same-dollars.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.97
-    },
-    {
-      "title": "5 things people forget when vibe coding their site",
-      "link": "https://krdo.com/stacker-small-business/2026/12/29/5-things-people-forget-when-vibe-coding-their-site/",
-      "source": "KRDO",
-      "published": "2026-12-29T18:49:06+00:00",
-      "summary": "By Jenna Romano for Base44 In November 2025, Collins Dictionary named “vibe coding” the Word of the Year. Today, plenty of people using vibe-coding tools aren’t developers. They’re founders, freelancers and small business owners using an…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/Base44-5-things-people-forget-when-vibe-coding-their-site.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.97
-    },
-    {
-      "title": "The world's longest nonstop private jet flights of 2026",
-      "link": "https://krdo.com/stacker-travel/2026/12/29/the-worlds-longest-nonstop-private-jet-flights-of-2026/",
-      "source": "KRDO",
-      "published": "2026-12-29T18:49:03+00:00",
-      "summary": "By Jeff Ryan Serevilla for BlackJet Private aviation has moved far beyond the cramped coast-to-coast jets of its early days. Now, flyers cross continents in whisper-quiet, multi-zone cabins wired with Ka-band connectivity, built to sleep,…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/BlackJet-The-world-s-longest-nonstop-private-jet-flights-of-2026.jpg",
-      "image_source": "KRDO",
-      "outlets": [
-        "KRDO"
-      ],
-      "coverage": [],
-      "score": 4.97
-    },
-    {
-      "title": "RTD to offer free rides across Denver metro area on New Year’s Eve",
-      "link": "https://kdvr.com/news/local/rtd-to-offer-free-rides-across-denver-metro-area-on-new-years-eve/",
+      "title": "'I'm stuck': Denver man stranded in Cuba as canceled flights delay return home",
+      "link": "https://kdvr.com/news/local/im-stuck-denver-man-stranded-in-cuba-as-canceled-flights-delay-return-home/",
       "source": "FOX31 Denver",
-      "published": "2026-12-29T18:45:47+00:00",
-      "summary": "The Regional Transportation District will partner with Molson Coors to provide free public transportation throughout the Denver metro area from 7 p.m. on Dec. 31 through 7 a.m. on Jan. 1.",
-      "image": "https://kdvr.com/wp-content/uploads/sites/11/2024/09/Use_Descriptive_File_Name-40-1.jpg?w=900",
+      "published": "2026-12-30T21:44:01+00:00",
+      "summary": "LeRoy Lemos arrived in Cuba on Dec. 17, and was supposed to return to Denver on Dec. 28, but said his first flight was canceled while heading to the airport, and a rebooked flight was canceled.",
+      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/LeRoy-Lemos.jpg?w=900",
+      "image_source": "FOX31 Denver",
+      "outlets": [
+        "FOX31 Denver"
+      ],
+      "coverage": [],
+      "score": 4.98
+    },
+    {
+      "title": "Where to see fireworks in Denver, off I-70 on New Year's Eve",
+      "link": "https://kdvr.com/denver-guide/where-to-see-fireworks-in-denver-off-i-70-on-new-years-eve/",
+      "source": "FOX31 Denver",
+      "published": "2026-12-30T21:43:01+00:00",
+      "summary": "This New Year's Eve, you can count down to midnight in Downtown Denver or take a quick trip up the Interstate 70 corridor to see fireworks across Colorado's sky.",
+      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/05/AP22001178409952.jpg?w=487",
+      "image_source": "FOX31 Denver",
+      "outlets": [
+        "FOX31 Denver"
+      ],
+      "coverage": [],
+      "score": 4.98
+    },
+    {
+      "title": "Denver firefighters clear 4 fires in under 20 hours",
+      "link": "https://kdvr.com/news/local/denver-firefighters-clear-4-fires-in-under-20-hours/",
+      "source": "FOX31 Denver",
+      "published": "2026-12-30T21:31:52+00:00",
+      "summary": "Tuesday afternoon into Wednesday morning was quite busy for Denver firefighters, as they responded to four separate fires across the city.",
+      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/11/Denver-Fire-Department-Generic-Image.jpg?w=900",
+      "image_source": "FOX31 Denver",
+      "outlets": [
+        "FOX31 Denver"
+      ],
+      "coverage": [],
+      "score": 4.98
+    },
+    {
+      "title": "A few more beautiful days before a cooldown",
+      "link": "https://krdo.com/news/2026/12/30/a-few-more-beautiful-days-before-a-cooldown/",
+      "source": "KRDO",
+      "published": "2026-12-30T21:31:12+00:00",
+      "summary": "Today: Tracking a mild day with temperatures getting into the low 50s for most of southern Colorado. Warm overnight conditions arise as temps only drop down to the mid-30s. New Year's Eve: Temperatures in the morning will be above freezing…",
+      "image": "https://krdo.b-cdn.net/2026/02/2.5.png",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.98
+    },
+    {
+      "title": "El nuevo primer ministro de Israel vive en un hotel porque Netanyahu se niega a abandonar la residencia oficial",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/30/el-nuevo-primer-ministro-de-israel-vive-en-un-hotel-porque-netanyahu-se-niega-a-abandonar-la-residencia-oficial/",
+      "source": "KRDO",
+      "published": "2026-12-30T21:29:44+00:00",
+      "summary": "Por Tal Shalev, CNN Unas tres semanas después de asumir el cargo, el nuevo primer ministro de Israel aún no se ha mudado a su residencia oficial en Jerusalén. Esto se debe a que su predecesor, Benjamin Netanyahu, se niega a abandonarla.…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.98
+    },
+    {
+      "title": "Hunter Named To First Pro Bowl",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtR1FOOHdKd1FuSllURkgtLWZnX1lWaEN4dHBKb0hjU0hsRDFuSlRTZ0J2SzhVT3pkb1Z6bkg5RmJnZU15bXU1THd6Y0hNeXgyZHVWTU1mUFlYUFVFZE15aGVkRUtWUUNvNU9lN3FLaUVsQnFY?oc=5",
+      "source": "University of Colorado Athletics",
+      "published": "2026-12-30T21:17:09+00:00",
+      "summary": "",
+      "image": null,
+      "image_source": null,
+      "outlets": [
+        "University of Colorado Athletics"
+      ],
+      "coverage": [],
+      "score": 4.97
+    },
+    {
+      "title": "5 years later, Marshall Fire first responders recount rescues, losses and lessons",
+      "link": "https://kdvr.com/news/boulder-wildfire-marshall-fire/5-years-later-marshall-fire-first-responders-recount-rescues-losses-and-lessons/",
+      "source": "FOX31 Denver",
+      "published": "2026-12-30T21:12:05+00:00",
+      "summary": "Five years after the Marshall Fire tore through Boulder County, destroying more than 1,000 homes and forever changing the communities of Louisville and Superior, the firefighters who confronted the flames are still haunted by what they saw.",
+      "image": "https://kdvr.com/wp-content/uploads/sites/11/2026/12/Marshall-Fire-first-responders.png?w=640",
       "image_source": "FOX31 Denver",
       "outlets": [
         "FOX31 Denver"
@@ -564,46 +465,158 @@
       "score": 4.97
     },
     {
-      "title": "Customers hate using SpeedX and UniUni. Small businesses say they have no choice",
-      "link": "https://krdo.com/money/cnn-business-consumer/2026/12/29/customers-hate-using-speedx-and-uniuni-small-businesses-say-they-have-no-choice/",
-      "source": "KRDO",
-      "published": "2026-12-29T18:41:09+00:00",
-      "summary": "By Ramishah Maruf, CNN New York (CNN) — When Suzanne Shade first began selling manicure sets in 2020, she was able to ship across the country for $3.50 through the United States Postal Service. Now, it’s about $11. Like many small…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXkyMzhnamMwMDAzM2I2dGgxMnM5aW84-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteTF5djcxZTAwNXgyOHA0MjVmMDJzbDk.jpg",
-      "image_source": "KRDO",
+      "title": "Motorcyclist dies late Tuesday after hitting a road sign in central Aurora",
+      "link": "https://sentinelcolorado.com/metro/motorcyclist-dies-late-tuesday-after-hitting-a-road-sign-in-central-aurora/",
+      "source": "Sentinel Colorado",
+      "published": "2026-12-30T20:41:30+00:00",
+      "summary": "Police say the driver lost control while traveling south before striking a curb and a signpost.",
+      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/SentinelBadgePolice.jpg?fit=440%2C341&ssl=1",
+      "image_source": "Sentinel Colorado",
       "outlets": [
-        "KRDO"
+        "Sentinel Colorado"
       ],
       "coverage": [],
       "score": 4.97
     },
     {
-      "title": "What we know about the US strikes on Cuba",
-      "link": "https://krdo.com/politics/cnn-us-politics/2026/12/29/us-launches-strike-on-cuba-trump-says/",
-      "source": "KRDO",
-      "published": "2026-12-29T18:27:00+00:00",
-      "summary": "By Alex Stambaugh, Ivana Kottasová, Issy Ronald, CNN A tense, watchful mood settled over Havana on Tuesday as questions swirled over the Trump administration’s next steps in Cuba after it struck the island early Monday. People in Havana…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXk2eHl4eXowMDBsM2I2dHM4NG5icmw3-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteTZ4eHVzYTAwaWEyOHFvMjIycjM0ZTE-scaled.jpg",
-      "image_source": "KRDO",
+      "title": "Blizzard conditions and flooding hit California while southern areas prepare for heavy rain",
+      "link": "https://sentinelcolorado.com/nation-world/nation/blizzard-conditions-and-flooding-hit-california-while-southern-areas-prepare-for-heavy-rain/",
+      "source": "Sentinel Colorado",
+      "published": "2026-12-30T20:31:33+00:00",
+      "summary": "Serious amount of rain, almost a month worth of rain for us for the wet season, and we got it in a day,",
+      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/12/AP26364670974007.jpg?fit=1024%2C682&ssl=1",
+      "image_source": "Sentinel Colorado",
       "outlets": [
-        "KRDO"
+        "Sentinel Colorado"
       ],
       "coverage": [],
-      "score": 4.97
+      "score": 4.96
     },
     {
-      "title": "Woman arrested after allegedly confessing to January kidnapping of 2-year-old child in Colorado Springs",
-      "link": "https://krdo.com/news/2026/12/29/woman-arrested-colorado-springs-kidnapping/",
+      "title": "Repatriaciones y controles fronterizos estrictos: el fondo de la “remigración” que Vox propone para España",
+      "link": "https://krdo.com/telemundo/telemundo-sur-colorado/cnn-spanish/2026/12/30/repatriaciones-y-controles-fronterizos-estrictos-el-fondo-de-la-remigracion-que-vox-propone-para-espana/",
       "source": "KRDO",
-      "published": "2026-12-29T18:25:11+00:00",
-      "summary": "COLORADO SPRINGS, Colo. (KRDO) -- A woman is in custody after allegedly stealing a car with a child inside from a Colorado Springs apartment in January and then confessing to law enforcement in Oklahoma. According to the Colorado Springs…",
-      "image": "https://krdo.com/wp-content/uploads/2026/12/thumbnails-12_29-3.png",
+      "published": "2026-12-30T20:31:18+00:00",
+      "summary": "Por Pau Mosquera, CNN en Español Las negociaciones entre el Partido Popular (PP) y Vox para lograr un acuerdo que permita la investidura del candidato popular, Alberto Núñez Feijóo, no están resultando del todo fáciles. Y parte de estas…",
+      "image": "https://krdo.b-cdn.net/2025/01/Untitled-design-2024-02-27T104337.412.webp",
       "image_source": "KRDO",
       "outlets": [
         "KRDO"
       ],
       "coverage": [],
-      "score": 4.97
+      "score": 4.96
+    },
+    {
+      "title": "DOJ investigating former attorney at US firm for possible Chinese intelligence ties",
+      "link": "https://krdo.com/politics/cnn-us-politics/2026/12/30/doj-investigating-former-attorney-at-us-firm-for-possible-chinese-intelligence-ties/",
+      "source": "KRDO",
+      "published": "2026-12-30T20:30:32+00:00",
+      "summary": "By Evan Perez, Holmes Lybrand, CNN (CNN) — The Justice Department is investigating a former attorney of a prominent US law firm for allegedly helping to coordinate so-called honeypot operations focused on US government officials and…",
+      "image": "https://krdo.com/wp-content/uploads/2026/12/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXlhanZ3b28wMDA5M2I2dHNpa29iemxi-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteWFqajZnejAwMHkyOHFqMXFnZGZoeTc.jpg",
+      "image_source": "KRDO",
+      "outlets": [
+        "KRDO"
+      ],
+      "coverage": [],
+      "score": 4.96
+    },
+    {
+      "title": "South Asians to take elected offices across the US in the new year, a first in some states",
+      "link": "https://sentinelcolorado.com/uncategorized/south-asians-to-take-elected-offices-across-the-us-in-the-new-year-a-first-in-some-states/",
+      "source": "Sentinel Colorado",
+      "published": "2026-12-30T20:26:49+00:00",
+      "summary": "Following the recent midterm elections, a significant number of South Asian lawmakers have been elected to various state legislatures across the United States despite facing increased racial rhetoric.",
+      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/12/AP26338074655884.jpg?fit=1024%2C681&ssl=1",
+      "image_source": "Sentinel Colorado",
+      "outlets": [
+        "Sentinel Colorado"
+      ],
+      "coverage": [],
+      "score": 4.96
+    },
+    {
+      "title": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
+      "link": "https://sentinelcolorado.com/uncategorized/russia-and-ukraine-swap-more-prisoners-despite-mutual-attacks-and-before-brief-ceasefire-begins/",
+      "source": "Sentinel Colorado",
+      "published": "2026-12-30T20:26:48+00:00",
+      "summary": "Russia and Ukraine exchanged 350 prisoners of war on Wednesday amid mutual accusations of ceasefire violations and intense long-range bombardments despite ongoing U.S.-led peace mediation efforts.",
+      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/12/AP26364552634629.jpg?fit=1024%2C576&ssl=1",
+      "image_source": "Sentinel Colorado",
+      "outlets": [
+        "Sentinel Colorado"
+      ],
+      "coverage": [],
+      "score": 4.96
+    },
+    {
+      "title": "Vessel ablaze after being struck off the United Arab Emirates’ coast, and other Mideast news",
+      "link": "https://sentinelcolorado.com/uncategorized/vessel-ablaze-after-being-struck-off-the-united-arab-emirates-coast-and-other-mideast-news/",
+      "source": "Sentinel Colorado",
+      "published": "2026-12-30T20:26:47+00:00",
+      "summary": "Tensions rose across the Middle East as Iran accused Israel of assassinating a scientist, a Palestinian family died in a Yemeni airstrike, and Turkey cleared a path for F-35 fighter jets by removing Russian missile defense systems.",
+      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/12/AP26363801628462.jpg?fit=1024%2C682&ssl=1",
+      "image_source": "Sentinel Colorado",
+      "outlets": [
+        "Sentinel Colorado"
+      ],
+      "coverage": [],
+      "score": 4.96
+    },
+    {
+      "title": "Pentagon says China has advanced its military capabilities as concerns grow over Taiwan",
+      "link": "https://sentinelcolorado.com/uncategorized/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan/",
+      "source": "Sentinel Colorado",
+      "published": "2026-12-30T20:26:46+00:00",
+      "summary": "A new Pentagon report indicates that China's military increased its operational pace and capabilities regarding a potential forced unification with Taiwan during 2025.",
+      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/12/AP26364308246679.jpg?fit=1024%2C682&ssl=1",
+      "image_source": "Sentinel Colorado",
+      "outlets": [
+        "Sentinel Colorado"
+      ],
+      "coverage": [],
+      "score": 4.96
+    },
+    {
+      "title": "The year in review: Influential people who have died in 2026",
+      "link": "https://sentinelcolorado.com/uncategorized/the-year-in-review-influential-people-who-have-died-in-2026-4/",
+      "source": "Sentinel Colorado",
+      "published": "2026-12-30T20:25:41+00:00",
+      "summary": "Numerous influential figures across politics, music, science, and sports, including Dolly Parton, Ayatollah Ali Khamenei, and astronaut Wally Funk, passed away during 2026.",
+      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/12/AP26337708487612.jpg?fit=1024%2C692&ssl=1",
+      "image_source": "Sentinel Colorado",
+      "outlets": [
+        "Sentinel Colorado"
+      ],
+      "coverage": [],
+      "score": 4.96
+    },
+    {
+      "title": "From ‘Narnia’ to ‘Spaceballs,’ here are 32 of the most anticipated movies of 2027",
+      "link": "https://sentinelcolorado.com/uncategorized/from-narnia-to-spaceballs-here-are-32-of-the-most-anticipated-movies-of-2027/",
+      "source": "Sentinel Colorado",
+      "published": "2026-12-30T20:25:25+00:00",
+      "summary": "The movie industry enters 2027 following a record-breaking year with a highly anticipated lineup of major sequels and adaptations including Spaceballs, Shrek 5, Frozen 3, and Avengers: Secret Wars.",
+      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/12/AP26349775541250.jpg?fit=1024%2C682&ssl=1",
+      "image_source": "Sentinel Colorado",
+      "outlets": [
+        "Sentinel Colorado"
+      ],
+      "coverage": [],
+      "score": 4.96
+    },
+    {
+      "title": "Honda CR-V vs Nissan Rogue, an Edmunds hybrid SUV comparison",
+      "link": "https://sentinelcolorado.com/uncategorized/honda-cr-v-vs-nissan-rogue-an-edmunds-hybrid-suv-comparison/",
+      "source": "Sentinel Colorado",
+      "published": "2026-12-30T20:25:04+00:00",
+      "summary": "The 2027 Nissan Rogue Hybrid outperformed the 2027 Honda CR-V Hybrid in several key categories, including fuel economy, performance, technology, and pricing, according to a comparison by Edmunds.",
+      "image": "https://i0.wp.com/sentinelcolorado.com/wp-content/uploads/2026/12/AP26357725568185.jpg?fit=1024%2C682&ssl=1",
+      "image_source": "Sentinel Colorado",
+      "outlets": [
+        "Sentinel Colorado"
+      ],
+      "coverage": [],
+      "score": 4.96
     }
   ]
 }
